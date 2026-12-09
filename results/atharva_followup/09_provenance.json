@@ -1,0 +1,18 @@
+{
+  "dataset_id": "analysis-v1-15e5448d4a96",
+  "source_hashes": {
+    "analysis.py": "411a0d5ba66d8ee8c282a191ae0260ba23bcb6065498cc9c117fc844d8c1ed61",
+    "core.py": "373195ec1cf2876f49c711a9a77fa78cf148a7aeda4fd8fddb18ccfbc871450e",
+    "protocol.py": "6fa929dd49fc86a2fe7298c984baafd0520a7f05be2364300e2a5816e3a5ed03",
+    "audit.py": "e924d43ed34ccbbafc280dc6adfec833a66921b8bf2e5546f842f797879ee049",
+    "metrics.py": "256349c2c9cebf02375d690b5a24f93f44ba263f3fb1e2b9b9321d01bf8ed152",
+    "predictive.py": "3cf7170a9110eef5cd1f41be9a8a48057c365b961d959747a2cfc4cd6a5540cf",
+    "temporal.py": "553ffd1162918b9adce5c7240ba864a7c92b3331cee70a1eddc45d79ab438e38",
+    "graph_models.py": "1371c36de17e3bf8eee90fd784544b74eec35e24b843e211e3bd13347e708c52",
+    "holdout.py": "803b44c8f343b3724405d219bfe10cc635995799da4e1b9db5139752e97af28c",
+    "explanation_eval.py": "5d5d8eeeab967b412a1259617a51e4322685b106770ec85462eb7332b11ddbfb",
+    "robustness.py": "7feebcaea92c3e72d971f7ec33911b2e41c0410316ea3188658401d5ce98806f"
+  },
+  "new_architecture_or_hyperparameter_ablations": 0,
+  "comparisons": "Previously selected configurations and existing structural controls"
+}
