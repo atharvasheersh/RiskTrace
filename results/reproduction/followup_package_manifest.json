@@ -1,0 +1,23 @@
+{
+  "created_utc": "2026-12-10T01:40:17.330872+05:30",
+  "code_commit": "0ce901ce869c9afafab5f81080379ac812708a11",
+  "dataset_id": "analysis-v1-15e5448d4a96",
+  "bundle_sha256": "e11a509b488745f796f2c1e6fad581d4c704f6bf126783796cb412abc64c2492",
+  "source_manifest_records_verified": 102,
+  "snapshot_files": 515,
+  "uncompressed_snapshot_bytes": 121426990,
+  "status": "Local reproducibility archive; not uploaded or author-approved for public redistribution",
+  "exclusions": [
+    "environments",
+    "credentials",
+    "Git configuration",
+    "dependency and graph caches",
+    "third-party literature PDFs"
+  ],
+  "scope": "Git bundle, snapshots, selected development graph checkpoints and development seed predictions",
+  "archive_path": "output/research_package/RiskTrace_Followup_Package.zip",
+  "archive_sha256": "e3fe8ffec9a849e66ec36fa78b6c38f379f16213caaef3450c3edd57ca48df99",
+  "archive_bytes": 54585222,
+  "validation": "ZIP CRC, every snapshot SHA256 and bundle SHA256 passed",
+  "restore_validation": "Restored Git history, raw and processed data, and development cache inputs in a separate checkout. Step 7 passed and a representative development GAT+GRU checkpoint loaded with digest verification."
+}
