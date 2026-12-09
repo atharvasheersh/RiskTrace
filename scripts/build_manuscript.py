@@ -187,6 +187,19 @@ def main():
         'For this study, both artifacts were independently compared with the committed Step 8 digest and matched; no self-consistent alteration occurred. '
         'Future protocols should bind them directly. Clean-environment inference/table reproduction is reported separately, including its exact scope.'
     ])
+    if (ROOT/'results/atharva_followup/11_paired_uncertainty.csv').exists():
+        section('Development follow-up',[
+            'The follow-up refit the selected GRU under the original development configurations and reproduced the graph forecasts from saved development checkpoints. '
+            'The validation observations and labels were aligned across the repository baselines and graph models.',
+            'Sensitivity to report year and seed, paired institution and year resampling, and an outcome-independent sample of financial edits are documented in the development supplement. '
+            'The paired financial-edit replay verifies the computational distinction between conditioning on links and rebuilding them. '
+            'The limited number of failures and the previous development model selection constrain performance inference. '
+            'The original failure-warning results remain the basis for the conclusion about held-out performance.',
+            'The development supplement (docs/atharva_followup.md) identifies the evidence still needed from the collaborator, including independent baseline outputs, the alert objective, and primary-source case interpretation.',
+            'CF3 couples feature masks and graph reconstruction in a learned explanation method. GInX-Eval uses fine-tuning after graph degradation, while Robust Fidelity measures the effect of stochastic partial edge removals. '
+            'The present study compares two graph construction choices after a matched financial-record edit using fixed model weights and historical state replay. '
+            'The available results support an empirical comparison of these choices in the bank sample.'
+        ], ('cf3_2025', 'ginx2023', 'rfidelity2024'))
     section('10. Conclusion',[
         'RiskTrace distinguishes two legitimate explanation questions and measures their effect under an explicit financial-input dependency contract. '
         'The observed ranking changes coexist with small average probability gaps and poor warning performance. '

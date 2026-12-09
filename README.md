@@ -1,5 +1,10 @@
 # RiskTrace
 
+The [Steps 7–12 follow-up](docs/atharva_followup.md) records the development
+replication, graph and replay checks, uncertainty, and pending collaborator inputs.
+The [author review checklist](paper/submission/atharva_author_review.md) tracks
+the remaining publication decisions.
+
 Research feasibility project on bank-failure forecasts and dependency-aware graph
 explanation evaluation. **The novelty and publication prospects are unproven.**
 Steps 1--12 have computational artifacts; the manuscript and research package are
