@@ -1,0 +1,46 @@
+{
+  "dataset_id": "analysis-v1-15e5448d4a96",
+  "sample": {
+    "family": "gat_gru",
+    "primary_seed": 11,
+    "primary_population": "all_eligible_test_bank_quarters",
+    "additional_seeds": [
+      29,
+      47
+    ],
+    "null_controls": [
+      "gat_gru_random",
+      "gat_gru_exogenous"
+    ],
+    "sensitivity_rows_per_quarter": 8,
+    "sensitivity_selection": "lowest_SHA256_of_row_id; no_outcome_selection",
+    "edge_budget": 2,
+    "edge_methods": [
+      "attention",
+      "GNNExplainer_style_edge_mask",
+      "random"
+    ],
+    "edge_mask_steps": 30,
+    "edge_mask_learning_rate": 0.1,
+    "edge_mask_size_penalty": 0.005,
+    "edge_mask_entropy_penalty": 0.1,
+    "edge_target": "original_predicted_binary_class; no_true_label_optimization",
+    "financial_groups": [
+      "capital",
+      "asset_mix",
+      "credit_quality"
+    ],
+    "financial_subset_budget": "all_7_nonempty_group_subsets",
+    "ranking_budget": "1_group",
+    "edit_lags_quarters": [
+      0,
+      1
+    ],
+    "donor": "same_report_quarter_and_charter; within_factor_two_assets; nearest_eight_then_hash_choice",
+    "invalid": "retain_attempt_log; no_resampling; full_ranking_requires_all_seven_subsets_valid",
+    "support": "per_feature_training_range_and_nearest_training_distance; not_proof_of_joint_support",
+    "operational_relevance": "crossing_a_seed_specific_validation_only_false_alarm_threshold"
+  },
+  "threshold_use": "Retrospective diagnostic using previously locked pooled development thresholds",
+  "prototype_received": false
+}

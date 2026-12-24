@@ -1,0 +1,9 @@
+{
+  "dataset_id": "analysis-v1-15e5448d4a96",
+  "raw_source_rows_checked": 51339,
+  "source_conflicts": 0,
+  "frozen_role_memberships_checked": 190255,
+  "accepted_corrections": 0,
+  "ayush_ledger_received": false,
+  "ledger_note": "No proposals received. The empty ledger does not represent completed collaborator review."
+}

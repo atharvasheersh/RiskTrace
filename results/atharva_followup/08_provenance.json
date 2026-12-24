@@ -1,0 +1,18 @@
+{
+  "dataset_id": "analysis-v1-15e5448d4a96",
+  "candidate": {
+    "name": "hidden8",
+    "hidden": 8,
+    "epochs": 40,
+    "learning_rate": 0.01
+  },
+  "seeds": [
+    11,
+    29,
+    47
+  ],
+  "python": "3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]",
+  "torch": "2.6.0+cpu",
+  "comparison_tolerance": 1e-06,
+  "first_fold_gate": "Every seed in annual_2012 matched before fitting later folds"
+}
