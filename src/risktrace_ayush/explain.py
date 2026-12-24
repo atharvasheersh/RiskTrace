@@ -140,7 +140,11 @@ def main():
               "positive quarters": records.loc[records.label_12m.eq(1)]}
     table, compare = [], []
     for name, g in groups.items():
-        compare.append(dict(group=name, records=len(g), banks=g.CERT.nunique(), **agreement(g[L].to_numpy(), g[S].to_numpy())))
+        a, b = g[L].to_numpy(), g[S].to_numpy()
+        compare.append(dict(group=name, reference="each model's own baseline", records=len(g), banks=g.CERT.nunique(), **agreement(a, b)))
+        # The baselines differ, so also measure both from the mean of the same hash sample.
+        compare.append(dict(group=name, reference="mean of the hash sample", records=len(g), banks=g.CERT.nunique(),
+                            **agreement(a - sample[L].to_numpy().mean(0), b - sample[S].to_numpy().mean(0))))
         for f in FEATURES:
             table.append(dict(group=name, records=len(g), feature=f,
                               logistic_mean_abs=g[f"logistic_{f}"].abs().mean(), shap_mean_abs=g[f"shap_{f}"].abs().mean(),
@@ -175,7 +179,7 @@ def select_examples(r):
         picks.append(g.sort_values("report_date").tail(1).assign(rule="failed bank, last positive quarter"))
     negative = r.loc[r.label_12m.eq(0)]
     for family in ["logistic", "xgboost"]:
-        picks.append(negative.sort_values(f"{family}_probability").tail(1).assign(rule=f"highest-scored survivor, {family}"))
+        picks.append(negative.sort_values(f"{family}_probability").tail(1).assign(rule=f"highest-scored record without failure, {family}"))
     picks.append(negative.sort_values("gap").tail(1).assign(rule="largest disagreement, logistic higher"))
     picks.append(negative.sort_values("gap").head(1).assign(rule="largest disagreement, xgboost higher"))
     return pd.concat(picks, ignore_index=True)
@@ -216,8 +220,8 @@ def figures(table, sample, examples):
         ax.barh(y + .17, [r[f"logistic_{f}"] for f in FEATURES[::-1]], height=.3, color=blue, label="Logistic")
         ax.barh(y - .17, [r[f"shap_{f}"] for f in FEATURES[::-1]], height=.3, color=orange, label="TreeSHAP")
         ax.axvline(0, color=ink, lw=.8)
-        outcome = "failed" if r.label_12m == 1 else "survived"
-        ax.set_title(f"{r.NAME.title()[:30]}\n{r.report_date:%Y-%m-%d}, {outcome}\nLR {r.logistic_probability:.1%}, XGB {r.xgboost_probability:.1%}", fontsize=8)
+        outcome = "failed within 12 months" if r.label_12m == 1 else "no failure in 12 months"
+        ax.set_title(f"{r.NAME[:30]}\n{r.report_date:%Y-%m-%d}, {outcome}\nLR {r.logistic_probability:.1%}, XGB {r.xgboost_probability:.1%}", fontsize=8)
         ax.set_yticks(y, [NAMES[f] for f in FEATURES[::-1]], fontsize=8)
         finish(ax, grid, "x")
     for ax in axes.flat[n:]:

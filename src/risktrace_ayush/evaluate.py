@@ -175,8 +175,9 @@ def figures(curves, scored_tables):
         ax.scatter(t.mean_probability[~seen].clip(lower=floor), [floor] * (~seen).sum(), s=42, facecolor="white",
                    edgecolor=colors[family], zorder=3)
         for r in t.loc[seen].itertuples():
-            ax.annotate(f"{r.positive_quarters} quarters, {r.failed_banks} banks", (r.mean_probability, r.observed_frequency),
-                        xytext=(-8, 6), textcoords="offset points", ha="right", fontsize=8, color="#666666")
+            q, b = r.positive_quarters, r.failed_banks
+            ax.annotate(f"{q} positive quarter{'s' * (q > 1)}\n{b} failed bank{'s' * (b > 1)}", (r.mean_probability, r.observed_frequency),
+                        xytext=(9, -3), textcoords="offset points", ha="left", va="top", fontsize=8, color="#666666")
         ax.set(xscale="log", yscale="log", title=names[family], xlabel="Mean forecast probability in bin")
         ax.grid(color="#e4e4e4", lw=.6)
         ax.spines[["top", "right"]].set_visible(False)
@@ -190,8 +191,8 @@ def figures(curves, scored_tables):
         x = t.fold.str[-4:].astype(int)
         ax.plot(x, 100 * t.achieved_false_alarm_rate.astype(float), marker="o", lw=2, color=colors[family], label=names[family])
     ax.axhline(1, color="#666666", lw=1)
-    ax.annotate("1% target", (2020.05, 1.05), fontsize=8, color="#666666", ha="right")
-    ax.set(ylabel="Achieved false-alarm rate (%)", xlabel="Forecast year", ylim=(0, None),
+    ax.annotate("1% target", (2013.9, 1.03), fontsize=8, color="#666666")
+    ax.set(ylabel="Achieved false-alarm rate (%)", xlabel="Forecast year", ylim=(0, 1.15),
            title="False alarms when the threshold uses only matured earlier forecasts")
     ax.grid(axis="y", color="#e4e4e4", lw=.6)
     ax.spines[["top", "right"]].set_visible(False)
