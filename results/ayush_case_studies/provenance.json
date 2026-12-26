@@ -1,0 +1,116 @@
+{
+  "command": "python -m risktrace_ayush.case_studies",
+  "code_commit": "92bba5c39d90fdc46346a5071ccb1be015199e87",
+  "code_clean": true,
+  "configuration": {
+    "pairs": {
+      "24735": "588",
+      "57053": "11063",
+      "59017": "5649",
+      "27332": "57903"
+    },
+    "thresholds": {
+      "logistic": 0.011837809031347133,
+      "xgboost": 0.007936892099678516,
+      "gat_gru": 0.012411567382514477
+    },
+    "use_of_test_period": "saved forecasts and frozen weights described only"
+  },
+  "dataset": {
+    "parent": "analysis-v1-15e5448d4a96",
+    "scope": "development reports 2010Q1-2020Q4",
+    "rows": 31533,
+    "banks": 1312,
+    "outcome_cutoff": "2026-08-25",
+    "source": "frozen FDIC response bytes, SHA-256 verified per file",
+    "panel_sha256": "1cb852e89e6bbbbb021633057b5ec3d8d7ea91725d9cf9bae0253fd0b7ffccb7"
+  },
+  "environment": {
+    "python": "3.12.10",
+    "lock_sha256": "a68ece8a085c0ffdf46168302a751cceac69e4ddff72924387ee8995d36ded98",
+    "versions": {
+      "numpy": "2.2.6",
+      "pandas": "2.2.3",
+      "scipy": "1.15.3",
+      "scikit-learn": "1.6.1",
+      "xgboost": "2.1.4",
+      "torch": "2.6.0+cpu"
+    }
+  },
+  "outputs": [
+    {
+      "path": "results/ayush_case_studies/alert_overlap.json",
+      "sha256": "5508b75ecd95efd22041a63eb7eac7a5fd7e8def4ef367625da62ebb0f4572aa",
+      "bytes": 63
+    },
+    {
+      "path": "results/ayush_case_studies/control_review.csv",
+      "sha256": "8a42f50871ab47e57689896c74874df388a31eda12b7e6e226627eb96d97f419",
+      "bytes": 2234
+    },
+    {
+      "path": "results/ayush_case_studies/development_failure_trajectories.csv",
+      "sha256": "c19ec82dd1c65413c330c28a6b2415e17463d9557534ce03e2b241641b222a5d",
+      "bytes": 13247
+    },
+    {
+      "path": "results/ayush_case_studies/development_false_alarms.csv",
+      "sha256": "b396a4fdb588cd2c5f27919305ed3bee009ed43ca93ba89dd33ea3587d7c57bc",
+      "bytes": 134569
+    },
+    {
+      "path": "results/ayush_case_studies/development_missed_quarters.csv",
+      "sha256": "6dee2efa0e33f50bbc501beaf8b35c553175b2d72098e7eabf4594b677cbd454",
+      "bytes": 2024
+    },
+    {
+      "path": "results/ayush_case_studies/entity_verification.csv",
+      "sha256": "a8cf818871ea5f27feb385005f7a89cbf284d449ba2b9153755d7cde72209444",
+      "bytes": 1486
+    },
+    {
+      "path": "results/ayush_case_studies/false_alarm_banks.csv",
+      "sha256": "1d3cadaecd19f329b0e2b82778eb6ae929b2df61f85c1751aff1f1a1b6f8013b",
+      "bytes": 17503
+    },
+    {
+      "path": "results/ayush_case_studies/false_alarm_kinds.csv",
+      "sha256": "767812fbff2e07a7e559f09714fca73df824044be9bd8144bab577eb247959a5",
+      "bytes": 523
+    },
+    {
+      "path": "results/ayush_case_studies/figures/development_failures.png",
+      "sha256": "12d6a3f049a3862829febae5f818d31bd2d4d1dc3faa5d60bd0e1622a9479b5f",
+      "bytes": 134417
+    },
+    {
+      "path": "results/ayush_case_studies/figures/matched_pairs.png",
+      "sha256": "15a0f0435270d6f3be2eee7a9a198072b7a3da9e3ea6cb8aeeab750081eab89f",
+      "bytes": 85272
+    },
+    {
+      "path": "results/ayush_case_studies/matched_banks.csv",
+      "sha256": "94c8fbdb754bbcdfe1f4f6bf147b2d17084d9204412a485e63cb445f3d53e2a8",
+      "bytes": 3658
+    },
+    {
+      "path": "results/ayush_case_studies/matched_percentiles.csv",
+      "sha256": "ff78b6416ece69c26956012054a3d5d9f90879245a40b919880e92d05ea028a0",
+      "bytes": 6684
+    },
+    {
+      "path": "results/ayush_case_studies/similar_names.csv",
+      "sha256": "31b747921313e4206c87bda1b6b4acd28dcb5faafb3873c894a0b22435f93737",
+      "bytes": 494
+    }
+  ],
+  "checks_passed": [
+    "CERT links every failed bank to one failure record; the only name difference is an abbreviation (CERT 916)",
+    "Saved case forecasts reproduce from the frozen logistic model",
+    "Proposed controls reproduce from the stated matching rule"
+  ],
+  "unresolved": [
+    "2022Q4 financial values are the December 2026 vintage; the model ratios are unchanged from the freeze",
+    "Merger and acquisition history needs a structure source"
+  ]
+}

@@ -1,0 +1,9 @@
+family,kind,false_alarm_quarters,banks
+logistic,"bank failed later, outside the 12-month window",28,4
+logistic,"no recorded failure, equity below 5% of assets",43,13
+logistic,"no recorded failure, neither flag",124,51
+logistic,"no recorded failure, noncurrent loans above 10%",65,17
+xgboost,"bank failed later, outside the 12-month window",26,4
+xgboost,"no recorded failure, equity below 5% of assets",43,13
+xgboost,"no recorded failure, neither flag",137,47
+xgboost,"no recorded failure, noncurrent loans above 10%",54,13

@@ -1,0 +1,596 @@
+[
+  {
+    "family": "logistic",
+    "fold": "annual_2012",
+    "seed": 11,
+    "candidate": {
+      "name": "C1",
+      "C": 1.0
+    },
+    "train_rows": 2608,
+    "validation_rows": 2597,
+    "origin": "2012-05-30",
+    "training_keys_sha256": "ec3379010f49f1d27ea5a3353533f6396c457d37bb44b153782e7acd194439cb",
+    "model_path": "results/ayush_replication/models/logistic/annual_2012.json",
+    "model_sha256": "757d7c58587eef708cf455705dd70bb8261620252403623682e0b1054d3b05ca"
+  },
+  {
+    "family": "xgboost",
+    "fold": "annual_2012",
+    "seed": 11,
+    "candidate": {
+      "name": "depth2",
+      "max_depth": 2,
+      "n_estimators": 80,
+      "learning_rate": 0.05
+    },
+    "train_rows": 2608,
+    "validation_rows": 2597,
+    "origin": "2012-05-30",
+    "training_keys_sha256": "ec3379010f49f1d27ea5a3353533f6396c457d37bb44b153782e7acd194439cb",
+    "model_path": "results/ayush_replication/models/xgboost/annual_2012_seed11.ubj",
+    "model_sha256": "e06522f111362736ff5c43f41da4e01f3488a91ed9fbcfd96d6c13bca5df9cce"
+  },
+  {
+    "family": "xgboost",
+    "fold": "annual_2012",
+    "seed": 29,
+    "candidate": {
+      "name": "depth2",
+      "max_depth": 2,
+      "n_estimators": 80,
+      "learning_rate": 0.05
+    },
+    "train_rows": 2608,
+    "validation_rows": 2597,
+    "origin": "2012-05-30",
+    "training_keys_sha256": "ec3379010f49f1d27ea5a3353533f6396c457d37bb44b153782e7acd194439cb",
+    "model_path": "results/ayush_replication/models/xgboost/annual_2012_seed29.ubj",
+    "model_sha256": "4fdb2c7fe172e69e570baa25bfe82e3d0e677752dee4d10469325c23a349adeb"
+  },
+  {
+    "family": "xgboost",
+    "fold": "annual_2012",
+    "seed": 47,
+    "candidate": {
+      "name": "depth2",
+      "max_depth": 2,
+      "n_estimators": 80,
+      "learning_rate": 0.05
+    },
+    "train_rows": 2608,
+    "validation_rows": 2597,
+    "origin": "2012-05-30",
+    "training_keys_sha256": "ec3379010f49f1d27ea5a3353533f6396c457d37bb44b153782e7acd194439cb",
+    "model_path": "results/ayush_replication/models/xgboost/annual_2012_seed47.ubj",
+    "model_sha256": "962dc866e9fa5acfe1d7cead8f575073076adb49f8b4a7085d707a8abfbe940a"
+  },
+  {
+    "family": "logistic",
+    "fold": "annual_2013",
+    "seed": 11,
+    "candidate": {
+      "name": "C1",
+      "C": 1.0
+    },
+    "train_rows": 5215,
+    "validation_rows": 2607,
+    "origin": "2013-05-30",
+    "training_keys_sha256": "7019c87528bab7be86ed5eb690105b984c55aea13658dd45367c3d02275c27f9",
+    "model_path": "results/ayush_replication/models/logistic/annual_2013.json",
+    "model_sha256": "183c1d2b716ec804eff6ebded72f80104097680baed5a737c9746912b42fd8f0"
+  },
+  {
+    "family": "xgboost",
+    "fold": "annual_2013",
+    "seed": 11,
+    "candidate": {
+      "name": "depth2",
+      "max_depth": 2,
+      "n_estimators": 80,
+      "learning_rate": 0.05
+    },
+    "train_rows": 5215,
+    "validation_rows": 2607,
+    "origin": "2013-05-30",
+    "training_keys_sha256": "7019c87528bab7be86ed5eb690105b984c55aea13658dd45367c3d02275c27f9",
+    "model_path": "results/ayush_replication/models/xgboost/annual_2013_seed11.ubj",
+    "model_sha256": "32ab247d53c5879b20e0a7449f8f5157e194e61694749a74561ea7ed22fd5ba9"
+  },
+  {
+    "family": "xgboost",
+    "fold": "annual_2013",
+    "seed": 29,
+    "candidate": {
+      "name": "depth2",
+      "max_depth": 2,
+      "n_estimators": 80,
+      "learning_rate": 0.05
+    },
+    "train_rows": 5215,
+    "validation_rows": 2607,
+    "origin": "2013-05-30",
+    "training_keys_sha256": "7019c87528bab7be86ed5eb690105b984c55aea13658dd45367c3d02275c27f9",
+    "model_path": "results/ayush_replication/models/xgboost/annual_2013_seed29.ubj",
+    "model_sha256": "1ccaa5d1a0c62f2c36786d7dcb68bf0c2e4e935aa3ccf7314ac98af5cdcd74df"
+  },
+  {
+    "family": "xgboost",
+    "fold": "annual_2013",
+    "seed": 47,
+    "candidate": {
+      "name": "depth2",
+      "max_depth": 2,
+      "n_estimators": 80,
+      "learning_rate": 0.05
+    },
+    "train_rows": 5215,
+    "validation_rows": 2607,
+    "origin": "2013-05-30",
+    "training_keys_sha256": "7019c87528bab7be86ed5eb690105b984c55aea13658dd45367c3d02275c27f9",
+    "model_path": "results/ayush_replication/models/xgboost/annual_2013_seed47.ubj",
+    "model_sha256": "36a90f2c999cf53bad7b20af51698ee5cb4b3fb710d62a7de63fa606e656c5cc"
+  },
+  {
+    "family": "logistic",
+    "fold": "annual_2014",
+    "seed": 11,
+    "candidate": {
+      "name": "C1",
+      "C": 1.0
+    },
+    "train_rows": 7812,
+    "validation_rows": 2660,
+    "origin": "2014-05-30",
+    "training_keys_sha256": "55bf60a5f860975764fdd8fd221a63a39a0a08d07bbc4fd44e0f9b6d6d3b5a43",
+    "model_path": "results/ayush_replication/models/logistic/annual_2014.json",
+    "model_sha256": "3d9373b98809a03e6cdd7f9fc62767b0c01a1c5b9f5f076ee8a245f42b4bb297"
+  },
+  {
+    "family": "xgboost",
+    "fold": "annual_2014",
+    "seed": 11,
+    "candidate": {
+      "name": "depth2",
+      "max_depth": 2,
+      "n_estimators": 80,
+      "learning_rate": 0.05
+    },
+    "train_rows": 7812,
+    "validation_rows": 2660,
+    "origin": "2014-05-30",
+    "training_keys_sha256": "55bf60a5f860975764fdd8fd221a63a39a0a08d07bbc4fd44e0f9b6d6d3b5a43",
+    "model_path": "results/ayush_replication/models/xgboost/annual_2014_seed11.ubj",
+    "model_sha256": "d3b7a6ba32e184aeea4cc6ea019b8ba47dca1729c79696ed7616bc105f12b6de"
+  },
+  {
+    "family": "xgboost",
+    "fold": "annual_2014",
+    "seed": 29,
+    "candidate": {
+      "name": "depth2",
+      "max_depth": 2,
+      "n_estimators": 80,
+      "learning_rate": 0.05
+    },
+    "train_rows": 7812,
+    "validation_rows": 2660,
+    "origin": "2014-05-30",
+    "training_keys_sha256": "55bf60a5f860975764fdd8fd221a63a39a0a08d07bbc4fd44e0f9b6d6d3b5a43",
+    "model_path": "results/ayush_replication/models/xgboost/annual_2014_seed29.ubj",
+    "model_sha256": "a849240fe646b78535acc993548db97b57a083ea4aa640e18a8bf41a963dbcc8"
+  },
+  {
+    "family": "xgboost",
+    "fold": "annual_2014",
+    "seed": 47,
+    "candidate": {
+      "name": "depth2",
+      "max_depth": 2,
+      "n_estimators": 80,
+      "learning_rate": 0.05
+    },
+    "train_rows": 7812,
+    "validation_rows": 2660,
+    "origin": "2014-05-30",
+    "training_keys_sha256": "55bf60a5f860975764fdd8fd221a63a39a0a08d07bbc4fd44e0f9b6d6d3b5a43",
+    "model_path": "results/ayush_replication/models/xgboost/annual_2014_seed47.ubj",
+    "model_sha256": "3953f2dd9523e808492a2749f8ea363f936ccccee1db7f0e37c211e5f6d7c267"
+  },
+  {
+    "family": "logistic",
+    "fold": "annual_2015",
+    "seed": 11,
+    "candidate": {
+      "name": "C1",
+      "C": 1.0
+    },
+    "train_rows": 10419,
+    "validation_rows": 2757,
+    "origin": "2015-05-30",
+    "training_keys_sha256": "dff4808abbef75cc6ba82b042f9dc238e5704860b0c5348b21bef18f0029f1c3",
+    "model_path": "results/ayush_replication/models/logistic/annual_2015.json",
+    "model_sha256": "94805ff5eeed35557621a4592b5851ba41790f94eec50f1b167f5cfe331ec06c"
+  },
+  {
+    "family": "xgboost",
+    "fold": "annual_2015",
+    "seed": 11,
+    "candidate": {
+      "name": "depth2",
+      "max_depth": 2,
+      "n_estimators": 80,
+      "learning_rate": 0.05
+    },
+    "train_rows": 10419,
+    "validation_rows": 2757,
+    "origin": "2015-05-30",
+    "training_keys_sha256": "dff4808abbef75cc6ba82b042f9dc238e5704860b0c5348b21bef18f0029f1c3",
+    "model_path": "results/ayush_replication/models/xgboost/annual_2015_seed11.ubj",
+    "model_sha256": "bd627c1843ce1a651aefcf5b62f87caa7ba20d1758c56f0cc5aea686d2bbb293"
+  },
+  {
+    "family": "xgboost",
+    "fold": "annual_2015",
+    "seed": 29,
+    "candidate": {
+      "name": "depth2",
+      "max_depth": 2,
+      "n_estimators": 80,
+      "learning_rate": 0.05
+    },
+    "train_rows": 10419,
+    "validation_rows": 2757,
+    "origin": "2015-05-30",
+    "training_keys_sha256": "dff4808abbef75cc6ba82b042f9dc238e5704860b0c5348b21bef18f0029f1c3",
+    "model_path": "results/ayush_replication/models/xgboost/annual_2015_seed29.ubj",
+    "model_sha256": "36ed5440ffa8986b5a635a1298c2902a95595a34183205ed4f07a74c3706bb1a"
+  },
+  {
+    "family": "xgboost",
+    "fold": "annual_2015",
+    "seed": 47,
+    "candidate": {
+      "name": "depth2",
+      "max_depth": 2,
+      "n_estimators": 80,
+      "learning_rate": 0.05
+    },
+    "train_rows": 10419,
+    "validation_rows": 2757,
+    "origin": "2015-05-30",
+    "training_keys_sha256": "dff4808abbef75cc6ba82b042f9dc238e5704860b0c5348b21bef18f0029f1c3",
+    "model_path": "results/ayush_replication/models/xgboost/annual_2015_seed47.ubj",
+    "model_sha256": "b107526f07e32358bfab586e757fceab7a17d6440e4195b8ebc3ec7302fb4605"
+  },
+  {
+    "family": "logistic",
+    "fold": "annual_2016",
+    "seed": 11,
+    "candidate": {
+      "name": "C1",
+      "C": 1.0
+    },
+    "train_rows": 13079,
+    "validation_rows": 2876,
+    "origin": "2016-05-30",
+    "training_keys_sha256": "273e7a4a3745f64ac10fed6d9b5ca72b92f4fc10eab935fad19db8a8490159dc",
+    "model_path": "results/ayush_replication/models/logistic/annual_2016.json",
+    "model_sha256": "4237a14bd47f93d1ef783ff9255de856af2ddfe05ecbafa2cfc7e252e9a8bda3"
+  },
+  {
+    "family": "xgboost",
+    "fold": "annual_2016",
+    "seed": 11,
+    "candidate": {
+      "name": "depth2",
+      "max_depth": 2,
+      "n_estimators": 80,
+      "learning_rate": 0.05
+    },
+    "train_rows": 13079,
+    "validation_rows": 2876,
+    "origin": "2016-05-30",
+    "training_keys_sha256": "273e7a4a3745f64ac10fed6d9b5ca72b92f4fc10eab935fad19db8a8490159dc",
+    "model_path": "results/ayush_replication/models/xgboost/annual_2016_seed11.ubj",
+    "model_sha256": "6b1fdee19a7ec10bd2a5371711312de4ec42810923ced6a5b5750cbf68703126"
+  },
+  {
+    "family": "xgboost",
+    "fold": "annual_2016",
+    "seed": 29,
+    "candidate": {
+      "name": "depth2",
+      "max_depth": 2,
+      "n_estimators": 80,
+      "learning_rate": 0.05
+    },
+    "train_rows": 13079,
+    "validation_rows": 2876,
+    "origin": "2016-05-30",
+    "training_keys_sha256": "273e7a4a3745f64ac10fed6d9b5ca72b92f4fc10eab935fad19db8a8490159dc",
+    "model_path": "results/ayush_replication/models/xgboost/annual_2016_seed29.ubj",
+    "model_sha256": "50432f9b669570719b6bbb698172a190470e535ee2e22411b4ec97384ec22f94"
+  },
+  {
+    "family": "xgboost",
+    "fold": "annual_2016",
+    "seed": 47,
+    "candidate": {
+      "name": "depth2",
+      "max_depth": 2,
+      "n_estimators": 80,
+      "learning_rate": 0.05
+    },
+    "train_rows": 13079,
+    "validation_rows": 2876,
+    "origin": "2016-05-30",
+    "training_keys_sha256": "273e7a4a3745f64ac10fed6d9b5ca72b92f4fc10eab935fad19db8a8490159dc",
+    "model_path": "results/ayush_replication/models/xgboost/annual_2016_seed47.ubj",
+    "model_sha256": "bf71d2d7925109457667fbe570f5d885ec62cd67b30406a8dac2166d780bfe25"
+  },
+  {
+    "family": "logistic",
+    "fold": "annual_2017",
+    "seed": 11,
+    "candidate": {
+      "name": "C1",
+      "C": 1.0
+    },
+    "train_rows": 15836,
+    "validation_rows": 2958,
+    "origin": "2017-05-30",
+    "training_keys_sha256": "5408675bf3f6d92d500e8d44ac3bd8f0af959a4376f05541b6e1523c7ba08d6f",
+    "model_path": "results/ayush_replication/models/logistic/annual_2017.json",
+    "model_sha256": "ee1206285808e6c75b2faab3a15717ec253b4c55b50e2f6b308305746b7ea24c"
+  },
+  {
+    "family": "xgboost",
+    "fold": "annual_2017",
+    "seed": 11,
+    "candidate": {
+      "name": "depth2",
+      "max_depth": 2,
+      "n_estimators": 80,
+      "learning_rate": 0.05
+    },
+    "train_rows": 15836,
+    "validation_rows": 2958,
+    "origin": "2017-05-30",
+    "training_keys_sha256": "5408675bf3f6d92d500e8d44ac3bd8f0af959a4376f05541b6e1523c7ba08d6f",
+    "model_path": "results/ayush_replication/models/xgboost/annual_2017_seed11.ubj",
+    "model_sha256": "a0dcc9206d8bfc086b5b5f904280bb218ccd81987e6b848c7e387404bead5d39"
+  },
+  {
+    "family": "xgboost",
+    "fold": "annual_2017",
+    "seed": 29,
+    "candidate": {
+      "name": "depth2",
+      "max_depth": 2,
+      "n_estimators": 80,
+      "learning_rate": 0.05
+    },
+    "train_rows": 15836,
+    "validation_rows": 2958,
+    "origin": "2017-05-30",
+    "training_keys_sha256": "5408675bf3f6d92d500e8d44ac3bd8f0af959a4376f05541b6e1523c7ba08d6f",
+    "model_path": "results/ayush_replication/models/xgboost/annual_2017_seed29.ubj",
+    "model_sha256": "e5f036615d00fc6b9f0670a940815f9e14605fdd56672bcffe2097468cfb7f15"
+  },
+  {
+    "family": "xgboost",
+    "fold": "annual_2017",
+    "seed": 47,
+    "candidate": {
+      "name": "depth2",
+      "max_depth": 2,
+      "n_estimators": 80,
+      "learning_rate": 0.05
+    },
+    "train_rows": 15836,
+    "validation_rows": 2958,
+    "origin": "2017-05-30",
+    "training_keys_sha256": "5408675bf3f6d92d500e8d44ac3bd8f0af959a4376f05541b6e1523c7ba08d6f",
+    "model_path": "results/ayush_replication/models/xgboost/annual_2017_seed47.ubj",
+    "model_sha256": "e751707ebe46bda97ad99ac9c467ba5b98d3a54ffba8edfcd245354fb4978bc0"
+  },
+  {
+    "family": "logistic",
+    "fold": "annual_2018",
+    "seed": 11,
+    "candidate": {
+      "name": "C1",
+      "C": 1.0
+    },
+    "train_rows": 18712,
+    "validation_rows": 3028,
+    "origin": "2018-05-30",
+    "training_keys_sha256": "2189791d97612ddbd7dea4569d66f5e733c8ebbd03ff53107a6cb77aba81902d",
+    "model_path": "results/ayush_replication/models/logistic/annual_2018.json",
+    "model_sha256": "ae3822605eab867be0646f375858b1710090638c26fb5d6660f218cd1e380748"
+  },
+  {
+    "family": "xgboost",
+    "fold": "annual_2018",
+    "seed": 11,
+    "candidate": {
+      "name": "depth2",
+      "max_depth": 2,
+      "n_estimators": 80,
+      "learning_rate": 0.05
+    },
+    "train_rows": 18712,
+    "validation_rows": 3028,
+    "origin": "2018-05-30",
+    "training_keys_sha256": "2189791d97612ddbd7dea4569d66f5e733c8ebbd03ff53107a6cb77aba81902d",
+    "model_path": "results/ayush_replication/models/xgboost/annual_2018_seed11.ubj",
+    "model_sha256": "b51a79fd63cf1d94ff9416f381a28ed347ef6c14b17953037e78805d4dd66c0e"
+  },
+  {
+    "family": "xgboost",
+    "fold": "annual_2018",
+    "seed": 29,
+    "candidate": {
+      "name": "depth2",
+      "max_depth": 2,
+      "n_estimators": 80,
+      "learning_rate": 0.05
+    },
+    "train_rows": 18712,
+    "validation_rows": 3028,
+    "origin": "2018-05-30",
+    "training_keys_sha256": "2189791d97612ddbd7dea4569d66f5e733c8ebbd03ff53107a6cb77aba81902d",
+    "model_path": "results/ayush_replication/models/xgboost/annual_2018_seed29.ubj",
+    "model_sha256": "740405639d700dc04c1e29f2169f4d8e2b3ab49810b8b399756c6d51073b1141"
+  },
+  {
+    "family": "xgboost",
+    "fold": "annual_2018",
+    "seed": 47,
+    "candidate": {
+      "name": "depth2",
+      "max_depth": 2,
+      "n_estimators": 80,
+      "learning_rate": 0.05
+    },
+    "train_rows": 18712,
+    "validation_rows": 3028,
+    "origin": "2018-05-30",
+    "training_keys_sha256": "2189791d97612ddbd7dea4569d66f5e733c8ebbd03ff53107a6cb77aba81902d",
+    "model_path": "results/ayush_replication/models/xgboost/annual_2018_seed47.ubj",
+    "model_sha256": "b9ec125c63581137efcb16a744df821e75fbb7884dc059f9b817b081c18ee0f8"
+  },
+  {
+    "family": "logistic",
+    "fold": "annual_2019",
+    "seed": 11,
+    "candidate": {
+      "name": "C1",
+      "C": 1.0
+    },
+    "train_rows": 21670,
+    "validation_rows": 3125,
+    "origin": "2019-05-30",
+    "training_keys_sha256": "9de4f6173a70dd2335bcfb4c60cbe9a0ef2708b6bca23f45d364084c3be2941a",
+    "model_path": "results/ayush_replication/models/logistic/annual_2019.json",
+    "model_sha256": "2e9618f44def2d5f4b2512da84b11433e4cb1827a0e961027c8a994aecf92aa7"
+  },
+  {
+    "family": "xgboost",
+    "fold": "annual_2019",
+    "seed": 11,
+    "candidate": {
+      "name": "depth2",
+      "max_depth": 2,
+      "n_estimators": 80,
+      "learning_rate": 0.05
+    },
+    "train_rows": 21670,
+    "validation_rows": 3125,
+    "origin": "2019-05-30",
+    "training_keys_sha256": "9de4f6173a70dd2335bcfb4c60cbe9a0ef2708b6bca23f45d364084c3be2941a",
+    "model_path": "results/ayush_replication/models/xgboost/annual_2019_seed11.ubj",
+    "model_sha256": "f9c7333ec70f2db68e97edd42e6240c6ed31e4ca8cee09253f497565a15cf732"
+  },
+  {
+    "family": "xgboost",
+    "fold": "annual_2019",
+    "seed": 29,
+    "candidate": {
+      "name": "depth2",
+      "max_depth": 2,
+      "n_estimators": 80,
+      "learning_rate": 0.05
+    },
+    "train_rows": 21670,
+    "validation_rows": 3125,
+    "origin": "2019-05-30",
+    "training_keys_sha256": "9de4f6173a70dd2335bcfb4c60cbe9a0ef2708b6bca23f45d364084c3be2941a",
+    "model_path": "results/ayush_replication/models/xgboost/annual_2019_seed29.ubj",
+    "model_sha256": "5ca2108311dd5f425b0d41675b1a86e56c4a8b0a047d02da9aabd5cdc0348240"
+  },
+  {
+    "family": "xgboost",
+    "fold": "annual_2019",
+    "seed": 47,
+    "candidate": {
+      "name": "depth2",
+      "max_depth": 2,
+      "n_estimators": 80,
+      "learning_rate": 0.05
+    },
+    "train_rows": 21670,
+    "validation_rows": 3125,
+    "origin": "2019-05-30",
+    "training_keys_sha256": "9de4f6173a70dd2335bcfb4c60cbe9a0ef2708b6bca23f45d364084c3be2941a",
+    "model_path": "results/ayush_replication/models/xgboost/annual_2019_seed47.ubj",
+    "model_sha256": "d53d5ad0e52e9272f4e88af6d4c3fb6cbc7810930a1dadd7f8a1fd4ee3f12c3d"
+  },
+  {
+    "family": "logistic",
+    "fold": "annual_2020",
+    "seed": 11,
+    "candidate": {
+      "name": "C1",
+      "C": 1.0
+    },
+    "train_rows": 24698,
+    "validation_rows": 3496,
+    "origin": "2020-05-30",
+    "training_keys_sha256": "2d795124e571c9e04080061fe71072a2e2d0c3a87331b9e74d3030d443920ad4",
+    "model_path": "results/ayush_replication/models/logistic/annual_2020.json",
+    "model_sha256": "11e9d5ffc9ecd0683b3a30a25124c94f7355545c717886c2797f1206548ccdea"
+  },
+  {
+    "family": "xgboost",
+    "fold": "annual_2020",
+    "seed": 11,
+    "candidate": {
+      "name": "depth2",
+      "max_depth": 2,
+      "n_estimators": 80,
+      "learning_rate": 0.05
+    },
+    "train_rows": 24698,
+    "validation_rows": 3496,
+    "origin": "2020-05-30",
+    "training_keys_sha256": "2d795124e571c9e04080061fe71072a2e2d0c3a87331b9e74d3030d443920ad4",
+    "model_path": "results/ayush_replication/models/xgboost/annual_2020_seed11.ubj",
+    "model_sha256": "2dd369cfb9cae7bda9873f086c8cd65d511818d0f8c5a5b76547b3ac1ca92907"
+  },
+  {
+    "family": "xgboost",
+    "fold": "annual_2020",
+    "seed": 29,
+    "candidate": {
+      "name": "depth2",
+      "max_depth": 2,
+      "n_estimators": 80,
+      "learning_rate": 0.05
+    },
+    "train_rows": 24698,
+    "validation_rows": 3496,
+    "origin": "2020-05-30",
+    "training_keys_sha256": "2d795124e571c9e04080061fe71072a2e2d0c3a87331b9e74d3030d443920ad4",
+    "model_path": "results/ayush_replication/models/xgboost/annual_2020_seed29.ubj",
+    "model_sha256": "6bbf526b700dcc77967f612b669404f8962117290da58f759cc71b9d46ab38e1"
+  },
+  {
+    "family": "xgboost",
+    "fold": "annual_2020",
+    "seed": 47,
+    "candidate": {
+      "name": "depth2",
+      "max_depth": 2,
+      "n_estimators": 80,
+      "learning_rate": 0.05
+    },
+    "train_rows": 24698,
+    "validation_rows": 3496,
+    "origin": "2020-05-30",
+    "training_keys_sha256": "2d795124e571c9e04080061fe71072a2e2d0c3a87331b9e74d3030d443920ad4",
+    "model_path": "results/ayush_replication/models/xgboost/annual_2020_seed47.ubj",
+    "model_sha256": "abf609236c1676d911afb0bcf58608a72ead6410df4a835cb0ea8d8271a4769d"
+  }
+]

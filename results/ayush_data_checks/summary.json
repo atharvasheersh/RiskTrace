@@ -1,0 +1,47 @@
+{
+  "owner": "Ayush Sinha",
+  "banks_allocated": 807,
+  "banks_collected": 807,
+  "bank_quarters": 25822,
+  "quarters": 64,
+  "complete_banks": 807,
+  "usable_bank_quarters": 25660,
+  "usable_count_matches_register": 807,
+  "blocking_issues": 0,
+  "ledger_rows": 3310,
+  "values_compared_with_freeze": 523974,
+  "value_differences_in_unchanged_quarters": 0,
+  "quarters_revised_since_freeze": [
+    "20221231",
+    "20230331",
+    "20230630",
+    "20251231"
+  ],
+  "revision_replay": {
+    "test_records_replayed": 12783,
+    "saved_forecasts": 12783,
+    "changed_records": 0,
+    "changed_records_owned": 0
+  },
+  "failures_added_since_freeze": [
+    {
+      "FIN": "10554",
+      "FAILDATE": "8/21/2026",
+      "CERT": 33802,
+      "RESTYPE1": "PA",
+      "NAME": "TIOGA-FRANKLIN SAVINGS BANK",
+      "ID": "4118"
+    },
+    {
+      "FIN": "10555",
+      "FAILDATE": "9/25/2026",
+      "CERT": 58590,
+      "RESTYPE1": "PA",
+      "NAME": "NANO BANC",
+      "ID": "4119"
+    }
+  ],
+  "collection_path": "data/ayush/ayush_bank_panel.csv.gz",
+  "collection_sha256": "0ed9a7d2227529308b122c8967a9c531e908f0e821c17cdb8c59903a62326a29",
+  "units": "USD thousands; NETINC is year to date"
+}

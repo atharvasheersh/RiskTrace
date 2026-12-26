@@ -1,0 +1,106 @@
+{
+  "command": "python -m risktrace_ayush.evaluate",
+  "code_commit": "92bba5c39d90fdc46346a5071ccb1be015199e87",
+  "code_clean": true,
+  "configuration": {
+    "target_false_alarm_rates": [
+      0.005,
+      0.01,
+      0.02,
+      0.05
+    ],
+    "bins": 10,
+    "bootstrap_draws": 1000,
+    "bootstrap_seed": 20261224
+  },
+  "dataset": {
+    "parent": "analysis-v1-15e5448d4a96",
+    "scope": "development reports 2010Q1-2020Q4",
+    "rows": 31533,
+    "banks": 1312,
+    "outcome_cutoff": "2026-08-25",
+    "source": "frozen FDIC response bytes, SHA-256 verified per file",
+    "panel_sha256": "1cb852e89e6bbbbb021633057b5ec3d8d7ea91725d9cf9bae0253fd0b7ffccb7"
+  },
+  "environment": {
+    "python": "3.12.10",
+    "lock_sha256": "a68ece8a085c0ffdf46168302a751cceac69e4ddff72924387ee8995d36ded98",
+    "versions": {
+      "numpy": "2.2.6",
+      "pandas": "2.2.3",
+      "scipy": "1.15.3",
+      "scikit-learn": "1.6.1",
+      "xgboost": "2.1.4",
+      "torch": "2.6.0+cpu"
+    }
+  },
+  "outputs": [
+    {
+      "path": "results/ayush_evaluation/bank_bootstrap.csv",
+      "sha256": "bedfa7c6c3d8e18bb29d54d050eb6553951fddaa1406d10b19f94bad698a52a0",
+      "bytes": 473
+    },
+    {
+      "path": "results/ayush_evaluation/chronological_thresholds.csv",
+      "sha256": "25e8751ddc1290bfe1500f879ca51e9dbfdecc91924ac7f57d0fed430c3fdf46",
+      "bytes": 1736
+    },
+    {
+      "path": "results/ayush_evaluation/failed_bank_warnings.csv",
+      "sha256": "04dc39c5e883abd2d9f708f2fdbc1df4685efc186cd8c225b6e921e8195aaa04",
+      "bytes": 1845
+    },
+    {
+      "path": "results/ayush_evaluation/figures/chronological_false_alarms.png",
+      "sha256": "d591b07c320255b516e656a66ff4407c0c5a92a45b4727929788d6aea1c66ffb",
+      "bytes": 69453
+    },
+    {
+      "path": "results/ayush_evaluation/figures/reliability.png",
+      "sha256": "24221b8838492d8efbb08a56558ecf6f153c8ea03ab7d5c33b6884ea44b0e1c7",
+      "bytes": 90036
+    },
+    {
+      "path": "results/ayush_evaluation/operating_points.csv",
+      "sha256": "7f554b75ced334fcfddf92aa5fb3d5645e362d9386e3d73c7a0c9a9fc4e211cf",
+      "bytes": 1479
+    },
+    {
+      "path": "results/ayush_evaluation/performance.csv",
+      "sha256": "e60c63d0df13030025639285fdf768374b7c23b8a7f5b8bead226ba0aec077fa",
+      "bytes": 460
+    },
+    {
+      "path": "results/ayush_evaluation/recalibration_by_fold.csv",
+      "sha256": "ce5bf29de3608130451d1b176c48e5f9e67712e01738f32b12be078d31e83374",
+      "bytes": 5131
+    },
+    {
+      "path": "results/ayush_evaluation/recalibration_summary.csv",
+      "sha256": "bc742fd52c4f3444aaefc2822b972f0ab21dd286d9380cf48735a2a9784c24a8",
+      "bytes": 648
+    },
+    {
+      "path": "results/ayush_evaluation/reliability.csv",
+      "sha256": "b11253560975f1e247e76be48623830a1d7e8284c3669e869c3c809de5dfbef2",
+      "bytes": 2467
+    },
+    {
+      "path": "results/ayush_evaluation/threshold_rule_comparison.csv",
+      "sha256": "d26773263a70a653f1f8d2e9eeb30119b93be08c5a7089bc61f943d014415870",
+      "bytes": 942
+    },
+    {
+      "path": "results/ayush_evaluation/yearly_at_pooled_threshold.csv",
+      "sha256": "aaff1673180aa910fe9b49cbdf87dad41b52be07d368bcdfe372efb65f8c277a",
+      "bytes": 2266
+    }
+  ],
+  "checks_passed": [
+    "Every recalibration and chronological threshold uses outcomes matured before the forecast origin",
+    "Distinct failed banks counted separately from positive quarters"
+  ],
+  "unresolved": [
+    "Six failed banks cannot identify a calibration slope reliably"
+  ]
+}

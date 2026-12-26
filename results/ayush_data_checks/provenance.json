@@ -1,0 +1,138 @@
+{
+  "command": "python -m risktrace_ayush.check_data",
+  "code_commit": "92bba5c39d90fdc46346a5071ccb1be015199e87",
+  "code_clean": true,
+  "configuration": {
+    "rules": {
+      "duplicate_key": [
+        "blocking",
+        "Reject. Never keep an arbitrary copy."
+      ],
+      "invalid_report_date": [
+        "blocking",
+        "Reject. Reports are quarter-end."
+      ],
+      "outside_allocation": [
+        "blocking",
+        "Remove. The bank belongs to the other owner."
+      ],
+      "unexpected_key": [
+        "blocking",
+        "Remove or justify. Not an eligible record."
+      ],
+      "missing_key": [
+        "blocking",
+        "Collect the absent bank-quarter."
+      ],
+      "missing_value": [
+        "exclude",
+        "Leave null. Do not fill with zero."
+      ],
+      "accounting_identity": [
+        "exclude",
+        "Keep and flag. ASSET must equal LIAB + EQTOT."
+      ],
+      "negative_balance": [
+        "exclude",
+        "Keep and flag. Confirm against the filed Call Report."
+      ],
+      "ratio_undefined": [
+        "exclude",
+        "Leave undefined. Zero-loan banks have no noncurrent ratio."
+      ],
+      "ratio_impossible": [
+        "exclude",
+        "Keep and flag. The components exceed their total."
+      ],
+      "negative_equity": [
+        "review",
+        "Keep. Negative book equity is plausible distress."
+      ],
+      "deposit_scope": [
+        "review",
+        "Do not derive an uninsured ratio before checking scope."
+      ],
+      "scale_jump": [
+        "review",
+        "Check for a merger before suspecting a unit error."
+      ],
+      "repeated_values": [
+        "review",
+        "Check whether the previous quarter was copied forward."
+      ],
+      "rssd_change": [
+        "review",
+        "Do not splice histories. Reset recurrent state."
+      ],
+      "shared_rssd": [
+        "review",
+        "Do not join on RSSDID alone."
+      ],
+      "source_revised": [
+        "review",
+        "Keep the frozen value. Adopt the revision only as a new dataset version."
+      ],
+      "failure_after_freeze": [
+        "review",
+        "Do not relabel the freeze. Include in the next dataset version."
+      ],
+      "equity_definition": [
+        "note",
+        "Use EQTOT for the identity and the equity ratio."
+      ]
+    }
+  },
+  "dataset": {
+    "source": "FDIC BankFind Suite API",
+    "manifest": "data/manifests/ayush_sources.json"
+  },
+  "environment": {
+    "python": "3.12.10",
+    "lock_sha256": "a68ece8a085c0ffdf46168302a751cceac69e4ddff72924387ee8995d36ded98",
+    "versions": {
+      "numpy": "2.2.6",
+      "pandas": "2.2.3",
+      "scipy": "1.15.3",
+      "scikit-learn": "1.6.1",
+      "xgboost": "2.1.4",
+      "torch": "2.6.0+cpu"
+    }
+  },
+  "outputs": [
+    {
+      "path": "results/ayush_data_checks/bank_coverage.csv",
+      "sha256": "3d19188e7df66f1f5ad7c4772f2e19d8234e1752f286fe2c712731c9a6e8406a",
+      "bytes": 68646
+    },
+    {
+      "path": "results/ayush_data_checks/discrepancy_ledger.csv",
+      "sha256": "09e9050112f1601dc2f4dd2821d13bb1545b2eedbef7009b50c4a10f4dd87bec",
+      "bytes": 661648
+    },
+    {
+      "path": "results/ayush_data_checks/ledger_summary.csv",
+      "sha256": "c6c7c611961a3f127e2acf1b3e1a51fb8673825ce89219eba05925de42dc3820",
+      "bytes": 251
+    },
+    {
+      "path": "results/ayush_data_checks/revised_records.csv",
+      "sha256": "8edd0a3faa7489822b4b2aa40539baea323bdd7236aa8ee3e5aa4df466f787e4",
+      "bytes": 38
+    },
+    {
+      "path": "results/ayush_data_checks/summary.json",
+      "sha256": "ab14d69c54d54745d25711d8fe98c8ec6cd9d7de66feb9bc740b284ffe93f6cf",
+      "bytes": 1188
+    }
+  ],
+  "checks_passed": [
+    "Allocation recomputed from the hash rule",
+    "Every allocated bank-quarter collected once",
+    "Values equal the frozen snapshot in every restorable quarter",
+    "Source totals equal returned rows"
+  ],
+  "unresolved": [
+    "Frozen values for the revised quarters are not recoverable from the public API",
+    "Merger dates behind scale jumps need a structure-history source"
+  ]
+}

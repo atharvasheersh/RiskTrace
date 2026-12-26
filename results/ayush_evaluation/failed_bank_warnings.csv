@@ -1,0 +1,19 @@
+CERT,failure_date,positive_quarters,alerted_quarters,detected,earliest_possible_days,first_alert_days,sustained_alert_days,highest_probability,family,rule
+14318,2013-09-13,4,4,True,288,288.0,288.0,0.1234628771474593,logistic,pooled 1% (retrospective)
+30003,2017-05-05,2,2,True,340,340.0,340.0,0.3037307990888994,logistic,pooled 1% (retrospective)
+32102,2015-02-27,4,4,True,363,363.0,363.0,0.0540505101535911,logistic,pooled 1% (retrospective)
+3731,2012-11-02,1,1,True,156,156.0,156.0,0.3632943083265422,logistic,pooled 1% (retrospective)
+58302,2017-04-28,4,1,True,333,58.0,58.0,0.988676926120782,logistic,pooled 1% (retrospective)
+916,2014-10-24,2,2,True,329,329.0,329.0,0.8477204079438223,logistic,pooled 1% (retrospective)
+30003,2017-05-05,2,2,True,340,340.0,340.0,0.3037307990888994,logistic,matured earlier forecasts
+32102,2015-02-27,3,0,False,273,,,0.0540505101535911,logistic,matured earlier forecasts
+58302,2017-04-28,4,1,True,333,58.0,58.0,0.988676926120782,logistic,matured earlier forecasts
+14318,2013-09-13,4,4,True,288,288.0,288.0,0.24902137617270148,xgboost,pooled 1% (retrospective)
+30003,2017-05-05,2,2,True,340,340.0,340.0,0.07428888976573943,xgboost,pooled 1% (retrospective)
+32102,2015-02-27,4,2,True,363,182.0,182.0,0.10532899449268973,xgboost,pooled 1% (retrospective)
+3731,2012-11-02,1,1,True,156,156.0,156.0,0.6237598856290182,xgboost,pooled 1% (retrospective)
+58302,2017-04-28,4,1,True,333,58.0,58.0,0.4061233500639598,xgboost,pooled 1% (retrospective)
+916,2014-10-24,2,2,True,329,329.0,329.0,0.6019645929336548,xgboost,pooled 1% (retrospective)
+30003,2017-05-05,2,2,True,340,340.0,340.0,0.07428888976573943,xgboost,matured earlier forecasts
+32102,2015-02-27,3,0,False,273,,,0.10532899449268973,xgboost,matured earlier forecasts
+58302,2017-04-28,4,1,True,333,58.0,58.0,0.4061233500639598,xgboost,matured earlier forecasts

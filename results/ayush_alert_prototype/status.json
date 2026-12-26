@@ -1,0 +1,41 @@
+{
+  "rule_met": true,
+  "refit_max_abs_error": 1.9787826543993248e-08,
+  "local_max_abs_error": 3.096926010082157e-08,
+  "alerts_by_seed": {
+    "11": 271,
+    "29": 272,
+    "47": 271
+  },
+  "alerts_with_failure_by_seed": {
+    "11": 11,
+    "29": 12,
+    "47": 11
+  },
+  "alerts_no_single_edge_supports": 0.09950859950859951,
+  "b_lowers_risk_edges": 0.1928746928746929,
+  "predicted_class_is_nonfailure_for_alerts": 1.0,
+  "thresholds": {
+    "11": 0.0076642423,
+    "29": 0.012385621,
+    "47": 0.01486541
+  },
+  "skipped_group_probes": [
+    {
+      "seed": 11,
+      "reason": "edit breaks an accounting constraint",
+      "records": 85
+    },
+    {
+      "seed": 29,
+      "reason": "edit breaks an accounting constraint",
+      "records": 87
+    },
+    {
+      "seed": 47,
+      "reason": "edit breaks an accounting constraint",
+      "records": 77
+    }
+  ],
+  "target_agreement": "pending confirmation by Atharva"
+}

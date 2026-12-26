@@ -1,0 +1,1297 @@
+[
+  {
+    "group": "full",
+    "endpoint": "failures",
+    "filters": "FAILDATE:[2010-01-01 TO 2026-10-27]",
+    "url": "https://api.fdic.gov/banks/failures?filters=FAILDATE%3A%5B2010-01-01+TO+2026-10-27%5D&fields=CERT%2CNAME%2CFAILDATE%2CRESTYPE1%2CFIN&limit=10000&offset=0&sort_by=FAILDATE&sort_order=ASC&format=json",
+    "retrieved_utc": "2026-12-24T15:49:57.252007+00:00",
+    "source_index": {
+      "name": "failures_1796671769087",
+      "createTimestamp": "2026-12-07T19:29:29Z"
+    },
+    "total": 386,
+    "frozen_total": 384,
+    "sha256": "5c27744438722441c79f97648b3df79d36a473388a385673528e9ba693959daa",
+    "frozen_sha256": "6b0603d5eba830ed303d3ed06983a8ed2f5891e8be3dc0df854bc109b5bfc2c6",
+    "restored_matches_frozen": true,
+    "records_added_since_freeze": [
+      {
+        "FIN": "10554",
+        "FAILDATE": "8/21/2026",
+        "CERT": 33802,
+        "RESTYPE1": "PA",
+        "NAME": "TIOGA-FRANKLIN SAVINGS BANK",
+        "ID": "4118"
+      },
+      {
+        "FIN": "10555",
+        "FAILDATE": "9/25/2026",
+        "CERT": 58590,
+        "RESTYPE1": "PA",
+        "NAME": "NANO BANC",
+        "ID": "4119"
+      }
+    ],
+    "frozen_path": "data/raw/failures_035ac60466f9ea14b08e490f.json"
+  },
+  {
+    "group": "full",
+    "endpoint": "financials",
+    "filters": "REPDTE:20100331 AND ASSET:[1000000 TO 249999999] AND BKCLASS:(N OR NM OR SM OR SB OR SI OR SL)",
+    "url": "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20100331+AND+ASSET%3A%5B1000000+TO+249999999%5D+AND+BKCLASS%3A%28N+OR+NM+OR+SM+OR+SB+OR+SI+OR+SL%29&fields=CERT%2CREPDTE%2CNAME%2CRSSDID%2CSTALP%2CBKCLASS%2CINSAGNT1%2CASSET%2CLIAB%2CEQ%2CEQTOT%2CDEP%2CDEPDOM%2CDEPUNINS%2CDEPINS%2CCHBAL%2CLNLSNET%2CLNLSGR%2CNCLNLS%2CSC%2CSCAF%2CNETINC&limit=10000&offset=0&sort_by=CERT&sort_order=ASC&format=json",
+    "retrieved_utc": "2026-12-24T15:49:59.985184+00:00",
+    "source_index": {
+      "name": "risview_20261119164126",
+      "createTimestamp": "2026-11-19T16:41:28Z"
+    },
+    "total": 674,
+    "frozen_total": 674,
+    "sha256": "3f4817ffd064b9b5b6ae5f08999e90119fe6317dc5a5e0c73a2fbd4d0f45d540",
+    "frozen_sha256": "2cebaaaf46d7a31d4931c9ad6b4c326c50a2fe9b3252695361c6134b3a1327fb",
+    "restored_matches_frozen": true,
+    "records_added_since_freeze": [],
+    "frozen_path": "data/raw/financials_eb15fcda58987cb5834c988e.json"
+  },
+  {
+    "group": "full",
+    "endpoint": "financials",
+    "filters": "REPDTE:20100630 AND ASSET:[1000000 TO 249999999] AND BKCLASS:(N OR NM OR SM OR SB OR SI OR SL)",
+    "url": "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20100630+AND+ASSET%3A%5B1000000+TO+249999999%5D+AND+BKCLASS%3A%28N+OR+NM+OR+SM+OR+SB+OR+SI+OR+SL%29&fields=CERT%2CREPDTE%2CNAME%2CRSSDID%2CSTALP%2CBKCLASS%2CINSAGNT1%2CASSET%2CLIAB%2CEQ%2CEQTOT%2CDEP%2CDEPDOM%2CDEPUNINS%2CDEPINS%2CCHBAL%2CLNLSNET%2CLNLSGR%2CNCLNLS%2CSC%2CSCAF%2CNETINC&limit=10000&offset=0&sort_by=CERT&sort_order=ASC&format=json",
+    "retrieved_utc": "2026-12-24T15:50:01.016428+00:00",
+    "source_index": {
+      "name": "risview_20261119164126",
+      "createTimestamp": "2026-11-19T16:41:28Z"
+    },
+    "total": 654,
+    "frozen_total": 654,
+    "sha256": "00fd2bee7415ee2106e2422e72cef2db020ff93559541a695d4d156e3cf6589e",
+    "frozen_sha256": "bd911c194abccb029e2fdcc5b56ae6c28e4e9ea7ec6a8ff03b545f61fcbea080",
+    "restored_matches_frozen": true,
+    "records_added_since_freeze": [],
+    "frozen_path": "data/raw/financials_fd0382ac4acf2519f56d3ec9.json"
+  },
+  {
+    "group": "full",
+    "endpoint": "financials",
+    "filters": "REPDTE:20100930 AND ASSET:[1000000 TO 249999999] AND BKCLASS:(N OR NM OR SM OR SB OR SI OR SL)",
+    "url": "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20100930+AND+ASSET%3A%5B1000000+TO+249999999%5D+AND+BKCLASS%3A%28N+OR+NM+OR+SM+OR+SB+OR+SI+OR+SL%29&fields=CERT%2CREPDTE%2CNAME%2CRSSDID%2CSTALP%2CBKCLASS%2CINSAGNT1%2CASSET%2CLIAB%2CEQ%2CEQTOT%2CDEP%2CDEPDOM%2CDEPUNINS%2CDEPINS%2CCHBAL%2CLNLSNET%2CLNLSGR%2CNCLNLS%2CSC%2CSCAF%2CNETINC&limit=10000&offset=0&sort_by=CERT&sort_order=ASC&format=json",
+    "retrieved_utc": "2026-12-24T15:50:01.372309+00:00",
+    "source_index": {
+      "name": "risview_20261119164126",
+      "createTimestamp": "2026-11-19T16:41:28Z"
+    },
+    "total": 659,
+    "frozen_total": 659,
+    "sha256": "06a16e6b0244a5bd915787fb4bb1d39c397095dd32000b2ba3eda387ea266fe3",
+    "frozen_sha256": "942227675d186d54688752e1f50e27275b6a66a71debf8f21c8535875b397aea",
+    "restored_matches_frozen": true,
+    "records_added_since_freeze": [],
+    "frozen_path": "data/raw/financials_1d766d96f8c49e2d50bdc3c1.json"
+  },
+  {
+    "group": "full",
+    "endpoint": "financials",
+    "filters": "REPDTE:20101231 AND ASSET:[1000000 TO 249999999] AND BKCLASS:(N OR NM OR SM OR SB OR SI OR SL)",
+    "url": "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20101231+AND+ASSET%3A%5B1000000+TO+249999999%5D+AND+BKCLASS%3A%28N+OR+NM+OR+SM+OR+SB+OR+SI+OR+SL%29&fields=CERT%2CREPDTE%2CNAME%2CRSSDID%2CSTALP%2CBKCLASS%2CINSAGNT1%2CASSET%2CLIAB%2CEQ%2CEQTOT%2CDEP%2CDEPDOM%2CDEPUNINS%2CDEPINS%2CCHBAL%2CLNLSNET%2CLNLSGR%2CNCLNLS%2CSC%2CSCAF%2CNETINC&limit=10000&offset=0&sort_by=CERT&sort_order=ASC&format=json",
+    "retrieved_utc": "2026-12-24T15:50:00.614821+00:00",
+    "source_index": {
+      "name": "risview_20261119164126",
+      "createTimestamp": "2026-11-19T16:41:28Z"
+    },
+    "total": 660,
+    "frozen_total": 660,
+    "sha256": "cf2ae7a6ae26950e8ddf1e30128fe5fa86d8cb51d2cd2525b50800c3f8b715cc",
+    "frozen_sha256": "457fb47f505c2b8e3450a4a69ce0b8503d0e64a510c5f26947e1eb7d33ae5123",
+    "restored_matches_frozen": true,
+    "records_added_since_freeze": [],
+    "frozen_path": "data/raw/financials_309665d57cdc27ec1226a2cd.json"
+  },
+  {
+    "group": "full",
+    "endpoint": "financials",
+    "filters": "REPDTE:20110331 AND ASSET:[1000000 TO 249999999] AND BKCLASS:(N OR NM OR SM OR SB OR SI OR SL)",
+    "url": "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20110331+AND+ASSET%3A%5B1000000+TO+249999999%5D+AND+BKCLASS%3A%28N+OR+NM+OR+SM+OR+SB+OR+SI+OR+SL%29&fields=CERT%2CREPDTE%2CNAME%2CRSSDID%2CSTALP%2CBKCLASS%2CINSAGNT1%2CASSET%2CLIAB%2CEQ%2CEQTOT%2CDEP%2CDEPDOM%2CDEPUNINS%2CDEPINS%2CCHBAL%2CLNLSNET%2CLNLSGR%2CNCLNLS%2CSC%2CSCAF%2CNETINC&limit=10000&offset=0&sort_by=CERT&sort_order=ASC&format=json",
+    "retrieved_utc": "2026-12-24T15:50:03.797171+00:00",
+    "source_index": {
+      "name": "risview_20261119164126",
+      "createTimestamp": "2026-11-19T16:41:28Z"
+    },
+    "total": 664,
+    "frozen_total": 664,
+    "sha256": "84d220e8e91a36c79cce497857d05a97cded1d583ad2d74b81ff46db0b9ee23e",
+    "frozen_sha256": "21fb1f9d70ce9bfe86478c61158f593470433ffef727cb2e9bf174d8c66a29df",
+    "restored_matches_frozen": true,
+    "records_added_since_freeze": [],
+    "frozen_path": "data/raw/financials_93baa3c1a152d1fe5e456d46.json"
+  },
+  {
+    "group": "full",
+    "endpoint": "financials",
+    "filters": "REPDTE:20110630 AND ASSET:[1000000 TO 249999999] AND BKCLASS:(N OR NM OR SM OR SB OR SI OR SL)",
+    "url": "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20110630+AND+ASSET%3A%5B1000000+TO+249999999%5D+AND+BKCLASS%3A%28N+OR+NM+OR+SM+OR+SB+OR+SI+OR+SL%29&fields=CERT%2CREPDTE%2CNAME%2CRSSDID%2CSTALP%2CBKCLASS%2CINSAGNT1%2CASSET%2CLIAB%2CEQ%2CEQTOT%2CDEP%2CDEPDOM%2CDEPUNINS%2CDEPINS%2CCHBAL%2CLNLSNET%2CLNLSGR%2CNCLNLS%2CSC%2CSCAF%2CNETINC&limit=10000&offset=0&sort_by=CERT&sort_order=ASC&format=json",
+    "retrieved_utc": "2026-12-24T15:50:05.203725+00:00",
+    "source_index": {
+      "name": "risview_20261119164126",
+      "createTimestamp": "2026-11-19T16:41:28Z"
+    },
+    "total": 661,
+    "frozen_total": 661,
+    "sha256": "82233e6a9bfe03c6f480c7379801d7a044666c2e635a2041eca24cf7218345a7",
+    "frozen_sha256": "96b04534a6489a7ee344c951130fa009ffb54720864525ab4c26a5b54b40a87a",
+    "restored_matches_frozen": true,
+    "records_added_since_freeze": [],
+    "frozen_path": "data/raw/financials_29902bee04a0f7d63b9fac67.json"
+  },
+  {
+    "group": "full",
+    "endpoint": "financials",
+    "filters": "REPDTE:20110930 AND ASSET:[1000000 TO 249999999] AND BKCLASS:(N OR NM OR SM OR SB OR SI OR SL)",
+    "url": "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20110930+AND+ASSET%3A%5B1000000+TO+249999999%5D+AND+BKCLASS%3A%28N+OR+NM+OR+SM+OR+SB+OR+SI+OR+SL%29&fields=CERT%2CREPDTE%2CNAME%2CRSSDID%2CSTALP%2CBKCLASS%2CINSAGNT1%2CASSET%2CLIAB%2CEQ%2CEQTOT%2CDEP%2CDEPDOM%2CDEPUNINS%2CDEPINS%2CCHBAL%2CLNLSNET%2CLNLSGR%2CNCLNLS%2CSC%2CSCAF%2CNETINC&limit=10000&offset=0&sort_by=CERT&sort_order=ASC&format=json",
+    "retrieved_utc": "2026-12-24T15:50:05.832617+00:00",
+    "source_index": {
+      "name": "risview_20261119164126",
+      "createTimestamp": "2026-11-19T16:41:28Z"
+    },
+    "total": 660,
+    "frozen_total": 660,
+    "sha256": "1786981c5d1aa8a211d9504b6c0ec17f6dbc11ded67acd473f180ce68f52e74c",
+    "frozen_sha256": "fae89873027b3af2b1c3b8da627b1c86b812c1728a992f3499c2cebd93446b1a",
+    "restored_matches_frozen": true,
+    "records_added_since_freeze": [],
+    "frozen_path": "data/raw/financials_425c6c4deed34c79f1de135c.json"
+  },
+  {
+    "group": "full",
+    "endpoint": "financials",
+    "filters": "REPDTE:20111231 AND ASSET:[1000000 TO 249999999] AND BKCLASS:(N OR NM OR SM OR SB OR SI OR SL)",
+    "url": "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20111231+AND+ASSET%3A%5B1000000+TO+249999999%5D+AND+BKCLASS%3A%28N+OR+NM+OR+SM+OR+SB+OR+SI+OR+SL%29&fields=CERT%2CREPDTE%2CNAME%2CRSSDID%2CSTALP%2CBKCLASS%2CINSAGNT1%2CASSET%2CLIAB%2CEQ%2CEQTOT%2CDEP%2CDEPDOM%2CDEPUNINS%2CDEPINS%2CCHBAL%2CLNLSNET%2CLNLSGR%2CNCLNLS%2CSC%2CSCAF%2CNETINC&limit=10000&offset=0&sort_by=CERT&sort_order=ASC&format=json",
+    "retrieved_utc": "2026-12-24T15:50:06.094799+00:00",
+    "source_index": {
+      "name": "risview_20261119164126",
+      "createTimestamp": "2026-11-19T16:41:28Z"
+    },
+    "total": 651,
+    "frozen_total": 651,
+    "sha256": "3079e59e2dd3419830292bc40517c3f94aa8118dfd9708cba5c3f2d1e44be8ac",
+    "frozen_sha256": "31320e4643083409463cd523914d71634553af94de4fe875d81f044bae65acc6",
+    "restored_matches_frozen": true,
+    "records_added_since_freeze": [],
+    "frozen_path": "data/raw/financials_20b9a09d7d5a3307f3821d1f.json"
+  },
+  {
+    "group": "full",
+    "endpoint": "financials",
+    "filters": "REPDTE:20120331 AND ASSET:[1000000 TO 249999999] AND BKCLASS:(N OR NM OR SM OR SB OR SI OR SL)",
+    "url": "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20120331+AND+ASSET%3A%5B1000000+TO+249999999%5D+AND+BKCLASS%3A%28N+OR+NM+OR+SM+OR+SB+OR+SI+OR+SL%29&fields=CERT%2CREPDTE%2CNAME%2CRSSDID%2CSTALP%2CBKCLASS%2CINSAGNT1%2CASSET%2CLIAB%2CEQ%2CEQTOT%2CDEP%2CDEPDOM%2CDEPUNINS%2CDEPINS%2CCHBAL%2CLNLSNET%2CLNLSGR%2CNCLNLS%2CSC%2CSCAF%2CNETINC&limit=10000&offset=0&sort_by=CERT&sort_order=ASC&format=json",
+    "retrieved_utc": "2026-12-24T15:50:06.056149+00:00",
+    "source_index": {
+      "name": "risview_20261119164126",
+      "createTimestamp": "2026-11-19T16:41:28Z"
+    },
+    "total": 658,
+    "frozen_total": 658,
+    "sha256": "3cd922e35289655dfeef5e758f0155c0dc2ace53dfcc71b18c4303d992c50e63",
+    "frozen_sha256": "90325ae7d4c2722aa63595c3a7fe858fcde77b7fac07302b937c1093928c1498",
+    "restored_matches_frozen": true,
+    "records_added_since_freeze": [],
+    "frozen_path": "data/raw/financials_89335532adfade2c12cceeee.json"
+  },
+  {
+    "group": "full",
+    "endpoint": "financials",
+    "filters": "REPDTE:20120630 AND ASSET:[1000000 TO 249999999] AND BKCLASS:(N OR NM OR SM OR SB OR SI OR SL)",
+    "url": "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20120630+AND+ASSET%3A%5B1000000+TO+249999999%5D+AND+BKCLASS%3A%28N+OR+NM+OR+SM+OR+SB+OR+SI+OR+SL%29&fields=CERT%2CREPDTE%2CNAME%2CRSSDID%2CSTALP%2CBKCLASS%2CINSAGNT1%2CASSET%2CLIAB%2CEQ%2CEQTOT%2CDEP%2CDEPDOM%2CDEPUNINS%2CDEPINS%2CCHBAL%2CLNLSNET%2CLNLSGR%2CNCLNLS%2CSC%2CSCAF%2CNETINC&limit=10000&offset=0&sort_by=CERT&sort_order=ASC&format=json",
+    "retrieved_utc": "2026-12-24T15:50:09.148485+00:00",
+    "source_index": {
+      "name": "risview_20261119164126",
+      "createTimestamp": "2026-11-19T16:41:28Z"
+    },
+    "total": 653,
+    "frozen_total": 653,
+    "sha256": "06125d50a0461e8dc3dec9c12551027172bd0d18b7053da060c20334c721413e",
+    "frozen_sha256": "c563636aeba9d1582ee5b30138e14a0951e54c03e3e53690a82c41e8dd7f2e81",
+    "restored_matches_frozen": true,
+    "records_added_since_freeze": [],
+    "frozen_path": "data/raw/financials_7ecf4dc4babf27cc8930ca9c.json"
+  },
+  {
+    "group": "full",
+    "endpoint": "financials",
+    "filters": "REPDTE:20120930 AND ASSET:[1000000 TO 249999999] AND BKCLASS:(N OR NM OR SM OR SB OR SI OR SL)",
+    "url": "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20120930+AND+ASSET%3A%5B1000000+TO+249999999%5D+AND+BKCLASS%3A%28N+OR+NM+OR+SM+OR+SB+OR+SI+OR+SL%29&fields=CERT%2CREPDTE%2CNAME%2CRSSDID%2CSTALP%2CBKCLASS%2CINSAGNT1%2CASSET%2CLIAB%2CEQ%2CEQTOT%2CDEP%2CDEPDOM%2CDEPUNINS%2CDEPINS%2CCHBAL%2CLNLSNET%2CLNLSGR%2CNCLNLS%2CSC%2CSCAF%2CNETINC&limit=10000&offset=0&sort_by=CERT&sort_order=ASC&format=json",
+    "retrieved_utc": "2026-12-24T15:50:09.114267+00:00",
+    "source_index": {
+      "name": "risview_20261119164126",
+      "createTimestamp": "2026-11-19T16:41:28Z"
+    },
+    "total": 652,
+    "frozen_total": 652,
+    "sha256": "7791a3913026d7c0f07841149fb663157ed74af80c0f3818efa87ccb8a7a89af",
+    "frozen_sha256": "bc33e4cb1ae673949ebd7c38de52e1c1ebb1db14738a7418b33e40194112e27b",
+    "restored_matches_frozen": true,
+    "records_added_since_freeze": [],
+    "frozen_path": "data/raw/financials_8f69cfa357accc560dea48d8.json"
+  },
+  {
+    "group": "full",
+    "endpoint": "financials",
+    "filters": "REPDTE:20121231 AND ASSET:[1000000 TO 249999999] AND BKCLASS:(N OR NM OR SM OR SB OR SI OR SL)",
+    "url": "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20121231+AND+ASSET%3A%5B1000000+TO+249999999%5D+AND+BKCLASS%3A%28N+OR+NM+OR+SM+OR+SB+OR+SI+OR+SL%29&fields=CERT%2CREPDTE%2CNAME%2CRSSDID%2CSTALP%2CBKCLASS%2CINSAGNT1%2CASSET%2CLIAB%2CEQ%2CEQTOT%2CDEP%2CDEPDOM%2CDEPUNINS%2CDEPINS%2CCHBAL%2CLNLSNET%2CLNLSGR%2CNCLNLS%2CSC%2CSCAF%2CNETINC&limit=10000&offset=0&sort_by=CERT&sort_order=ASC&format=json",
+    "retrieved_utc": "2026-12-24T15:50:10.119100+00:00",
+    "source_index": {
+      "name": "risview_20261119164126",
+      "createTimestamp": "2026-11-19T16:41:28Z"
+    },
+    "total": 654,
+    "frozen_total": 654,
+    "sha256": "39f58cbbb38b9ed7c3ba4ecf6442c8adff6c6422c741e79e4c96533348073a6e",
+    "frozen_sha256": "c108a53ede44697950a7c453208a8122f7e9ce6644e7b2f3dc31a2bfd816cb70",
+    "restored_matches_frozen": true,
+    "records_added_since_freeze": [],
+    "frozen_path": "data/raw/financials_34ae9a05a42511d65894c0ed.json"
+  },
+  {
+    "group": "full",
+    "endpoint": "financials",
+    "filters": "REPDTE:20130331 AND ASSET:[1000000 TO 249999999] AND BKCLASS:(N OR NM OR SM OR SB OR SI OR SL)",
+    "url": "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20130331+AND+ASSET%3A%5B1000000+TO+249999999%5D+AND+BKCLASS%3A%28N+OR+NM+OR+SM+OR+SB+OR+SI+OR+SL%29&fields=CERT%2CREPDTE%2CNAME%2CRSSDID%2CSTALP%2CBKCLASS%2CINSAGNT1%2CASSET%2CLIAB%2CEQ%2CEQTOT%2CDEP%2CDEPDOM%2CDEPUNINS%2CDEPINS%2CCHBAL%2CLNLSNET%2CLNLSGR%2CNCLNLS%2CSC%2CSCAF%2CNETINC&limit=10000&offset=0&sort_by=CERT&sort_order=ASC&format=json",
+    "retrieved_utc": "2026-12-24T15:50:10.455441+00:00",
+    "source_index": {
+      "name": "risview_20261119164126",
+      "createTimestamp": "2026-11-19T16:41:28Z"
+    },
+    "total": 655,
+    "frozen_total": 655,
+    "sha256": "819600f7544f3497d51dc93be8b5587e3a02e9a09a6446a2591f291240df609a",
+    "frozen_sha256": "7027099c22a614d7d20060bdfc4984517bd793ab4fbe2080a2c0297b4e04bb17",
+    "restored_matches_frozen": true,
+    "records_added_since_freeze": [],
+    "frozen_path": "data/raw/financials_e04dc5015c9e3b8b8f4ba961.json"
+  },
+  {
+    "group": "full",
+    "endpoint": "financials",
+    "filters": "REPDTE:20130630 AND ASSET:[1000000 TO 249999999] AND BKCLASS:(N OR NM OR SM OR SB OR SI OR SL)",
+    "url": "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20130630+AND+ASSET%3A%5B1000000+TO+249999999%5D+AND+BKCLASS%3A%28N+OR+NM+OR+SM+OR+SB+OR+SI+OR+SL%29&fields=CERT%2CREPDTE%2CNAME%2CRSSDID%2CSTALP%2CBKCLASS%2CINSAGNT1%2CASSET%2CLIAB%2CEQ%2CEQTOT%2CDEP%2CDEPDOM%2CDEPUNINS%2CDEPINS%2CCHBAL%2CLNLSNET%2CLNLSGR%2CNCLNLS%2CSC%2CSCAF%2CNETINC&limit=10000&offset=0&sort_by=CERT&sort_order=ASC&format=json",
+    "retrieved_utc": "2026-12-24T15:50:13.747777+00:00",
+    "source_index": {
+      "name": "risview_20261119164126",
+      "createTimestamp": "2026-11-19T16:41:28Z"
+    },
+    "total": 646,
+    "frozen_total": 646,
+    "sha256": "303e681212ea672f1987be179470f6d4c7f15365d67e9a350361a367ff75529b",
+    "frozen_sha256": "911148f6b89fbe2a7c4704ee3e6042dcfdfeb9d50fe5eaf1d2efc874f14af086",
+    "restored_matches_frozen": true,
+    "records_added_since_freeze": [],
+    "frozen_path": "data/raw/financials_abc43b69bf3e14ccc2fa3213.json"
+  },
+  {
+    "group": "full",
+    "endpoint": "financials",
+    "filters": "REPDTE:20130930 AND ASSET:[1000000 TO 249999999] AND BKCLASS:(N OR NM OR SM OR SB OR SI OR SL)",
+    "url": "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20130930+AND+ASSET%3A%5B1000000+TO+249999999%5D+AND+BKCLASS%3A%28N+OR+NM+OR+SM+OR+SB+OR+SI+OR+SL%29&fields=CERT%2CREPDTE%2CNAME%2CRSSDID%2CSTALP%2CBKCLASS%2CINSAGNT1%2CASSET%2CLIAB%2CEQ%2CEQTOT%2CDEP%2CDEPDOM%2CDEPUNINS%2CDEPINS%2CCHBAL%2CLNLSNET%2CLNLSGR%2CNCLNLS%2CSC%2CSCAF%2CNETINC&limit=10000&offset=0&sort_by=CERT&sort_order=ASC&format=json",
+    "retrieved_utc": "2026-12-24T15:50:16.397153+00:00",
+    "source_index": {
+      "name": "risview_20261119164126",
+      "createTimestamp": "2026-11-19T16:41:28Z"
+    },
+    "total": 661,
+    "frozen_total": 661,
+    "sha256": "48c5486ec27fda1d6c366c0eac5526906ac2c624030ca13fb420d31fc04d0acd",
+    "frozen_sha256": "09df2e7514073dfd053ae9713dcc233686ccb6f1de22e8a51f23407ea69e7c12",
+    "restored_matches_frozen": true,
+    "records_added_since_freeze": [],
+    "frozen_path": "data/raw/financials_b0c95716763033c51caf9293.json"
+  },
+  {
+    "group": "full",
+    "endpoint": "financials",
+    "filters": "REPDTE:20131231 AND ASSET:[1000000 TO 249999999] AND BKCLASS:(N OR NM OR SM OR SB OR SI OR SL)",
+    "url": "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20131231+AND+ASSET%3A%5B1000000+TO+249999999%5D+AND+BKCLASS%3A%28N+OR+NM+OR+SM+OR+SB+OR+SI+OR+SL%29&fields=CERT%2CREPDTE%2CNAME%2CRSSDID%2CSTALP%2CBKCLASS%2CINSAGNT1%2CASSET%2CLIAB%2CEQ%2CEQTOT%2CDEP%2CDEPDOM%2CDEPUNINS%2CDEPINS%2CCHBAL%2CLNLSNET%2CLNLSGR%2CNCLNLS%2CSC%2CSCAF%2CNETINC&limit=10000&offset=0&sort_by=CERT&sort_order=ASC&format=json",
+    "retrieved_utc": "2026-12-24T16:00:59.078793+00:00",
+    "source_index": {
+      "name": "risview_20261119164126",
+      "createTimestamp": "2026-11-19T16:41:28Z"
+    },
+    "total": 659,
+    "frozen_total": 659,
+    "sha256": "2d53dcc07c0a51b4a0da7d22a3842c6e69ae05b19581035b6feabc32d6de17af",
+    "frozen_sha256": "2fcd90229d6f17466778f2c6be620bb205cab3496b425582278a611fe52907f6",
+    "restored_matches_frozen": true,
+    "records_added_since_freeze": [],
+    "frozen_path": "data/raw/financials_91d361ac3371048eca09660e.json"
+  },
+  {
+    "group": "full",
+    "endpoint": "financials",
+    "filters": "REPDTE:20140331 AND ASSET:[1000000 TO 249999999] AND BKCLASS:(N OR NM OR SM OR SB OR SI OR SL)",
+    "url": "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20140331+AND+ASSET%3A%5B1000000+TO+249999999%5D+AND+BKCLASS%3A%28N+OR+NM+OR+SM+OR+SB+OR+SI+OR+SL%29&fields=CERT%2CREPDTE%2CNAME%2CRSSDID%2CSTALP%2CBKCLASS%2CINSAGNT1%2CASSET%2CLIAB%2CEQ%2CEQTOT%2CDEP%2CDEPDOM%2CDEPUNINS%2CDEPINS%2CCHBAL%2CLNLSNET%2CLNLSGR%2CNCLNLS%2CSC%2CSCAF%2CNETINC&limit=10000&offset=0&sort_by=CERT&sort_order=ASC&format=json",
+    "retrieved_utc": "2026-12-24T16:00:59.086111+00:00",
+    "source_index": {
+      "name": "risview_20261119164126",
+      "createTimestamp": "2026-11-19T16:41:28Z"
+    },
+    "total": 663,
+    "frozen_total": 663,
+    "sha256": "e877619a6bb6f02a4d96f7c834f1a0891007b29e96daa96d65808fed4b6534aa",
+    "frozen_sha256": "227b28afc4ff906642079e34b07759a14baef42eac94a521158145e0f0a9ea8a",
+    "restored_matches_frozen": true,
+    "records_added_since_freeze": [],
+    "frozen_path": "data/raw/financials_acd1e091522337b7d2a0b72f.json"
+  },
+  {
+    "group": "full",
+    "endpoint": "financials",
+    "filters": "REPDTE:20140630 AND ASSET:[1000000 TO 249999999] AND BKCLASS:(N OR NM OR SM OR SB OR SI OR SL)",
+    "url": "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20140630+AND+ASSET%3A%5B1000000+TO+249999999%5D+AND+BKCLASS%3A%28N+OR+NM+OR+SM+OR+SB+OR+SI+OR+SL%29&fields=CERT%2CREPDTE%2CNAME%2CRSSDID%2CSTALP%2CBKCLASS%2CINSAGNT1%2CASSET%2CLIAB%2CEQ%2CEQTOT%2CDEP%2CDEPDOM%2CDEPUNINS%2CDEPINS%2CCHBAL%2CLNLSNET%2CLNLSGR%2CNCLNLS%2CSC%2CSCAF%2CNETINC&limit=10000&offset=0&sort_by=CERT&sort_order=ASC&format=json",
+    "retrieved_utc": "2026-12-24T16:00:59.087324+00:00",
+    "source_index": {
+      "name": "risview_20261119164126",
+      "createTimestamp": "2026-11-19T16:41:28Z"
+    },
+    "total": 666,
+    "frozen_total": 666,
+    "sha256": "26c28362878e5219bd90b5403f252d99b447bd699c58ddd5482c132e03c157a2",
+    "frozen_sha256": "141a9e8a3a8309f69afe601b53a41b89d97adb4f31fee1a47d94546503f840d9",
+    "restored_matches_frozen": true,
+    "records_added_since_freeze": [],
+    "frozen_path": "data/raw/financials_5229df63124ddd4a4e35171c.json"
+  },
+  {
+    "group": "full",
+    "endpoint": "financials",
+    "filters": "REPDTE:20140930 AND ASSET:[1000000 TO 249999999] AND BKCLASS:(N OR NM OR SM OR SB OR SI OR SL)",
+    "url": "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20140930+AND+ASSET%3A%5B1000000+TO+249999999%5D+AND+BKCLASS%3A%28N+OR+NM+OR+SM+OR+SB+OR+SI+OR+SL%29&fields=CERT%2CREPDTE%2CNAME%2CRSSDID%2CSTALP%2CBKCLASS%2CINSAGNT1%2CASSET%2CLIAB%2CEQ%2CEQTOT%2CDEP%2CDEPDOM%2CDEPUNINS%2CDEPINS%2CCHBAL%2CLNLSNET%2CLNLSGR%2CNCLNLS%2CSC%2CSCAF%2CNETINC&limit=10000&offset=0&sort_by=CERT&sort_order=ASC&format=json",
+    "retrieved_utc": "2026-12-24T16:45:32.365008+00:00",
+    "source_index": {
+      "name": "risview_20261119164126",
+      "createTimestamp": "2026-11-19T16:41:28Z"
+    },
+    "total": 675,
+    "frozen_total": 675,
+    "sha256": "4b6378dd790a8ac6475040c5abca04347b1712b95353dd4acfe91dd3b3ec5b0e",
+    "frozen_sha256": "7288e4ded4e83bf69e39735a53ca7b54418573f029f972bbfdf19bdfcb8430b6",
+    "restored_matches_frozen": true,
+    "records_added_since_freeze": [],
+    "frozen_path": "data/raw/financials_0e398803408520b33be06b7a.json"
+  },
+  {
+    "group": "full",
+    "endpoint": "financials",
+    "filters": "REPDTE:20141231 AND ASSET:[1000000 TO 249999999] AND BKCLASS:(N OR NM OR SM OR SB OR SI OR SL)",
+    "url": "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20141231+AND+ASSET%3A%5B1000000+TO+249999999%5D+AND+BKCLASS%3A%28N+OR+NM+OR+SM+OR+SB+OR+SI+OR+SL%29&fields=CERT%2CREPDTE%2CNAME%2CRSSDID%2CSTALP%2CBKCLASS%2CINSAGNT1%2CASSET%2CLIAB%2CEQ%2CEQTOT%2CDEP%2CDEPDOM%2CDEPUNINS%2CDEPINS%2CCHBAL%2CLNLSNET%2CLNLSGR%2CNCLNLS%2CSC%2CSCAF%2CNETINC&limit=10000&offset=0&sort_by=CERT&sort_order=ASC&format=json",
+    "retrieved_utc": "2026-12-24T16:45:32.591154+00:00",
+    "source_index": {
+      "name": "risview_20261119164126",
+      "createTimestamp": "2026-11-19T16:41:28Z"
+    },
+    "total": 672,
+    "frozen_total": 672,
+    "sha256": "231d1aa5b463881908bdcc0c3dfb09daa0928c04a43eb943d060c76d322c152a",
+    "frozen_sha256": "ebec89cdbbae3987bbb308cc42d99d27d3ce33285ec7b7c87f8a4f40a07fa53b",
+    "restored_matches_frozen": true,
+    "records_added_since_freeze": [],
+    "frozen_path": "data/raw/financials_1a72a2992983cac537aa2623.json"
+  },
+  {
+    "group": "full",
+    "endpoint": "financials",
+    "filters": "REPDTE:20150331 AND ASSET:[1000000 TO 249999999] AND BKCLASS:(N OR NM OR SM OR SB OR SI OR SL)",
+    "url": "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20150331+AND+ASSET%3A%5B1000000+TO+249999999%5D+AND+BKCLASS%3A%28N+OR+NM+OR+SM+OR+SB+OR+SI+OR+SL%29&fields=CERT%2CREPDTE%2CNAME%2CRSSDID%2CSTALP%2CBKCLASS%2CINSAGNT1%2CASSET%2CLIAB%2CEQ%2CEQTOT%2CDEP%2CDEPDOM%2CDEPUNINS%2CDEPINS%2CCHBAL%2CLNLSNET%2CLNLSGR%2CNCLNLS%2CSC%2CSCAF%2CNETINC&limit=10000&offset=0&sort_by=CERT&sort_order=ASC&format=json",
+    "retrieved_utc": "2026-12-24T16:45:32.501407+00:00",
+    "source_index": {
+      "name": "risview_20261119164126",
+      "createTimestamp": "2026-11-19T16:41:28Z"
+    },
+    "total": 685,
+    "frozen_total": 685,
+    "sha256": "cc8b99dd668ab9b27b440835aa2690d69f5094ac65c3d39afe69aec9afea9672",
+    "frozen_sha256": "f2b8608772c9effa8864d3189af02c8155dd33aba989597b2e51ef2f6c5912b2",
+    "restored_matches_frozen": true,
+    "records_added_since_freeze": [],
+    "frozen_path": "data/raw/financials_ba42b43890433d475a0d7e05.json"
+  },
+  {
+    "group": "full",
+    "endpoint": "financials",
+    "filters": "REPDTE:20150630 AND ASSET:[1000000 TO 249999999] AND BKCLASS:(N OR NM OR SM OR SB OR SI OR SL)",
+    "url": "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20150630+AND+ASSET%3A%5B1000000+TO+249999999%5D+AND+BKCLASS%3A%28N+OR+NM+OR+SM+OR+SB+OR+SI+OR+SL%29&fields=CERT%2CREPDTE%2CNAME%2CRSSDID%2CSTALP%2CBKCLASS%2CINSAGNT1%2CASSET%2CLIAB%2CEQ%2CEQTOT%2CDEP%2CDEPDOM%2CDEPUNINS%2CDEPINS%2CCHBAL%2CLNLSNET%2CLNLSGR%2CNCLNLS%2CSC%2CSCAF%2CNETINC&limit=10000&offset=0&sort_by=CERT&sort_order=ASC&format=json",
+    "retrieved_utc": "2026-12-24T16:45:32.553196+00:00",
+    "source_index": {
+      "name": "risview_20261119164126",
+      "createTimestamp": "2026-11-19T16:41:28Z"
+    },
+    "total": 693,
+    "frozen_total": 693,
+    "sha256": "bc257d0d5c651917eb6c473df4c51c261f26cc569c6f48df827c5d4fd82475e3",
+    "frozen_sha256": "f4577eb27403982a0b8c8239b2a82f7ce4859df471040d33ed3cff33d31e5830",
+    "restored_matches_frozen": true,
+    "records_added_since_freeze": [],
+    "frozen_path": "data/raw/financials_f26194b377ae6888b802da2d.json"
+  },
+  {
+    "group": "full",
+    "endpoint": "financials",
+    "filters": "REPDTE:20150930 AND ASSET:[1000000 TO 249999999] AND BKCLASS:(N OR NM OR SM OR SB OR SI OR SL)",
+    "url": "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20150930+AND+ASSET%3A%5B1000000+TO+249999999%5D+AND+BKCLASS%3A%28N+OR+NM+OR+SM+OR+SB+OR+SI+OR+SL%29&fields=CERT%2CREPDTE%2CNAME%2CRSSDID%2CSTALP%2CBKCLASS%2CINSAGNT1%2CASSET%2CLIAB%2CEQ%2CEQTOT%2CDEP%2CDEPDOM%2CDEPUNINS%2CDEPINS%2CCHBAL%2CLNLSNET%2CLNLSGR%2CNCLNLS%2CSC%2CSCAF%2CNETINC&limit=10000&offset=0&sort_by=CERT&sort_order=ASC&format=json",
+    "retrieved_utc": "2026-12-24T16:45:32.727539+00:00",
+    "source_index": {
+      "name": "risview_20261119164126",
+      "createTimestamp": "2026-11-19T16:41:28Z"
+    },
+    "total": 698,
+    "frozen_total": 698,
+    "sha256": "10935010b1cf09f232a3d8612125c3f496867073d593176ca4ab782a36b846c5",
+    "frozen_sha256": "7107e04fc9399de12ce0cbdc746285ad40611354fd2704136a95e7c38047771b",
+    "restored_matches_frozen": true,
+    "records_added_since_freeze": [],
+    "frozen_path": "data/raw/financials_d5d65771e239f4e4966f19a4.json"
+  },
+  {
+    "group": "full",
+    "endpoint": "financials",
+    "filters": "REPDTE:20151231 AND ASSET:[1000000 TO 249999999] AND BKCLASS:(N OR NM OR SM OR SB OR SI OR SL)",
+    "url": "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20151231+AND+ASSET%3A%5B1000000+TO+249999999%5D+AND+BKCLASS%3A%28N+OR+NM+OR+SM+OR+SB+OR+SI+OR+SL%29&fields=CERT%2CREPDTE%2CNAME%2CRSSDID%2CSTALP%2CBKCLASS%2CINSAGNT1%2CASSET%2CLIAB%2CEQ%2CEQTOT%2CDEP%2CDEPDOM%2CDEPUNINS%2CDEPINS%2CCHBAL%2CLNLSNET%2CLNLSGR%2CNCLNLS%2CSC%2CSCAF%2CNETINC&limit=10000&offset=0&sort_by=CERT&sort_order=ASC&format=json",
+    "retrieved_utc": "2026-12-24T16:44:09.412666+00:00",
+    "source_index": {
+      "name": "risview_20261119164126",
+      "createTimestamp": "2026-11-19T16:41:28Z"
+    },
+    "total": 694,
+    "frozen_total": 694,
+    "sha256": "a8ce69c82de53c88dcf7d257d1aa69ad57bc9b973f5510bec5a5523706730689",
+    "frozen_sha256": "644222f229effed8da3cf928b760fc60489df48ec8289db66dea133470b7e3f1",
+    "restored_matches_frozen": true,
+    "records_added_since_freeze": [],
+    "frozen_path": "data/raw/financials_fdc8c03a8b940de93da3bfc3.json"
+  },
+  {
+    "group": "full",
+    "endpoint": "financials",
+    "filters": "REPDTE:20160331 AND ASSET:[1000000 TO 249999999] AND BKCLASS:(N OR NM OR SM OR SB OR SI OR SL)",
+    "url": "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20160331+AND+ASSET%3A%5B1000000+TO+249999999%5D+AND+BKCLASS%3A%28N+OR+NM+OR+SM+OR+SB+OR+SI+OR+SL%29&fields=CERT%2CREPDTE%2CNAME%2CRSSDID%2CSTALP%2CBKCLASS%2CINSAGNT1%2CASSET%2CLIAB%2CEQ%2CEQTOT%2CDEP%2CDEPDOM%2CDEPUNINS%2CDEPINS%2CCHBAL%2CLNLSNET%2CLNLSGR%2CNCLNLS%2CSC%2CSCAF%2CNETINC&limit=10000&offset=0&sort_by=CERT&sort_order=ASC&format=json",
+    "retrieved_utc": "2026-12-24T16:44:10.168654+00:00",
+    "source_index": {
+      "name": "risview_20261119164126",
+      "createTimestamp": "2026-11-19T16:41:28Z"
+    },
+    "total": 716,
+    "frozen_total": 716,
+    "sha256": "6ef66c55ffaa2e253e3a5f1e16202068b18411466f242fd21921cb10c90c5f49",
+    "frozen_sha256": "063d37aedc591b807bc80ade7b6166935c9d5c6943333492bd1c02397a088426",
+    "restored_matches_frozen": true,
+    "records_added_since_freeze": [],
+    "frozen_path": "data/raw/financials_c120a86bae91ffda210a5928.json"
+  },
+  {
+    "group": "full",
+    "endpoint": "financials",
+    "filters": "REPDTE:20160630 AND ASSET:[1000000 TO 249999999] AND BKCLASS:(N OR NM OR SM OR SB OR SI OR SL)",
+    "url": "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20160630+AND+ASSET%3A%5B1000000+TO+249999999%5D+AND+BKCLASS%3A%28N+OR+NM+OR+SM+OR+SB+OR+SI+OR+SL%29&fields=CERT%2CREPDTE%2CNAME%2CRSSDID%2CSTALP%2CBKCLASS%2CINSAGNT1%2CASSET%2CLIAB%2CEQ%2CEQTOT%2CDEP%2CDEPDOM%2CDEPUNINS%2CDEPINS%2CCHBAL%2CLNLSNET%2CLNLSGR%2CNCLNLS%2CSC%2CSCAF%2CNETINC&limit=10000&offset=0&sort_by=CERT&sort_order=ASC&format=json",
+    "retrieved_utc": "2026-12-24T16:44:08.924307+00:00",
+    "source_index": {
+      "name": "risview_20261119164126",
+      "createTimestamp": "2026-11-19T16:41:28Z"
+    },
+    "total": 721,
+    "frozen_total": 721,
+    "sha256": "91a39422609e36d2df25718a0f97f0b717e1ae9f1256d4bd671a04b4d857a9b3",
+    "frozen_sha256": "2d2bffbed558c37a9220fad3712757eb346f2ed1460b01e5914deced4048bcfe",
+    "restored_matches_frozen": true,
+    "records_added_since_freeze": [],
+    "frozen_path": "data/raw/financials_00e2438731936c932bf06cfe.json"
+  },
+  {
+    "group": "full",
+    "endpoint": "financials",
+    "filters": "REPDTE:20160930 AND ASSET:[1000000 TO 249999999] AND BKCLASS:(N OR NM OR SM OR SB OR SI OR SL)",
+    "url": "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20160930+AND+ASSET%3A%5B1000000+TO+249999999%5D+AND+BKCLASS%3A%28N+OR+NM+OR+SM+OR+SB+OR+SI+OR+SL%29&fields=CERT%2CREPDTE%2CNAME%2CRSSDID%2CSTALP%2CBKCLASS%2CINSAGNT1%2CASSET%2CLIAB%2CEQ%2CEQTOT%2CDEP%2CDEPDOM%2CDEPUNINS%2CDEPINS%2CCHBAL%2CLNLSNET%2CLNLSGR%2CNCLNLS%2CSC%2CSCAF%2CNETINC&limit=10000&offset=0&sort_by=CERT&sort_order=ASC&format=json",
+    "retrieved_utc": "2026-12-24T16:44:08.677284+00:00",
+    "source_index": {
+      "name": "risview_20261119164126",
+      "createTimestamp": "2026-11-19T16:41:28Z"
+    },
+    "total": 725,
+    "frozen_total": 725,
+    "sha256": "50f86ed4e3512d2cfed41b8bdadf87952e643894fbbb073fc0b9c15f3def1bb7",
+    "frozen_sha256": "20d4cb1694f7a44cdbe2cacb948f4630d470d8c975ae5f6e8bf226836f80b25f",
+    "restored_matches_frozen": true,
+    "records_added_since_freeze": [],
+    "frozen_path": "data/raw/financials_d11e610790a69e1d9473a675.json"
+  },
+  {
+    "group": "full",
+    "endpoint": "financials",
+    "filters": "REPDTE:20161231 AND ASSET:[1000000 TO 249999999] AND BKCLASS:(N OR NM OR SM OR SB OR SI OR SL)",
+    "url": "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20161231+AND+ASSET%3A%5B1000000+TO+249999999%5D+AND+BKCLASS%3A%28N+OR+NM+OR+SM+OR+SB+OR+SI+OR+SL%29&fields=CERT%2CREPDTE%2CNAME%2CRSSDID%2CSTALP%2CBKCLASS%2CINSAGNT1%2CASSET%2CLIAB%2CEQ%2CEQTOT%2CDEP%2CDEPDOM%2CDEPUNINS%2CDEPINS%2CCHBAL%2CLNLSNET%2CLNLSGR%2CNCLNLS%2CSC%2CSCAF%2CNETINC&limit=10000&offset=0&sort_by=CERT&sort_order=ASC&format=json",
+    "retrieved_utc": "2026-12-24T16:44:09.585778+00:00",
+    "source_index": {
+      "name": "risview_20261119164126",
+      "createTimestamp": "2026-11-19T16:41:28Z"
+    },
+    "total": 726,
+    "frozen_total": 726,
+    "sha256": "a20b8f13295eeec763efe6ff81431ca9352d836408efb98a2de15b3a7cadb0a7",
+    "frozen_sha256": "ce03719827e8d12eebcc80b1ff5ce8a083eb8d4e6cfe83dca2235aee590527a9",
+    "restored_matches_frozen": true,
+    "records_added_since_freeze": [],
+    "frozen_path": "data/raw/financials_078620bbd7daa5b04dbae430.json"
+  },
+  {
+    "group": "full",
+    "endpoint": "financials",
+    "filters": "REPDTE:20170331 AND ASSET:[1000000 TO 249999999] AND BKCLASS:(N OR NM OR SM OR SB OR SI OR SL)",
+    "url": "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20170331+AND+ASSET%3A%5B1000000+TO+249999999%5D+AND+BKCLASS%3A%28N+OR+NM+OR+SM+OR+SB+OR+SI+OR+SL%29&fields=CERT%2CREPDTE%2CNAME%2CRSSDID%2CSTALP%2CBKCLASS%2CINSAGNT1%2CASSET%2CLIAB%2CEQ%2CEQTOT%2CDEP%2CDEPDOM%2CDEPUNINS%2CDEPINS%2CCHBAL%2CLNLSNET%2CLNLSGR%2CNCLNLS%2CSC%2CSCAF%2CNETINC&limit=10000&offset=0&sort_by=CERT&sort_order=ASC&format=json",
+    "retrieved_utc": "2026-12-24T16:44:15.251133+00:00",
+    "source_index": {
+      "name": "risview_20261119164126",
+      "createTimestamp": "2026-11-19T16:41:28Z"
+    },
+    "total": 741,
+    "frozen_total": 741,
+    "sha256": "00eaf56e0d8e27426f962f7d6b2be0f2174df673dbc59d5419931d6e686e7399",
+    "frozen_sha256": "8d462ee6bfc81a60bc9dcb7d5019ac002103b3566b4f54f63bf6bc262d162f1c",
+    "restored_matches_frozen": true,
+    "records_added_since_freeze": [],
+    "frozen_path": "data/raw/financials_35155a8ca505e68ca5d171cd.json"
+  },
+  {
+    "group": "full",
+    "endpoint": "financials",
+    "filters": "REPDTE:20170630 AND ASSET:[1000000 TO 249999999] AND BKCLASS:(N OR NM OR SM OR SB OR SI OR SL)",
+    "url": "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20170630+AND+ASSET%3A%5B1000000+TO+249999999%5D+AND+BKCLASS%3A%28N+OR+NM+OR+SM+OR+SB+OR+SI+OR+SL%29&fields=CERT%2CREPDTE%2CNAME%2CRSSDID%2CSTALP%2CBKCLASS%2CINSAGNT1%2CASSET%2CLIAB%2CEQ%2CEQTOT%2CDEP%2CDEPDOM%2CDEPUNINS%2CDEPINS%2CCHBAL%2CLNLSNET%2CLNLSGR%2CNCLNLS%2CSC%2CSCAF%2CNETINC&limit=10000&offset=0&sort_by=CERT&sort_order=ASC&format=json",
+    "retrieved_utc": "2026-12-24T16:44:15.230867+00:00",
+    "source_index": {
+      "name": "risview_20261119164126",
+      "createTimestamp": "2026-11-19T16:41:28Z"
+    },
+    "total": 743,
+    "frozen_total": 743,
+    "sha256": "0dd891abc629933d13c638169b6390f3c372bfaee4b85f9fb51e5ba109098179",
+    "frozen_sha256": "54e7d259386b538bdae2b9398efc54599b07c6bc0847a36d97ca3b835d68c879",
+    "restored_matches_frozen": true,
+    "records_added_since_freeze": [],
+    "frozen_path": "data/raw/financials_a343ec385dfaaf15573e5453.json"
+  },
+  {
+    "group": "full",
+    "endpoint": "financials",
+    "filters": "REPDTE:20170930 AND ASSET:[1000000 TO 249999999] AND BKCLASS:(N OR NM OR SM OR SB OR SI OR SL)",
+    "url": "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20170930+AND+ASSET%3A%5B1000000+TO+249999999%5D+AND+BKCLASS%3A%28N+OR+NM+OR+SM+OR+SB+OR+SI+OR+SL%29&fields=CERT%2CREPDTE%2CNAME%2CRSSDID%2CSTALP%2CBKCLASS%2CINSAGNT1%2CASSET%2CLIAB%2CEQ%2CEQTOT%2CDEP%2CDEPDOM%2CDEPUNINS%2CDEPINS%2CCHBAL%2CLNLSNET%2CLNLSGR%2CNCLNLS%2CSC%2CSCAF%2CNETINC&limit=10000&offset=0&sort_by=CERT&sort_order=ASC&format=json",
+    "retrieved_utc": "2026-12-24T16:44:15.186873+00:00",
+    "source_index": {
+      "name": "risview_20261119164126",
+      "createTimestamp": "2026-11-19T16:41:28Z"
+    },
+    "total": 747,
+    "frozen_total": 747,
+    "sha256": "50b0584919f8e5f65f2ec24f61cb77c0ef87ec5d9547efa26d84f077a36db7ae",
+    "frozen_sha256": "788479560ec2bff19728083552e02a3f170eb4f33aba115836b30cd6568f6ad6",
+    "restored_matches_frozen": true,
+    "records_added_since_freeze": [],
+    "frozen_path": "data/raw/financials_e9b77621c29e33e84dfdbd5b.json"
+  },
+  {
+    "group": "full",
+    "endpoint": "financials",
+    "filters": "REPDTE:20171231 AND ASSET:[1000000 TO 249999999] AND BKCLASS:(N OR NM OR SM OR SB OR SI OR SL)",
+    "url": "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20171231+AND+ASSET%3A%5B1000000+TO+249999999%5D+AND+BKCLASS%3A%28N+OR+NM+OR+SM+OR+SB+OR+SI+OR+SL%29&fields=CERT%2CREPDTE%2CNAME%2CRSSDID%2CSTALP%2CBKCLASS%2CINSAGNT1%2CASSET%2CLIAB%2CEQ%2CEQTOT%2CDEP%2CDEPDOM%2CDEPUNINS%2CDEPINS%2CCHBAL%2CLNLSNET%2CLNLSGR%2CNCLNLS%2CSC%2CSCAF%2CNETINC&limit=10000&offset=0&sort_by=CERT&sort_order=ASC&format=json",
+    "retrieved_utc": "2026-12-24T16:44:15.231267+00:00",
+    "source_index": {
+      "name": "risview_20261119164126",
+      "createTimestamp": "2026-11-19T16:41:28Z"
+    },
+    "total": 741,
+    "frozen_total": 741,
+    "sha256": "949d64bb27645f32526c1fe228a7569fe3ba57c51fb91d209bc0e8e93a609611",
+    "frozen_sha256": "4d0fd564ebf81fe6ba47901d0de8fe559ff1e0b85f0d970964b115e4eecd2fa3",
+    "restored_matches_frozen": true,
+    "records_added_since_freeze": [],
+    "frozen_path": "data/raw/financials_63134c9724cb56fbf1696a8e.json"
+  },
+  {
+    "group": "full",
+    "endpoint": "financials",
+    "filters": "REPDTE:20180331 AND ASSET:[1000000 TO 249999999] AND BKCLASS:(N OR NM OR SM OR SB OR SI OR SL)",
+    "url": "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20180331+AND+ASSET%3A%5B1000000+TO+249999999%5D+AND+BKCLASS%3A%28N+OR+NM+OR+SM+OR+SB+OR+SI+OR+SL%29&fields=CERT%2CREPDTE%2CNAME%2CRSSDID%2CSTALP%2CBKCLASS%2CINSAGNT1%2CASSET%2CLIAB%2CEQ%2CEQTOT%2CDEP%2CDEPDOM%2CDEPUNINS%2CDEPINS%2CCHBAL%2CLNLSNET%2CLNLSGR%2CNCLNLS%2CSC%2CSCAF%2CNETINC&limit=10000&offset=0&sort_by=CERT&sort_order=ASC&format=json",
+    "retrieved_utc": "2026-12-24T16:44:20.863230+00:00",
+    "source_index": {
+      "name": "risview_20261119164126",
+      "createTimestamp": "2026-11-19T16:41:28Z"
+    },
+    "total": 751,
+    "frozen_total": 751,
+    "sha256": "42cf4dea5d34a1c337a61d896b2da9c81874ca19597fc11bdddbbb3042d2c12a",
+    "frozen_sha256": "b99f651ba930b8c57ae4f88aab08f6ce19ee5c5fbd45e83115b73dc32c246b65",
+    "restored_matches_frozen": true,
+    "records_added_since_freeze": [],
+    "frozen_path": "data/raw/financials_055c4fa091f396d3a640480f.json"
+  },
+  {
+    "group": "full",
+    "endpoint": "financials",
+    "filters": "REPDTE:20180630 AND ASSET:[1000000 TO 249999999] AND BKCLASS:(N OR NM OR SM OR SB OR SI OR SL)",
+    "url": "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20180630+AND+ASSET%3A%5B1000000+TO+249999999%5D+AND+BKCLASS%3A%28N+OR+NM+OR+SM+OR+SB+OR+SI+OR+SL%29&fields=CERT%2CREPDTE%2CNAME%2CRSSDID%2CSTALP%2CBKCLASS%2CINSAGNT1%2CASSET%2CLIAB%2CEQ%2CEQTOT%2CDEP%2CDEPDOM%2CDEPUNINS%2CDEPINS%2CCHBAL%2CLNLSNET%2CLNLSGR%2CNCLNLS%2CSC%2CSCAF%2CNETINC&limit=10000&offset=0&sort_by=CERT&sort_order=ASC&format=json",
+    "retrieved_utc": "2026-12-24T16:44:21.916632+00:00",
+    "source_index": {
+      "name": "risview_20261119164126",
+      "createTimestamp": "2026-11-19T16:41:28Z"
+    },
+    "total": 762,
+    "frozen_total": 762,
+    "sha256": "c00944f5d680854fc34b92943cf6fbd6caa4e440af0debe824f6c66712e2739c",
+    "frozen_sha256": "f6f902edf49bcd5e2dfe7bc1360f18a50f8bb28cc6ca7bced0ce0c18fcf3d414",
+    "restored_matches_frozen": true,
+    "records_added_since_freeze": [],
+    "frozen_path": "data/raw/financials_2d4c2250a6f471255eaeb858.json"
+  },
+  {
+    "group": "full",
+    "endpoint": "financials",
+    "filters": "REPDTE:20180930 AND ASSET:[1000000 TO 249999999] AND BKCLASS:(N OR NM OR SM OR SB OR SI OR SL)",
+    "url": "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20180930+AND+ASSET%3A%5B1000000+TO+249999999%5D+AND+BKCLASS%3A%28N+OR+NM+OR+SM+OR+SB+OR+SI+OR+SL%29&fields=CERT%2CREPDTE%2CNAME%2CRSSDID%2CSTALP%2CBKCLASS%2CINSAGNT1%2CASSET%2CLIAB%2CEQ%2CEQTOT%2CDEP%2CDEPDOM%2CDEPUNINS%2CDEPINS%2CCHBAL%2CLNLSNET%2CLNLSGR%2CNCLNLS%2CSC%2CSCAF%2CNETINC&limit=10000&offset=0&sort_by=CERT&sort_order=ASC&format=json",
+    "retrieved_utc": "2026-12-24T16:44:21.172982+00:00",
+    "source_index": {
+      "name": "risview_20261119164126",
+      "createTimestamp": "2026-11-19T16:41:28Z"
+    },
+    "total": 764,
+    "frozen_total": 764,
+    "sha256": "be61618bbec8239d0bd11af050bc1d22995582447fd96c199771e023117ff996",
+    "frozen_sha256": "7c281a18bdfd0545513251069b51910f0440db786725605319ed08b1e4f3dacc",
+    "restored_matches_frozen": true,
+    "records_added_since_freeze": [],
+    "frozen_path": "data/raw/financials_c8789a6cd69c32e1fa07bfac.json"
+  },
+  {
+    "group": "full",
+    "endpoint": "financials",
+    "filters": "REPDTE:20181231 AND ASSET:[1000000 TO 249999999] AND BKCLASS:(N OR NM OR SM OR SB OR SI OR SL)",
+    "url": "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20181231+AND+ASSET%3A%5B1000000+TO+249999999%5D+AND+BKCLASS%3A%28N+OR+NM+OR+SM+OR+SB+OR+SI+OR+SL%29&fields=CERT%2CREPDTE%2CNAME%2CRSSDID%2CSTALP%2CBKCLASS%2CINSAGNT1%2CASSET%2CLIAB%2CEQ%2CEQTOT%2CDEP%2CDEPDOM%2CDEPUNINS%2CDEPINS%2CCHBAL%2CLNLSNET%2CLNLSGR%2CNCLNLS%2CSC%2CSCAF%2CNETINC&limit=10000&offset=0&sort_by=CERT&sort_order=ASC&format=json",
+    "retrieved_utc": "2026-12-24T16:44:20.671125+00:00",
+    "source_index": {
+      "name": "risview_20261119164126",
+      "createTimestamp": "2026-11-19T16:41:28Z"
+    },
+    "total": 766,
+    "frozen_total": 766,
+    "sha256": "055515bd92c88790df6f71c6bbe8f4d136044384ab5d45776ec006e1b30d7d26",
+    "frozen_sha256": "8d25a8aa2f0380030fb3dfa802c6e4849e042481992e19980ac4c78dbf66f46c",
+    "restored_matches_frozen": true,
+    "records_added_since_freeze": [],
+    "frozen_path": "data/raw/financials_bf99ca607abfac946d6474b5.json"
+  },
+  {
+    "group": "full",
+    "endpoint": "financials",
+    "filters": "REPDTE:20190331 AND ASSET:[1000000 TO 249999999] AND BKCLASS:(N OR NM OR SM OR SB OR SI OR SL)",
+    "url": "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20190331+AND+ASSET%3A%5B1000000+TO+249999999%5D+AND+BKCLASS%3A%28N+OR+NM+OR+SM+OR+SB+OR+SI+OR+SL%29&fields=CERT%2CREPDTE%2CNAME%2CRSSDID%2CSTALP%2CBKCLASS%2CINSAGNT1%2CASSET%2CLIAB%2CEQ%2CEQTOT%2CDEP%2CDEPDOM%2CDEPUNINS%2CDEPINS%2CCHBAL%2CLNLSNET%2CLNLSGR%2CNCLNLS%2CSC%2CSCAF%2CNETINC&limit=10000&offset=0&sort_by=CERT&sort_order=ASC&format=json",
+    "retrieved_utc": "2026-12-24T16:44:20.644246+00:00",
+    "source_index": {
+      "name": "risview_20261119164126",
+      "createTimestamp": "2026-11-19T16:41:28Z"
+    },
+    "total": 780,
+    "frozen_total": 780,
+    "sha256": "c994531ab6899bfccc506851a3f4f7a0415904cfe2078bbc55b076eda8808a55",
+    "frozen_sha256": "5aa02c80acef064396dafdfc0375f9a3dc6b04ec90e17f9a4cc96fcd3c82f3d7",
+    "restored_matches_frozen": true,
+    "records_added_since_freeze": [],
+    "frozen_path": "data/raw/financials_dc535551cf3c46f59a12504b.json"
+  },
+  {
+    "group": "full",
+    "endpoint": "financials",
+    "filters": "REPDTE:20190630 AND ASSET:[1000000 TO 249999999] AND BKCLASS:(N OR NM OR SM OR SB OR SI OR SL)",
+    "url": "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20190630+AND+ASSET%3A%5B1000000+TO+249999999%5D+AND+BKCLASS%3A%28N+OR+NM+OR+SM+OR+SB+OR+SI+OR+SL%29&fields=CERT%2CREPDTE%2CNAME%2CRSSDID%2CSTALP%2CBKCLASS%2CINSAGNT1%2CASSET%2CLIAB%2CEQ%2CEQTOT%2CDEP%2CDEPDOM%2CDEPUNINS%2CDEPINS%2CCHBAL%2CLNLSNET%2CLNLSGR%2CNCLNLS%2CSC%2CSCAF%2CNETINC&limit=10000&offset=0&sort_by=CERT&sort_order=ASC&format=json",
+    "retrieved_utc": "2026-12-24T16:44:26.058913+00:00",
+    "source_index": {
+      "name": "risview_20261119164126",
+      "createTimestamp": "2026-11-19T16:41:28Z"
+    },
+    "total": 783,
+    "frozen_total": 783,
+    "sha256": "4defd3d56f72010626e7feaf17d9baf734470aff53596b47576120d417eec7a8",
+    "frozen_sha256": "3f956b425fc50515d2851f389ef6625b04929532d55e11f14a93103439886768",
+    "restored_matches_frozen": true,
+    "records_added_since_freeze": [],
+    "frozen_path": "data/raw/financials_47186e07bcac9ccf875d0335.json"
+  },
+  {
+    "group": "full",
+    "endpoint": "financials",
+    "filters": "REPDTE:20190930 AND ASSET:[1000000 TO 249999999] AND BKCLASS:(N OR NM OR SM OR SB OR SI OR SL)",
+    "url": "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20190930+AND+ASSET%3A%5B1000000+TO+249999999%5D+AND+BKCLASS%3A%28N+OR+NM+OR+SM+OR+SB+OR+SI+OR+SL%29&fields=CERT%2CREPDTE%2CNAME%2CRSSDID%2CSTALP%2CBKCLASS%2CINSAGNT1%2CASSET%2CLIAB%2CEQ%2CEQTOT%2CDEP%2CDEPDOM%2CDEPUNINS%2CDEPINS%2CCHBAL%2CLNLSNET%2CLNLSGR%2CNCLNLS%2CSC%2CSCAF%2CNETINC&limit=10000&offset=0&sort_by=CERT&sort_order=ASC&format=json",
+    "retrieved_utc": "2026-12-24T16:44:26.310329+00:00",
+    "source_index": {
+      "name": "risview_20261119164126",
+      "createTimestamp": "2026-11-19T16:41:28Z"
+    },
+    "total": 795,
+    "frozen_total": 795,
+    "sha256": "fde4dfce939fbf971decdb078920e1969d9fdc271eeb01bdb756248d920bc500",
+    "frozen_sha256": "8a4a6ffa2824386af32d25d15ccaae5bd21a9fde3607938c89626e140a75aede",
+    "restored_matches_frozen": true,
+    "records_added_since_freeze": [],
+    "frozen_path": "data/raw/financials_a9cde78f1a2fd89238cdcc8c.json"
+  },
+  {
+    "group": "full",
+    "endpoint": "financials",
+    "filters": "REPDTE:20191231 AND ASSET:[1000000 TO 249999999] AND BKCLASS:(N OR NM OR SM OR SB OR SI OR SL)",
+    "url": "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20191231+AND+ASSET%3A%5B1000000+TO+249999999%5D+AND+BKCLASS%3A%28N+OR+NM+OR+SM+OR+SB+OR+SI+OR+SL%29&fields=CERT%2CREPDTE%2CNAME%2CRSSDID%2CSTALP%2CBKCLASS%2CINSAGNT1%2CASSET%2CLIAB%2CEQ%2CEQTOT%2CDEP%2CDEPDOM%2CDEPUNINS%2CDEPINS%2CCHBAL%2CLNLSNET%2CLNLSGR%2CNCLNLS%2CSC%2CSCAF%2CNETINC&limit=10000&offset=0&sort_by=CERT&sort_order=ASC&format=json",
+    "retrieved_utc": "2026-12-24T16:44:26.276427+00:00",
+    "source_index": {
+      "name": "risview_20261119164126",
+      "createTimestamp": "2026-11-19T16:41:28Z"
+    },
+    "total": 786,
+    "frozen_total": 786,
+    "sha256": "d6116f1d594232f436563ce26c3c6e0d729d3dd03a7bbc9346528318bc07ae00",
+    "frozen_sha256": "574beeeab87e0c49be5ed02d6f773597acdd9c1e4e36106da351e38cd3c77b6e",
+    "restored_matches_frozen": true,
+    "records_added_since_freeze": [],
+    "frozen_path": "data/raw/financials_32267c066a2f1ef13f45bc63.json"
+  },
+  {
+    "group": "full",
+    "endpoint": "financials",
+    "filters": "REPDTE:20200331 AND ASSET:[1000000 TO 249999999] AND BKCLASS:(N OR NM OR SM OR SB OR SI OR SL)",
+    "url": "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20200331+AND+ASSET%3A%5B1000000+TO+249999999%5D+AND+BKCLASS%3A%28N+OR+NM+OR+SM+OR+SB+OR+SI+OR+SL%29&fields=CERT%2CREPDTE%2CNAME%2CRSSDID%2CSTALP%2CBKCLASS%2CINSAGNT1%2CASSET%2CLIAB%2CEQ%2CEQTOT%2CDEP%2CDEPDOM%2CDEPUNINS%2CDEPINS%2CCHBAL%2CLNLSNET%2CLNLSGR%2CNCLNLS%2CSC%2CSCAF%2CNETINC&limit=10000&offset=0&sort_by=CERT&sort_order=ASC&format=json",
+    "retrieved_utc": "2026-12-24T16:44:26.052696+00:00",
+    "source_index": {
+      "name": "risview_20261119164126",
+      "createTimestamp": "2026-11-19T16:41:28Z"
+    },
+    "total": 811,
+    "frozen_total": 811,
+    "sha256": "f70c5b8194cfaddf7b1d21fbe79960f5ef258acb3cc9c0e8d0f017c1d87220c8",
+    "frozen_sha256": "77c1c3c71b23400d5927f215d7c4d2e1a84df530b03dab08ba54f62b163d6d8a",
+    "restored_matches_frozen": true,
+    "records_added_since_freeze": [],
+    "frozen_path": "data/raw/financials_5013d8987dc9a3cbff78baf4.json"
+  },
+  {
+    "group": "full",
+    "endpoint": "financials",
+    "filters": "REPDTE:20200630 AND ASSET:[1000000 TO 249999999] AND BKCLASS:(N OR NM OR SM OR SB OR SI OR SL)",
+    "url": "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20200630+AND+ASSET%3A%5B1000000+TO+249999999%5D+AND+BKCLASS%3A%28N+OR+NM+OR+SM+OR+SB+OR+SI+OR+SL%29&fields=CERT%2CREPDTE%2CNAME%2CRSSDID%2CSTALP%2CBKCLASS%2CINSAGNT1%2CASSET%2CLIAB%2CEQ%2CEQTOT%2CDEP%2CDEPDOM%2CDEPUNINS%2CDEPINS%2CCHBAL%2CLNLSNET%2CLNLSGR%2CNCLNLS%2CSC%2CSCAF%2CNETINC&limit=10000&offset=0&sort_by=CERT&sort_order=ASC&format=json",
+    "retrieved_utc": "2026-12-24T16:44:27.559232+00:00",
+    "source_index": {
+      "name": "risview_20261119164126",
+      "createTimestamp": "2026-11-19T16:41:28Z"
+    },
+    "total": 890,
+    "frozen_total": 890,
+    "sha256": "d7fed6e42749d4a42c894271215b6ed67347abd9c16cf54e944c441de3ef594a",
+    "frozen_sha256": "957a806d34db357a96f041aca97723ef22e4aca2ffb9ec5df606ab064b19087f",
+    "restored_matches_frozen": true,
+    "records_added_since_freeze": [],
+    "frozen_path": "data/raw/financials_09172090c5cb52043a863d70.json"
+  },
+  {
+    "group": "full",
+    "endpoint": "financials",
+    "filters": "REPDTE:20200930 AND ASSET:[1000000 TO 249999999] AND BKCLASS:(N OR NM OR SM OR SB OR SI OR SL)",
+    "url": "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20200930+AND+ASSET%3A%5B1000000+TO+249999999%5D+AND+BKCLASS%3A%28N+OR+NM+OR+SM+OR+SB+OR+SI+OR+SL%29&fields=CERT%2CREPDTE%2CNAME%2CRSSDID%2CSTALP%2CBKCLASS%2CINSAGNT1%2CASSET%2CLIAB%2CEQ%2CEQTOT%2CDEP%2CDEPDOM%2CDEPUNINS%2CDEPINS%2CCHBAL%2CLNLSNET%2CLNLSGR%2CNCLNLS%2CSC%2CSCAF%2CNETINC&limit=10000&offset=0&sort_by=CERT&sort_order=ASC&format=json",
+    "retrieved_utc": "2026-12-24T16:44:31.450937+00:00",
+    "source_index": {
+      "name": "risview_20261119164126",
+      "createTimestamp": "2026-11-19T16:41:28Z"
+    },
+    "total": 904,
+    "frozen_total": 904,
+    "sha256": "61979790c5234ffbdebdb7767125a7397c510a25f9131fb267e90fc8f40bcdec",
+    "frozen_sha256": "842119e4ce1f33ff111a16a2258fe5c80bd0de94064489088ca15b059d80f1f1",
+    "restored_matches_frozen": true,
+    "records_added_since_freeze": [],
+    "frozen_path": "data/raw/financials_3b0186f089dd18d5c642bb37.json"
+  },
+  {
+    "group": "full",
+    "endpoint": "financials",
+    "filters": "REPDTE:20201231 AND ASSET:[1000000 TO 249999999] AND BKCLASS:(N OR NM OR SM OR SB OR SI OR SL)",
+    "url": "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20201231+AND+ASSET%3A%5B1000000+TO+249999999%5D+AND+BKCLASS%3A%28N+OR+NM+OR+SM+OR+SB+OR+SI+OR+SL%29&fields=CERT%2CREPDTE%2CNAME%2CRSSDID%2CSTALP%2CBKCLASS%2CINSAGNT1%2CASSET%2CLIAB%2CEQ%2CEQTOT%2CDEP%2CDEPDOM%2CDEPUNINS%2CDEPINS%2CCHBAL%2CLNLSNET%2CLNLSGR%2CNCLNLS%2CSC%2CSCAF%2CNETINC&limit=10000&offset=0&sort_by=CERT&sort_order=ASC&format=json",
+    "retrieved_utc": "2026-12-24T16:44:33.966285+00:00",
+    "source_index": {
+      "name": "risview_20261119164126",
+      "createTimestamp": "2026-11-19T16:41:28Z"
+    },
+    "total": 914,
+    "frozen_total": 914,
+    "sha256": "b5e003ae29305da0d2a09f329b793d7afa440fd0d986d8c897c95113df750a3a",
+    "frozen_sha256": "623a648d601fda0dd88d1c836256a2c20bf95e64d6c5cae98f904b0a761639a9",
+    "restored_matches_frozen": true,
+    "records_added_since_freeze": [],
+    "frozen_path": "data/raw/financials_c114d7d8a8ce415903d766e5.json"
+  },
+  {
+    "group": "full",
+    "endpoint": "financials",
+    "filters": "REPDTE:20210331 AND ASSET:[1000000 TO 249999999] AND BKCLASS:(N OR NM OR SM OR SB OR SI OR SL)",
+    "url": "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20210331+AND+ASSET%3A%5B1000000+TO+249999999%5D+AND+BKCLASS%3A%28N+OR+NM+OR+SM+OR+SB+OR+SI+OR+SL%29&fields=CERT%2CREPDTE%2CNAME%2CRSSDID%2CSTALP%2CBKCLASS%2CINSAGNT1%2CASSET%2CLIAB%2CEQ%2CEQTOT%2CDEP%2CDEPDOM%2CDEPUNINS%2CDEPINS%2CCHBAL%2CLNLSNET%2CLNLSGR%2CNCLNLS%2CSC%2CSCAF%2CNETINC&limit=10000&offset=0&sort_by=CERT&sort_order=ASC&format=json",
+    "retrieved_utc": "2026-12-24T16:44:31.221067+00:00",
+    "source_index": {
+      "name": "risview_20261119164126",
+      "createTimestamp": "2026-11-19T16:41:28Z"
+    },
+    "total": 951,
+    "frozen_total": 951,
+    "sha256": "b5b5efbdea579c4fbb9b315beb14b2805b6719f8eea9790038c468e51b69fe59",
+    "frozen_sha256": "e952b29e3436aa11e2c19d405658cb425aa86b6c27190dbefe4de5ebe8ec57af",
+    "restored_matches_frozen": true,
+    "records_added_since_freeze": [],
+    "frozen_path": "data/raw/financials_1731030611ed24aa471aa9e9.json"
+  },
+  {
+    "group": "full",
+    "endpoint": "financials",
+    "filters": "REPDTE:20210630 AND ASSET:[1000000 TO 249999999] AND BKCLASS:(N OR NM OR SM OR SB OR SI OR SL)",
+    "url": "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20210630+AND+ASSET%3A%5B1000000+TO+249999999%5D+AND+BKCLASS%3A%28N+OR+NM+OR+SM+OR+SB+OR+SI+OR+SL%29&fields=CERT%2CREPDTE%2CNAME%2CRSSDID%2CSTALP%2CBKCLASS%2CINSAGNT1%2CASSET%2CLIAB%2CEQ%2CEQTOT%2CDEP%2CDEPDOM%2CDEPUNINS%2CDEPINS%2CCHBAL%2CLNLSNET%2CLNLSGR%2CNCLNLS%2CSC%2CSCAF%2CNETINC&limit=10000&offset=0&sort_by=CERT&sort_order=ASC&format=json",
+    "retrieved_utc": "2026-12-24T16:44:31.016184+00:00",
+    "source_index": {
+      "name": "risview_20261119164126",
+      "createTimestamp": "2026-11-19T16:41:28Z"
+    },
+    "total": 964,
+    "frozen_total": 964,
+    "sha256": "4110b6a638f20dd859a97034c021feba4da0827788a0702067035518726a35df",
+    "frozen_sha256": "168e1ab1722fe229810cb76ddaa2ec142a2c1b2b62c318cd06729ce7818559cf",
+    "restored_matches_frozen": true,
+    "records_added_since_freeze": [],
+    "frozen_path": "data/raw/financials_60e48be4ce36b2096a2cc2b0.json"
+  },
+  {
+    "group": "full",
+    "endpoint": "financials",
+    "filters": "REPDTE:20210930 AND ASSET:[1000000 TO 249999999] AND BKCLASS:(N OR NM OR SM OR SB OR SI OR SL)",
+    "url": "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20210930+AND+ASSET%3A%5B1000000+TO+249999999%5D+AND+BKCLASS%3A%28N+OR+NM+OR+SM+OR+SB+OR+SI+OR+SL%29&fields=CERT%2CREPDTE%2CNAME%2CRSSDID%2CSTALP%2CBKCLASS%2CINSAGNT1%2CASSET%2CLIAB%2CEQ%2CEQTOT%2CDEP%2CDEPDOM%2CDEPUNINS%2CDEPINS%2CCHBAL%2CLNLSNET%2CLNLSGR%2CNCLNLS%2CSC%2CSCAF%2CNETINC&limit=10000&offset=0&sort_by=CERT&sort_order=ASC&format=json",
+    "retrieved_utc": "2026-12-24T16:44:32.291778+00:00",
+    "source_index": {
+      "name": "risview_20261119164126",
+      "createTimestamp": "2026-11-19T16:41:28Z"
+    },
+    "total": 982,
+    "frozen_total": 982,
+    "sha256": "35d33bbdca037f22dc2a44eff80ca879c1354eeee03284f149477d3383df6fa7",
+    "frozen_sha256": "35e3d93e9ca1d67231339ce794dd5c48d03e4237e16d02667b3a25ee56473e4f",
+    "restored_matches_frozen": true,
+    "records_added_since_freeze": [],
+    "frozen_path": "data/raw/financials_b60d388be8dc8ea778023e00.json"
+  },
+  {
+    "group": "full",
+    "endpoint": "financials",
+    "filters": "REPDTE:20211231 AND ASSET:[1000000 TO 249999999] AND BKCLASS:(N OR NM OR SM OR SB OR SI OR SL)",
+    "url": "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20211231+AND+ASSET%3A%5B1000000+TO+249999999%5D+AND+BKCLASS%3A%28N+OR+NM+OR+SM+OR+SB+OR+SI+OR+SL%29&fields=CERT%2CREPDTE%2CNAME%2CRSSDID%2CSTALP%2CBKCLASS%2CINSAGNT1%2CASSET%2CLIAB%2CEQ%2CEQTOT%2CDEP%2CDEPDOM%2CDEPUNINS%2CDEPINS%2CCHBAL%2CLNLSNET%2CLNLSGR%2CNCLNLS%2CSC%2CSCAF%2CNETINC&limit=10000&offset=0&sort_by=CERT&sort_order=ASC&format=json",
+    "retrieved_utc": "2026-12-24T16:44:37.012910+00:00",
+    "source_index": {
+      "name": "risview_20261119164126",
+      "createTimestamp": "2026-11-19T16:41:28Z"
+    },
+    "total": 960,
+    "frozen_total": 960,
+    "sha256": "77af78d21064f64f24d2fceb67c42740800c1851f50322821f5b883237ba4c86",
+    "frozen_sha256": "7e68794c6cb7b775a3d4c14cf5f5fcaba28507e2e6417cd48b8f928204ed2520",
+    "restored_matches_frozen": true,
+    "records_added_since_freeze": [],
+    "frozen_path": "data/raw/financials_febd8df75948c6ca42b423cc.json"
+  },
+  {
+    "group": "full",
+    "endpoint": "financials",
+    "filters": "REPDTE:20220331 AND ASSET:[1000000 TO 249999999] AND BKCLASS:(N OR NM OR SM OR SB OR SI OR SL)",
+    "url": "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20220331+AND+ASSET%3A%5B1000000+TO+249999999%5D+AND+BKCLASS%3A%28N+OR+NM+OR+SM+OR+SB+OR+SI+OR+SL%29&fields=CERT%2CREPDTE%2CNAME%2CRSSDID%2CSTALP%2CBKCLASS%2CINSAGNT1%2CASSET%2CLIAB%2CEQ%2CEQTOT%2CDEP%2CDEPDOM%2CDEPUNINS%2CDEPINS%2CCHBAL%2CLNLSNET%2CLNLSGR%2CNCLNLS%2CSC%2CSCAF%2CNETINC&limit=10000&offset=0&sort_by=CERT&sort_order=ASC&format=json",
+    "retrieved_utc": "2026-12-24T16:44:36.992381+00:00",
+    "source_index": {
+      "name": "risview_20261119164126",
+      "createTimestamp": "2026-11-19T16:41:28Z"
+    },
+    "total": 972,
+    "frozen_total": 972,
+    "sha256": "93f90b1beba326ff763f7a4e41eb9b69e4938853a038b841cbcee630d26ea5ba",
+    "frozen_sha256": "3015f00a3e0316ba21532502dd3c6fdd5cd1ac967baf866a6b411de3513b6b11",
+    "restored_matches_frozen": true,
+    "records_added_since_freeze": [],
+    "frozen_path": "data/raw/financials_9a0fa890e23c1ad0f822a750.json"
+  },
+  {
+    "group": "full",
+    "endpoint": "financials",
+    "filters": "REPDTE:20220630 AND ASSET:[1000000 TO 249999999] AND BKCLASS:(N OR NM OR SM OR SB OR SI OR SL)",
+    "url": "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20220630+AND+ASSET%3A%5B1000000+TO+249999999%5D+AND+BKCLASS%3A%28N+OR+NM+OR+SM+OR+SB+OR+SI+OR+SL%29&fields=CERT%2CREPDTE%2CNAME%2CRSSDID%2CSTALP%2CBKCLASS%2CINSAGNT1%2CASSET%2CLIAB%2CEQ%2CEQTOT%2CDEP%2CDEPDOM%2CDEPUNINS%2CDEPINS%2CCHBAL%2CLNLSNET%2CLNLSGR%2CNCLNLS%2CSC%2CSCAF%2CNETINC&limit=10000&offset=0&sort_by=CERT&sort_order=ASC&format=json",
+    "retrieved_utc": "2026-12-24T16:44:37.331934+00:00",
+    "source_index": {
+      "name": "risview_20261119164126",
+      "createTimestamp": "2026-11-19T16:41:28Z"
+    },
+    "total": 963,
+    "frozen_total": 963,
+    "sha256": "55747a4a62ed12356eca703d45785b68386ef30cc65a4a1f3238b0c947e44270",
+    "frozen_sha256": "fd2ba735c68e7414363365c7bda87c9e0c7cd119654775fd3675ee57080519c4",
+    "restored_matches_frozen": true,
+    "records_added_since_freeze": [],
+    "frozen_path": "data/raw/financials_b556f3fd3bb36d852f16b5a5.json"
+  },
+  {
+    "group": "full",
+    "endpoint": "financials",
+    "filters": "REPDTE:20220930 AND ASSET:[1000000 TO 249999999] AND BKCLASS:(N OR NM OR SM OR SB OR SI OR SL)",
+    "url": "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20220930+AND+ASSET%3A%5B1000000+TO+249999999%5D+AND+BKCLASS%3A%28N+OR+NM+OR+SM+OR+SB+OR+SI+OR+SL%29&fields=CERT%2CREPDTE%2CNAME%2CRSSDID%2CSTALP%2CBKCLASS%2CINSAGNT1%2CASSET%2CLIAB%2CEQ%2CEQTOT%2CDEP%2CDEPDOM%2CDEPUNINS%2CDEPINS%2CCHBAL%2CLNLSNET%2CLNLSGR%2CNCLNLS%2CSC%2CSCAF%2CNETINC&limit=10000&offset=0&sort_by=CERT&sort_order=ASC&format=json",
+    "retrieved_utc": "2026-12-24T16:44:41.101883+00:00",
+    "source_index": {
+      "name": "risview_20261119164126",
+      "createTimestamp": "2026-11-19T16:41:28Z"
+    },
+    "total": 974,
+    "frozen_total": 974,
+    "sha256": "8c1fb7224e82b2f94d610d87b3e3988c5375374302b1c6d4455e0afc4bf271fc",
+    "frozen_sha256": "e70b10e447dc8997863bc4844ec2cfad1b32dae0df4b7a7a2ac7d325f603adf9",
+    "restored_matches_frozen": true,
+    "records_added_since_freeze": [],
+    "frozen_path": "data/raw/financials_e3b63c4dea02f4c774519cc4.json"
+  },
+  {
+    "group": "full",
+    "endpoint": "financials",
+    "filters": "REPDTE:20221231 AND ASSET:[1000000 TO 249999999] AND BKCLASS:(N OR NM OR SM OR SB OR SI OR SL)",
+    "url": "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20221231+AND+ASSET%3A%5B1000000+TO+249999999%5D+AND+BKCLASS%3A%28N+OR+NM+OR+SM+OR+SB+OR+SI+OR+SL%29&fields=CERT%2CREPDTE%2CNAME%2CRSSDID%2CSTALP%2CBKCLASS%2CINSAGNT1%2CASSET%2CLIAB%2CEQ%2CEQTOT%2CDEP%2CDEPDOM%2CDEPUNINS%2CDEPINS%2CCHBAL%2CLNLSNET%2CLNLSGR%2CNCLNLS%2CSC%2CSCAF%2CNETINC&limit=10000&offset=0&sort_by=CERT&sort_order=ASC&format=json",
+    "retrieved_utc": "2026-12-24T16:44:39.447039+00:00",
+    "source_index": {
+      "name": "risview_20261119164126",
+      "createTimestamp": "2026-11-19T16:41:28Z"
+    },
+    "total": 968,
+    "frozen_total": 968,
+    "sha256": "18cd45b1206568b03f1ea476da2733a1711ac523e24de98fcefeef0e2f007a4a",
+    "frozen_sha256": "f328db47fadbcf921bb9a6261acf2f508a8983388e836552964ca0d4cd27f1a1",
+    "restored_matches_frozen": false,
+    "records_added_since_freeze": [],
+    "frozen_path": "data/raw/financials_418cfde45466d92c06a1adc1.json"
+  },
+  {
+    "group": "full",
+    "endpoint": "financials",
+    "filters": "REPDTE:20230331 AND ASSET:[1000000 TO 249999999] AND BKCLASS:(N OR NM OR SM OR SB OR SI OR SL)",
+    "url": "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20230331+AND+ASSET%3A%5B1000000+TO+249999999%5D+AND+BKCLASS%3A%28N+OR+NM+OR+SM+OR+SB+OR+SI+OR+SL%29&fields=CERT%2CREPDTE%2CNAME%2CRSSDID%2CSTALP%2CBKCLASS%2CINSAGNT1%2CASSET%2CLIAB%2CEQ%2CEQTOT%2CDEP%2CDEPDOM%2CDEPUNINS%2CDEPINS%2CCHBAL%2CLNLSNET%2CLNLSGR%2CNCLNLS%2CSC%2CSCAF%2CNETINC&limit=10000&offset=0&sort_by=CERT&sort_order=ASC&format=json",
+    "retrieved_utc": "2026-12-24T16:44:42.627787+00:00",
+    "source_index": {
+      "name": "risview_20261119164126",
+      "createTimestamp": "2026-11-19T16:41:28Z"
+    },
+    "total": 975,
+    "frozen_total": 975,
+    "sha256": "44fe6805e769e336129ddb9db46f93b7b95fb2fce2902f56a888efc5d7f7fcc2",
+    "frozen_sha256": "6d39cbcd79d892fdcd1ec6a529cae031209e41f381b3ac65064dcc3905a6dca7",
+    "restored_matches_frozen": false,
+    "records_added_since_freeze": [],
+    "frozen_path": "data/raw/financials_cd170e486db062384512eb0c.json"
+  },
+  {
+    "group": "full",
+    "endpoint": "financials",
+    "filters": "REPDTE:20230630 AND ASSET:[1000000 TO 249999999] AND BKCLASS:(N OR NM OR SM OR SB OR SI OR SL)",
+    "url": "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20230630+AND+ASSET%3A%5B1000000+TO+249999999%5D+AND+BKCLASS%3A%28N+OR+NM+OR+SM+OR+SB+OR+SI+OR+SL%29&fields=CERT%2CREPDTE%2CNAME%2CRSSDID%2CSTALP%2CBKCLASS%2CINSAGNT1%2CASSET%2CLIAB%2CEQ%2CEQTOT%2CDEP%2CDEPDOM%2CDEPUNINS%2CDEPINS%2CCHBAL%2CLNLSNET%2CLNLSGR%2CNCLNLS%2CSC%2CSCAF%2CNETINC&limit=10000&offset=0&sort_by=CERT&sort_order=ASC&format=json",
+    "retrieved_utc": "2026-12-24T16:44:42.578778+00:00",
+    "source_index": {
+      "name": "risview_20261119164126",
+      "createTimestamp": "2026-11-19T16:41:28Z"
+    },
+    "total": 978,
+    "frozen_total": 978,
+    "sha256": "1e7e9253d5905d11e4b8b3256a349d6fb5622c4acc0eac6f2276e31aa7528c5f",
+    "frozen_sha256": "68d8a276fa658529950b44d522a961f0b2b8d4da83c11a3b24e2ff85f34f64de",
+    "restored_matches_frozen": false,
+    "records_added_since_freeze": [],
+    "frozen_path": "data/raw/financials_1df7a560d58fd5d5de7d95fb.json"
+  },
+  {
+    "group": "full",
+    "endpoint": "financials",
+    "filters": "REPDTE:20230930 AND ASSET:[1000000 TO 249999999] AND BKCLASS:(N OR NM OR SM OR SB OR SI OR SL)",
+    "url": "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20230930+AND+ASSET%3A%5B1000000+TO+249999999%5D+AND+BKCLASS%3A%28N+OR+NM+OR+SM+OR+SB+OR+SI+OR+SL%29&fields=CERT%2CREPDTE%2CNAME%2CRSSDID%2CSTALP%2CBKCLASS%2CINSAGNT1%2CASSET%2CLIAB%2CEQ%2CEQTOT%2CDEP%2CDEPDOM%2CDEPUNINS%2CDEPINS%2CCHBAL%2CLNLSNET%2CLNLSGR%2CNCLNLS%2CSC%2CSCAF%2CNETINC&limit=10000&offset=0&sort_by=CERT&sort_order=ASC&format=json",
+    "retrieved_utc": "2026-12-24T16:44:41.835200+00:00",
+    "source_index": {
+      "name": "risview_20261119164126",
+      "createTimestamp": "2026-11-19T16:41:28Z"
+    },
+    "total": 984,
+    "frozen_total": 984,
+    "sha256": "b74c520c8be118a155637011a0595feea75601921fb2e91eec0c6006141e4f23",
+    "frozen_sha256": "e78bcf7d08e89a680b5769c0a76582dbf2d33e9933ce361325f1944fae3781e0",
+    "restored_matches_frozen": true,
+    "records_added_since_freeze": [],
+    "frozen_path": "data/raw/financials_fd5d740117420f1160799b75.json"
+  },
+  {
+    "group": "full",
+    "endpoint": "financials",
+    "filters": "REPDTE:20231231 AND ASSET:[1000000 TO 249999999] AND BKCLASS:(N OR NM OR SM OR SB OR SI OR SL)",
+    "url": "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20231231+AND+ASSET%3A%5B1000000+TO+249999999%5D+AND+BKCLASS%3A%28N+OR+NM+OR+SM+OR+SB+OR+SI+OR+SL%29&fields=CERT%2CREPDTE%2CNAME%2CRSSDID%2CSTALP%2CBKCLASS%2CINSAGNT1%2CASSET%2CLIAB%2CEQ%2CEQTOT%2CDEP%2CDEPDOM%2CDEPUNINS%2CDEPINS%2CCHBAL%2CLNLSNET%2CLNLSGR%2CNCLNLS%2CSC%2CSCAF%2CNETINC&limit=10000&offset=0&sort_by=CERT&sort_order=ASC&format=json",
+    "retrieved_utc": "2026-12-24T16:44:44.510441+00:00",
+    "source_index": {
+      "name": "risview_20261119164126",
+      "createTimestamp": "2026-11-19T16:41:28Z"
+    },
+    "total": 975,
+    "frozen_total": 975,
+    "sha256": "52a3564407a070525c93fe3a43ebe910494deb0e8e710521224c4731ba0c3cfb",
+    "frozen_sha256": "232e556963f0cf53138552a3848078e3cb66310afc242dac5d2c727051905072",
+    "restored_matches_frozen": true,
+    "records_added_since_freeze": [],
+    "frozen_path": "data/raw/financials_e28df5a111e096e2c84ae4ca.json"
+  },
+  {
+    "group": "full",
+    "endpoint": "financials",
+    "filters": "REPDTE:20240331 AND ASSET:[1000000 TO 249999999] AND BKCLASS:(N OR NM OR SM OR SB OR SI OR SL)",
+    "url": "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20240331+AND+ASSET%3A%5B1000000+TO+249999999%5D+AND+BKCLASS%3A%28N+OR+NM+OR+SM+OR+SB+OR+SI+OR+SL%29&fields=CERT%2CREPDTE%2CNAME%2CRSSDID%2CSTALP%2CBKCLASS%2CINSAGNT1%2CASSET%2CLIAB%2CEQ%2CEQTOT%2CDEP%2CDEPDOM%2CDEPUNINS%2CDEPINS%2CCHBAL%2CLNLSNET%2CLNLSGR%2CNCLNLS%2CSC%2CSCAF%2CNETINC&limit=10000&offset=0&sort_by=CERT&sort_order=ASC&format=json",
+    "retrieved_utc": "2026-12-24T16:44:45.735317+00:00",
+    "source_index": {
+      "name": "risview_20261119164126",
+      "createTimestamp": "2026-11-19T16:41:28Z"
+    },
+    "total": 1009,
+    "frozen_total": 1009,
+    "sha256": "c029e92d260a0db23385ce53a3b03a0abccd3df1b370f5186c22369eff2a56f4",
+    "frozen_sha256": "c3a9406bee0e3b4378c682a34694770281d7948baf79369ab8a9aa60def8d79a",
+    "restored_matches_frozen": true,
+    "records_added_since_freeze": [],
+    "frozen_path": "data/raw/financials_459fe1190910e34f99f3da8d.json"
+  },
+  {
+    "group": "full",
+    "endpoint": "financials",
+    "filters": "REPDTE:20240630 AND ASSET:[1000000 TO 249999999] AND BKCLASS:(N OR NM OR SM OR SB OR SI OR SL)",
+    "url": "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20240630+AND+ASSET%3A%5B1000000+TO+249999999%5D+AND+BKCLASS%3A%28N+OR+NM+OR+SM+OR+SB+OR+SI+OR+SL%29&fields=CERT%2CREPDTE%2CNAME%2CRSSDID%2CSTALP%2CBKCLASS%2CINSAGNT1%2CASSET%2CLIAB%2CEQ%2CEQTOT%2CDEP%2CDEPDOM%2CDEPUNINS%2CDEPINS%2CCHBAL%2CLNLSNET%2CLNLSGR%2CNCLNLS%2CSC%2CSCAF%2CNETINC&limit=10000&offset=0&sort_by=CERT&sort_order=ASC&format=json",
+    "retrieved_utc": "2026-12-24T16:44:46.705444+00:00",
+    "source_index": {
+      "name": "risview_20261119164126",
+      "createTimestamp": "2026-11-19T16:41:28Z"
+    },
+    "total": 1008,
+    "frozen_total": 1008,
+    "sha256": "6fb9f5f9ef4298e14a650773e9dca3aac3d9291d9de5c3798dcaab9dd4776cfd",
+    "frozen_sha256": "65161e8f48298858611b254de8df3f8a235f9496abfa1de6376eeed68770b81d",
+    "restored_matches_frozen": true,
+    "records_added_since_freeze": [],
+    "frozen_path": "data/raw/financials_62f2524bc9aaa4ec21e9bda3.json"
+  },
+  {
+    "group": "full",
+    "endpoint": "financials",
+    "filters": "REPDTE:20240930 AND ASSET:[1000000 TO 249999999] AND BKCLASS:(N OR NM OR SM OR SB OR SI OR SL)",
+    "url": "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20240930+AND+ASSET%3A%5B1000000+TO+249999999%5D+AND+BKCLASS%3A%28N+OR+NM+OR+SM+OR+SB+OR+SI+OR+SL%29&fields=CERT%2CREPDTE%2CNAME%2CRSSDID%2CSTALP%2CBKCLASS%2CINSAGNT1%2CASSET%2CLIAB%2CEQ%2CEQTOT%2CDEP%2CDEPDOM%2CDEPUNINS%2CDEPINS%2CCHBAL%2CLNLSNET%2CLNLSGR%2CNCLNLS%2CSC%2CSCAF%2CNETINC&limit=10000&offset=0&sort_by=CERT&sort_order=ASC&format=json",
+    "retrieved_utc": "2026-12-24T16:44:48.526098+00:00",
+    "source_index": {
+      "name": "risview_20261119164126",
+      "createTimestamp": "2026-11-19T16:41:28Z"
+    },
+    "total": 1014,
+    "frozen_total": 1014,
+    "sha256": "33533b1b4f52a20c978b2a28c6d461384672e2362c6594547232b8ff5c6eae56",
+    "frozen_sha256": "64e2e33c28efaf140c04f21879211901a3232721bca4ba7860c7931810fb5943",
+    "restored_matches_frozen": true,
+    "records_added_since_freeze": [],
+    "frozen_path": "data/raw/financials_bdb1f89ffdb6b811ae98a7a2.json"
+  },
+  {
+    "group": "full",
+    "endpoint": "financials",
+    "filters": "REPDTE:20241231 AND ASSET:[1000000 TO 249999999] AND BKCLASS:(N OR NM OR SM OR SB OR SI OR SL)",
+    "url": "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20241231+AND+ASSET%3A%5B1000000+TO+249999999%5D+AND+BKCLASS%3A%28N+OR+NM+OR+SM+OR+SB+OR+SI+OR+SL%29&fields=CERT%2CREPDTE%2CNAME%2CRSSDID%2CSTALP%2CBKCLASS%2CINSAGNT1%2CASSET%2CLIAB%2CEQ%2CEQTOT%2CDEP%2CDEPDOM%2CDEPUNINS%2CDEPINS%2CCHBAL%2CLNLSNET%2CLNLSGR%2CNCLNLS%2CSC%2CSCAF%2CNETINC&limit=10000&offset=0&sort_by=CERT&sort_order=ASC&format=json",
+    "retrieved_utc": "2026-12-24T16:44:49.732783+00:00",
+    "source_index": {
+      "name": "risview_20261119164126",
+      "createTimestamp": "2026-11-19T16:41:28Z"
+    },
+    "total": 1002,
+    "frozen_total": 1002,
+    "sha256": "6bf4db920a34cd556ba0734a752972428ce456aff5f5c39768a13ccc6defe86b",
+    "frozen_sha256": "4204e5e22403ae4bdf822dcd3c34e3c89e5a95b855f6f41602bdf5988b6ca68f",
+    "restored_matches_frozen": true,
+    "records_added_since_freeze": [],
+    "frozen_path": "data/raw/financials_1747dc9994ae3be55b46e2a3.json"
+  },
+  {
+    "group": "full",
+    "endpoint": "financials",
+    "filters": "REPDTE:20250331 AND ASSET:[1000000 TO 249999999] AND BKCLASS:(N OR NM OR SM OR SB OR SI OR SL)",
+    "url": "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20250331+AND+ASSET%3A%5B1000000+TO+249999999%5D+AND+BKCLASS%3A%28N+OR+NM+OR+SM+OR+SB+OR+SI+OR+SL%29&fields=CERT%2CREPDTE%2CNAME%2CRSSDID%2CSTALP%2CBKCLASS%2CINSAGNT1%2CASSET%2CLIAB%2CEQ%2CEQTOT%2CDEP%2CDEPDOM%2CDEPUNINS%2CDEPINS%2CCHBAL%2CLNLSNET%2CLNLSGR%2CNCLNLS%2CSC%2CSCAF%2CNETINC&limit=10000&offset=0&sort_by=CERT&sort_order=ASC&format=json",
+    "retrieved_utc": "2026-12-24T16:44:55.617753+00:00",
+    "source_index": {
+      "name": "risview_20261119164126",
+      "createTimestamp": "2026-11-19T16:41:28Z"
+    },
+    "total": 1023,
+    "frozen_total": 1023,
+    "sha256": "4a5d9005619ab8c1a9676b5ae91cb063bb1434068394bf0e405511d379627941",
+    "frozen_sha256": "ed77f77070e79b6c620a597f0d0c27e81cc63d55d157764cef34872f410f0acb",
+    "restored_matches_frozen": true,
+    "records_added_since_freeze": [],
+    "frozen_path": "data/raw/financials_09801e9ba8ebad250a141f93.json"
+  },
+  {
+    "group": "full",
+    "endpoint": "financials",
+    "filters": "REPDTE:20250630 AND ASSET:[1000000 TO 249999999] AND BKCLASS:(N OR NM OR SM OR SB OR SI OR SL)",
+    "url": "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20250630+AND+ASSET%3A%5B1000000+TO+249999999%5D+AND+BKCLASS%3A%28N+OR+NM+OR+SM+OR+SB+OR+SI+OR+SL%29&fields=CERT%2CREPDTE%2CNAME%2CRSSDID%2CSTALP%2CBKCLASS%2CINSAGNT1%2CASSET%2CLIAB%2CEQ%2CEQTOT%2CDEP%2CDEPDOM%2CDEPUNINS%2CDEPINS%2CCHBAL%2CLNLSNET%2CLNLSGR%2CNCLNLS%2CSC%2CSCAF%2CNETINC&limit=10000&offset=0&sort_by=CERT&sort_order=ASC&format=json",
+    "retrieved_utc": "2026-12-24T16:44:52.550100+00:00",
+    "source_index": {
+      "name": "risview_20261119164126",
+      "createTimestamp": "2026-11-19T16:41:28Z"
+    },
+    "total": 1031,
+    "frozen_total": 1031,
+    "sha256": "53fd880b5104d305cbe34201060d72cec4026c7950501a9595b4cb7fcc883f5e",
+    "frozen_sha256": "59a8a72d4313f8c0df183ef12812bd721704ab8f511ba430814199c594d7b04a",
+    "restored_matches_frozen": true,
+    "records_added_since_freeze": [],
+    "frozen_path": "data/raw/financials_f071fd1321e666d7b78bf2ee.json"
+  },
+  {
+    "group": "full",
+    "endpoint": "financials",
+    "filters": "REPDTE:20250930 AND ASSET:[1000000 TO 249999999] AND BKCLASS:(N OR NM OR SM OR SB OR SI OR SL)",
+    "url": "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20250930+AND+ASSET%3A%5B1000000+TO+249999999%5D+AND+BKCLASS%3A%28N+OR+NM+OR+SM+OR+SB+OR+SI+OR+SL%29&fields=CERT%2CREPDTE%2CNAME%2CRSSDID%2CSTALP%2CBKCLASS%2CINSAGNT1%2CASSET%2CLIAB%2CEQ%2CEQTOT%2CDEP%2CDEPDOM%2CDEPUNINS%2CDEPINS%2CCHBAL%2CLNLSNET%2CLNLSGR%2CNCLNLS%2CSC%2CSCAF%2CNETINC&limit=10000&offset=0&sort_by=CERT&sort_order=ASC&format=json",
+    "retrieved_utc": "2026-12-24T16:44:56.523766+00:00",
+    "source_index": {
+      "name": "risview_20261119164126",
+      "createTimestamp": "2026-11-19T16:41:28Z"
+    },
+    "total": 1037,
+    "frozen_total": 1037,
+    "sha256": "1f5eae036a5f79af26f24ebb62a9d244cba1f948a87f02a11dc5a0d9ea53de60",
+    "frozen_sha256": "dbef0f162c517046e5eec85f61ba60a311000b243e075d4f6721448795858c28",
+    "restored_matches_frozen": true,
+    "records_added_since_freeze": [],
+    "frozen_path": "data/raw/financials_815007f602b0e5392e2536ca.json"
+  },
+  {
+    "group": "full",
+    "endpoint": "financials",
+    "filters": "REPDTE:20251231 AND ASSET:[1000000 TO 249999999] AND BKCLASS:(N OR NM OR SM OR SB OR SI OR SL)",
+    "url": "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20251231+AND+ASSET%3A%5B1000000+TO+249999999%5D+AND+BKCLASS%3A%28N+OR+NM+OR+SM+OR+SB+OR+SI+OR+SL%29&fields=CERT%2CREPDTE%2CNAME%2CRSSDID%2CSTALP%2CBKCLASS%2CINSAGNT1%2CASSET%2CLIAB%2CEQ%2CEQTOT%2CDEP%2CDEPDOM%2CDEPUNINS%2CDEPINS%2CCHBAL%2CLNLSNET%2CLNLSGR%2CNCLNLS%2CSC%2CSCAF%2CNETINC&limit=10000&offset=0&sort_by=CERT&sort_order=ASC&format=json",
+    "retrieved_utc": "2026-12-24T16:44:58.296426+00:00",
+    "source_index": {
+      "name": "risview_20261119164126",
+      "createTimestamp": "2026-11-19T16:41:28Z"
+    },
+    "total": 1036,
+    "frozen_total": 1036,
+    "sha256": "492e26aeb10ea7380a6dac633345c088a81f06f5b8598d16211b1fc5ed6d4e2a",
+    "frozen_sha256": "02755f757a10962b31e24b73b8f9880c67590b1e0aa70c5e6a2191f8459dbe09",
+    "restored_matches_frozen": false,
+    "records_added_since_freeze": [],
+    "frozen_path": "data/raw/financials_adae7d594ba9f53da4cd713f.json"
+  },
+  {
+    "group": "gap_validation",
+    "endpoint": "financials",
+    "filters": "CERT:(10146 OR 10307 OR 11459 OR 11666 OR 11807 OR 12204 OR 12769 OR 12969 OR 12978 OR 13055 OR 13060 OR 13063 OR 13109 OR 13397 OR 13622 OR 1365 OR 14 OR 14065 OR 14816 OR 15032 OR 1520 OR 15229 OR 15511 OR 15562 OR 15912 OR 15932 OR 16216 OR 16402 OR 16553 OR 16571 OR 16636 OR 16664 OR 1678 OR 16849 OR 17093 OR 17180 OR 17233 OR 17614 OR 17658 OR 17741) AND REPDTE:[20100331 TO 20251231]",
+    "url": "https://api.fdic.gov/banks/financials?filters=CERT%3A%2810146+OR+10307+OR+11459+OR+11666+OR+11807+OR+12204+OR+12769+OR+12969+OR+12978+OR+13055+OR+13060+OR+13063+OR+13109+OR+13397+OR+13622+OR+1365+OR+14+OR+14065+OR+14816+OR+15032+OR+1520+OR+15229+OR+15511+OR+15562+OR+15912+OR+15932+OR+16216+OR+16402+OR+16553+OR+16571+OR+16636+OR+16664+OR+1678+OR+16849+OR+17093+OR+17180+OR+17233+OR+17614+OR+17658+OR+17741%29+AND+REPDTE%3A%5B20100331+TO+20251231%5D&fields=CERT%2CREPDTE%2CASSET%2CBKCLASS&limit=10000&offset=0&sort_by=CERT&sort_order=ASC&format=json",
+    "retrieved_utc": "2026-12-24T16:44:56.830164+00:00",
+    "source_index": {
+      "name": "risview_20261119164126",
+      "createTimestamp": "2026-11-19T16:41:28Z"
+    },
+    "total": 2412,
+    "frozen_total": 2412,
+    "sha256": "11e16d68628dce4abb1bd3f6456ec8b81419d27aacea5ea17340b8e8d70ac91e",
+    "frozen_sha256": "c9f1350bb350d42b02c53f557261ce3926400e651ec6fbe2bea085a86bec281f",
+    "restored_matches_frozen": true,
+    "records_added_since_freeze": [],
+    "frozen_path": "data/raw/financials_cd47a182a6dc8adaaad2b949.json"
+  },
+  {
+    "group": "gap_validation",
+    "endpoint": "financials",
+    "filters": "CERT:(17809 OR 18013 OR 18100 OR 18199 OR 1874 OR 18983 OR 19184 OR 19459 OR 19772 OR 20015 OR 20099 OR 20156 OR 20161 OR 20164 OR 20225 OR 20280 OR 20624 OR 20727 OR 2102 OR 21606 OR 21868 OR 22346 OR 22537 OR 22559 OR 22653 OR 2315 OR 23415 OR 24229 OR 24540 OR 24897 OR 24920 OR 25247 OR 25679 OR 26218 OR 26247 OR 26323 OR 26451 OR 26960 OR 27044 OR 27089) AND REPDTE:[20100331 TO 20251231]",
+    "url": "https://api.fdic.gov/banks/financials?filters=CERT%3A%2817809+OR+18013+OR+18100+OR+18199+OR+1874+OR+18983+OR+19184+OR+19459+OR+19772+OR+20015+OR+20099+OR+20156+OR+20161+OR+20164+OR+20225+OR+20280+OR+20624+OR+20727+OR+2102+OR+21606+OR+21868+OR+22346+OR+22537+OR+22559+OR+22653+OR+2315+OR+23415+OR+24229+OR+24540+OR+24897+OR+24920+OR+25247+OR+25679+OR+26218+OR+26247+OR+26323+OR+26451+OR+26960+OR+27044+OR+27089%29+AND+REPDTE%3A%5B20100331+TO+20251231%5D&fields=CERT%2CREPDTE%2CASSET%2CBKCLASS&limit=10000&offset=0&sort_by=CERT&sort_order=ASC&format=json",
+    "retrieved_utc": "2026-12-24T16:44:58.969691+00:00",
+    "source_index": {
+      "name": "risview_20261119164126",
+      "createTimestamp": "2026-11-19T16:41:28Z"
+    },
+    "total": 2235,
+    "frozen_total": 2235,
+    "sha256": "701a796018a0d799306fc0ec19dc74333ae298945b0bd846479ff49362dd5f73",
+    "frozen_sha256": "ca6cfbef54e82b821e70ea136b1c7a385e77a2ee0a5a9724a5644b9e9726edca",
+    "restored_matches_frozen": true,
+    "records_added_since_freeze": [],
+    "frozen_path": "data/raw/financials_ada8ac9302941dd3282ffc0b.json"
+  },
+  {
+    "group": "gap_validation",
+    "endpoint": "financials",
+    "filters": "CERT:(27132 OR 27332 OR 27381 OR 2740 OR 27552 OR 27572 OR 27872 OR 27943 OR 27998 OR 28258 OR 28316 OR 2832 OR 28380 OR 28533 OR 28798 OR 29042 OR 29058 OR 29147 OR 29520 OR 29657 OR 29782 OR 30003 OR 30039 OR 30273 OR 30401 OR 30704 OR 30720 OR 3116 OR 31313 OR 31361 OR 31445 OR 31953 OR 3210 OR 32242 OR 32266 OR 32282 OR 32363 OR 32718 OR 3285 OR 32974) AND REPDTE:[20100331 TO 20251231]",
+    "url": "https://api.fdic.gov/banks/financials?filters=CERT%3A%2827132+OR+27332+OR+27381+OR+2740+OR+27552+OR+27572+OR+27872+OR+27943+OR+27998+OR+28258+OR+28316+OR+2832+OR+28380+OR+28533+OR+28798+OR+29042+OR+29058+OR+29147+OR+29520+OR+29657+OR+29782+OR+30003+OR+30039+OR+30273+OR+30401+OR+30704+OR+30720+OR+3116+OR+31313+OR+31361+OR+31445+OR+31953+OR+3210+OR+32242+OR+32266+OR+32282+OR+32363+OR+32718+OR+3285+OR+32974%29+AND+REPDTE%3A%5B20100331+TO+20251231%5D&fields=CERT%2CREPDTE%2CASSET%2CBKCLASS&limit=10000&offset=0&sort_by=CERT&sort_order=ASC&format=json",
+    "retrieved_utc": "2026-12-24T16:45:02.331872+00:00",
+    "source_index": {
+      "name": "risview_20261119164126",
+      "createTimestamp": "2026-11-19T16:41:28Z"
+    },
+    "total": 2211,
+    "frozen_total": 2211,
+    "sha256": "fa56b8edc7c6f335779f07c75fc5155aef10d9f434301dc668dc4d7dc3ac2e8b",
+    "frozen_sha256": "b00e281738e37a01b4290aa07b565b346a1309a365fb707e81b6f4f7d4e4f6b1",
+    "restored_matches_frozen": true,
+    "records_added_since_freeze": [],
+    "frozen_path": "data/raw/financials_92df04df156d3b1aa800981c.json"
+  },
+  {
+    "group": "gap_validation",
+    "endpoint": "financials",
+    "filters": "CERT:(33188 OR 33457 OR 33492 OR 33708 OR 33758 OR 33867 OR 3387 OR 33928 OR 34010 OR 34011 OR 34210 OR 34211 OR 34252 OR 34401 OR 34726 OR 34728 OR 34803 OR 34934 OR 34940 OR 34997 OR 35 OR 35006 OR 35100 OR 35123 OR 35412 OR 35518 OR 35525 OR 3744 OR 384 OR 3869 OR 4016 OR 4062 OR 4147 OR 4190 OR 4297 OR 4433 OR 4506 OR 4533 OR 4972 OR 5058) AND REPDTE:[20100331 TO 20251231]",
+    "url": "https://api.fdic.gov/banks/financials?filters=CERT%3A%2833188+OR+33457+OR+33492+OR+33708+OR+33758+OR+33867+OR+3387+OR+33928+OR+34010+OR+34011+OR+34210+OR+34211+OR+34252+OR+34401+OR+34726+OR+34728+OR+34803+OR+34934+OR+34940+OR+34997+OR+35+OR+35006+OR+35100+OR+35123+OR+35412+OR+35518+OR+35525+OR+3744+OR+384+OR+3869+OR+4016+OR+4062+OR+4147+OR+4190+OR+4297+OR+4433+OR+4506+OR+4533+OR+4972+OR+5058%29+AND+REPDTE%3A%5B20100331+TO+20251231%5D&fields=CERT%2CREPDTE%2CASSET%2CBKCLASS&limit=10000&offset=0&sort_by=CERT&sort_order=ASC&format=json",
+    "retrieved_utc": "2026-12-24T16:45:04.168164+00:00",
+    "source_index": {
+      "name": "risview_20261119164126",
+      "createTimestamp": "2026-11-19T16:41:28Z"
+    },
+    "total": 2348,
+    "frozen_total": 2348,
+    "sha256": "84fd5317d549e2b1fb819fe4619a50dd6fdd3fc48d4abc23d91ee33daf14f412",
+    "frozen_sha256": "8fab450871b5050a99f526ca68a12cdf2c3c360e470dcccec61b2156395ae11f",
+    "restored_matches_frozen": false,
+    "records_added_since_freeze": [],
+    "frozen_path": "data/raw/financials_2c7181c181412cd6d606fc4a.json"
+  },
+  {
+    "group": "gap_validation",
+    "endpoint": "financials",
+    "filters": "CERT:(5093 OR 5123 OR 5304 OR 5415 OR 5529 OR 5575 OR 5615 OR 57061 OR 57197 OR 57369 OR 57415 OR 57450 OR 57451 OR 57483 OR 57522 OR 57614 OR 57825 OR 58 OR 58013 OR 58054 OR 58115 OR 58119 OR 58188 OR 58194 OR 5826 OR 58267 OR 58303 OR 58479 OR 58485 OR 58492 OR 58590 OR 58595 OR 58632 OR 58739 OR 58752 OR 58935 OR 59205 OR 597 OR 6271 OR 639) AND REPDTE:[20100331 TO 20251231]",
+    "url": "https://api.fdic.gov/banks/financials?filters=CERT%3A%285093+OR+5123+OR+5304+OR+5415+OR+5529+OR+5575+OR+5615+OR+57061+OR+57197+OR+57369+OR+57415+OR+57450+OR+57451+OR+57483+OR+57522+OR+57614+OR+57825+OR+58+OR+58013+OR+58054+OR+58115+OR+58119+OR+58188+OR+58194+OR+5826+OR+58267+OR+58303+OR+58479+OR+58485+OR+58492+OR+58590+OR+58595+OR+58632+OR+58739+OR+58752+OR+58935+OR+59205+OR+597+OR+6271+OR+639%29+AND+REPDTE%3A%5B20100331+TO+20251231%5D&fields=CERT%2CREPDTE%2CASSET%2CBKCLASS&limit=10000&offset=0&sort_by=CERT&sort_order=ASC&format=json",
+    "retrieved_utc": "2026-12-24T16:45:04.167751+00:00",
+    "source_index": {
+      "name": "risview_20261119164126",
+      "createTimestamp": "2026-11-19T16:41:28Z"
+    },
+    "total": 2385,
+    "frozen_total": 2385,
+    "sha256": "456b6b242736892903b78fb4562a61501ecb4ac58477c59eed893bbd74a77cee",
+    "frozen_sha256": "31b595e517617ab4f54fbfe844d078f3f771ef63bc1c8b1fc3af678bf19a0b9a",
+    "restored_matches_frozen": true,
+    "records_added_since_freeze": [],
+    "frozen_path": "data/raw/financials_5d5e4ba65df3a42d0cdb3f03.json"
+  },
+  {
+    "group": "gap_validation",
+    "endpoint": "financials",
+    "filters": "CERT:(6540 OR 660 OR 6811 OR 6861 OR 7151 OR 7404 OR 7461 OR 7472 OR 7506 OR 7675 OR 7714 OR 8056 OR 8405 OR 8668 OR 8888 OR 8892 OR 90203 OR 90235 OR 90253 OR 903 OR 90303 OR 9314 OR 9457 OR 9678 OR 9978) AND REPDTE:[20100331 TO 20251231]",
+    "url": "https://api.fdic.gov/banks/financials?filters=CERT%3A%286540+OR+660+OR+6811+OR+6861+OR+7151+OR+7404+OR+7461+OR+7472+OR+7506+OR+7675+OR+7714+OR+8056+OR+8405+OR+8668+OR+8888+OR+8892+OR+90203+OR+90235+OR+90253+OR+903+OR+90303+OR+9314+OR+9457+OR+9678+OR+9978%29+AND+REPDTE%3A%5B20100331+TO+20251231%5D&fields=CERT%2CREPDTE%2CASSET%2CBKCLASS&limit=10000&offset=0&sort_by=CERT&sort_order=ASC&format=json",
+    "retrieved_utc": "2026-12-24T16:45:03.127590+00:00",
+    "source_index": {
+      "name": "risview_20261119164126",
+      "createTimestamp": "2026-11-19T16:41:28Z"
+    },
+    "total": 1570,
+    "frozen_total": 1570,
+    "sha256": "f55bf716969c35e63ae9aca50f6d2990489688a08ddcbb2f16bc22172ee8fc5c",
+    "frozen_sha256": "7a21cc4fce91bcf72ad2075fb6a7eccde4def1cd841577e11be8d7e050879583",
+    "restored_matches_frozen": true,
+    "records_added_since_freeze": [],
+    "frozen_path": "data/raw/financials_11b774cb3820daba83e8fc5d.json"
+  }
+]

@@ -1,0 +1,3 @@
+solution,average_precision,brier,threshold,alerted_positive_quarters,positive_quarters,detected_banks,failed_banks
+reference,0.19670242814503436,0.000728523163497146,0.011837809031347133,14,17,6,6
+exact,0.19891940332797167,0.0007275540375805391,0.01162150727513766,14,17,6,6

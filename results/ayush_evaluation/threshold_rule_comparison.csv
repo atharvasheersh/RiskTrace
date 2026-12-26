@@ -1,0 +1,5 @@
+family,rule,years,rows,negative_quarters,false_alarm_quarters,achieved_false_alarm_rate,banks_with_negative_quarters,banks_with_false_alarm,positive_quarters,alerted_positive_quarters,quarter_recall,failed_banks,detected_banks,event_recall,precision_quarters,median_first_alert_days,minimum_first_alert_days
+logistic,matured earlier forecasts,2014-2020,20900,20891,35,0.0016753625963333494,1150,12,9,3,0.3333333333333333,3,2,0.6666666666666666,0.07894736842105263,199.0,58.0
+logistic,pooled 1% (retrospective),2014-2020,20900,20891,76,0.003637930209180987,1150,23,9,6,0.6666666666666666,3,3,1.0,0.07317073170731707,273.0,58.0
+xgboost,matured earlier forecasts,2014-2020,20900,20891,33,0.0015796275908285865,1150,10,9,3,0.3333333333333333,3,2,0.6666666666666666,0.08333333333333333,199.0,58.0
+xgboost,pooled 1% (retrospective),2014-2020,20900,20891,73,0.0034943277009238426,1150,20,9,5,0.5555555555555556,3,3,1.0,0.0641025641025641,182.0,58.0

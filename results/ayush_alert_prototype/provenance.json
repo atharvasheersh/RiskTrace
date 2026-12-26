@@ -1,0 +1,107 @@
+{
+  "command": "python -m risktrace_ayush.alert_prototype",
+  "code_commit": "92bba5c39d90fdc46346a5071ccb1be015199e87",
+  "code_clean": true,
+  "configuration": {
+    "specification": "docs/ayush/alert_experiment_spec.md",
+    "seeds": [
+      11,
+      29,
+      47
+    ],
+    "steps": 30,
+    "learning_rate": 0.1,
+    "size_penalty": 0.005,
+    "entropy_penalty": 0.1,
+    "budgets": [
+      1,
+      2
+    ]
+  },
+  "dataset": {
+    "parent": "analysis-v1-15e5448d4a96",
+    "scope": "development reports 2010Q1-2020Q4",
+    "rows": 31533,
+    "banks": 1312,
+    "outcome_cutoff": "2026-08-25",
+    "source": "frozen FDIC response bytes, SHA-256 verified per file",
+    "panel_sha256": "1cb852e89e6bbbbb021633057b5ec3d8d7ea91725d9cf9bae0253fd0b7ffccb7"
+  },
+  "environment": {
+    "python": "3.12.10",
+    "lock_sha256": "a68ece8a085c0ffdf46168302a751cceac69e4ddff72924387ee8995d36ded98",
+    "versions": {
+      "numpy": "2.2.6",
+      "pandas": "2.2.3",
+      "scipy": "1.15.3",
+      "scikit-learn": "1.6.1",
+      "xgboost": "2.1.4",
+      "torch": "2.6.0+cpu"
+    }
+  },
+  "outputs": [
+    {
+      "path": "results/ayush_alert_prototype/edge_cases.csv.gz",
+      "sha256": "e65b98bdcd549d5cf28b021e3c5ed71e7db2d14f1eb652fc225bd415f18394b2",
+      "bytes": 180033
+    },
+    {
+      "path": "results/ayush_alert_prototype/edge_summary.csv",
+      "sha256": "ababc20ff898dec60a4db8c56bdaa75932259dfd19fd64edac25b140525d0aae",
+      "bytes": 4172
+    },
+    {
+      "path": "results/ayush_alert_prototype/failure_cases.csv",
+      "sha256": "64f000d37cc707524e5b82a6d70e24885e3f46554302bdebe7e1dbdc7c63cd12",
+      "bytes": 6259
+    },
+    {
+      "path": "results/ayush_alert_prototype/figures/edge_objectives.png",
+      "sha256": "4c8c701e43ee9beb4e1a6b174c69cbf601d9eb3ad6f30d0f9da14053d8f35901",
+      "bytes": 64187
+    },
+    {
+      "path": "results/ayush_alert_prototype/figures/response_curves.png",
+      "sha256": "259b9e97b097d0f7656978f13046272e01fc58d52cd2c00f2ff3674d7847aa5f",
+      "bytes": 75521
+    },
+    {
+      "path": "results/ayush_alert_prototype/group_cases.csv.gz",
+      "sha256": "e6973348ae0d75bc2aa2cd8dfd853bd3d0deb81b601e93fefeb2b6fdbaa21d4a",
+      "bytes": 41496
+    },
+    {
+      "path": "results/ayush_alert_prototype/group_summary.csv",
+      "sha256": "7fc8d6dd8eb3304170aa65f0bbad8938802df00f667cc0e24e51804a1c43b132",
+      "bytes": 1304
+    },
+    {
+      "path": "results/ayush_alert_prototype/paired_differences.csv",
+      "sha256": "8134e3afabad446ed82c0416d363cb8d8a736afa1107997c279e5e417843759f",
+      "bytes": 8861
+    },
+    {
+      "path": "results/ayush_alert_prototype/response_curves.csv",
+      "sha256": "d4d405299a1a1a6e632189b47849c48dcd966f368e03e3dfb91a724b6bcd2f59",
+      "bytes": 6153
+    },
+    {
+      "path": "results/ayush_alert_prototype/skipped_probes.csv",
+      "sha256": "070f570efec3de04daee17a8772d49e01768415d1e1cfe6b65835b1cec4b20a4",
+      "bytes": 19052
+    },
+    {
+      "path": "results/ayush_alert_prototype/status.json",
+      "sha256": "0efe111cfb8fae525cecdd96d83179dbf2d3647a628ebd11d340728b0dc81471",
+      "bytes": 926
+    }
+  ],
+  "checks_passed": [
+    "Refitted seed means match saved forecasts (max error 1.98e-08)",
+    "Local and full-model probabilities agree",
+    "Parameters unchanged after explanation"
+  ],
+  "unresolved": [
+    "Target not yet confirmed by Atharva"
+  ]
+}

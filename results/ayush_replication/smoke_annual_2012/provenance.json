@@ -1,0 +1,101 @@
+{
+  "command": "python -m risktrace_ayush.replicate --smoke",
+  "code_commit": "92bba5c39d90fdc46346a5071ccb1be015199e87",
+  "code_clean": true,
+  "configuration": {
+    "tolerance": 1e-06,
+    "seeds": {
+      "logistic": [
+        11
+      ],
+      "xgboost": [
+        11,
+        29,
+        47
+      ]
+    },
+    "selected": {
+      "logistic": {
+        "name": "C1",
+        "C": 1.0
+      },
+      "xgboost": {
+        "name": "depth2",
+        "max_depth": 2,
+        "n_estimators": 80,
+        "learning_rate": 0.05
+      }
+    }
+  },
+  "dataset": {
+    "parent": "analysis-v1-15e5448d4a96",
+    "scope": "development reports 2010Q1-2020Q4",
+    "rows": 31533,
+    "banks": 1312,
+    "outcome_cutoff": "2026-08-25",
+    "source": "frozen FDIC response bytes, SHA-256 verified per file",
+    "panel_sha256": "1cb852e89e6bbbbb021633057b5ec3d8d7ea91725d9cf9bae0253fd0b7ffccb7"
+  },
+  "environment": {
+    "python": "3.12.10",
+    "lock_sha256": "a68ece8a085c0ffdf46168302a751cceac69e4ddff72924387ee8995d36ded98",
+    "versions": {
+      "numpy": "2.2.6",
+      "pandas": "2.2.3",
+      "scipy": "1.15.3",
+      "scikit-learn": "1.6.1",
+      "xgboost": "2.1.4",
+      "torch": "2.6.0+cpu"
+    }
+  },
+  "outputs": [
+    {
+      "path": "results/ayush_replication/smoke_annual_2012/comparison_by_fold.csv",
+      "sha256": "a4a9ec343463001b7e228e503c08e5add78823fc9ff29ea150271789391119c5",
+      "bytes": 416
+    },
+    {
+      "path": "results/ayush_replication/smoke_annual_2012/label_observability.csv",
+      "sha256": "bbb34af6c7bc13a032003be3a0606008a05646c427b24b4478b40775964febbb",
+      "bytes": 248
+    },
+    {
+      "path": "results/ayush_replication/smoke_annual_2012/logistic_predictions.csv.gz",
+      "sha256": "1315c579e6377b06c71ce3f3189954f3de3d9889da7b5d0443f59380c8e17417",
+      "bytes": 45803
+    },
+    {
+      "path": "results/ayush_replication/smoke_annual_2012/logistic_solver_check.csv",
+      "sha256": "629deecd2b568be9183a87d33d5d70fc3fdcf0fc02462c5498b51d32d2a4fb57",
+      "bytes": 228
+    },
+    {
+      "path": "results/ayush_replication/smoke_annual_2012/models/logistic/annual_2012.json",
+      "sha256": "757d7c58587eef708cf455705dd70bb8261620252403623682e0b1054d3b05ca",
+      "bytes": 186
+    },
+    {
+      "path": "results/ayush_replication/smoke_annual_2012/models/xgboost/annual_2012_seed11.ubj",
+      "sha256": "e06522f111362736ff5c43f41da4e01f3488a91ed9fbcfd96d6c13bca5df9cce",
+      "bytes": 67886
+    },
+    {
+      "path": "results/ayush_replication/smoke_annual_2012/run_configurations.json",
+      "sha256": "4e1e3edd18f8e50035dcc30354eb05be00eb0aac2adb0d03715521c9a6fa1b70",
+      "bytes": 1074
+    },
+    {
+      "path": "results/ayush_replication/smoke_annual_2012/xgboost_predictions.csv.gz",
+      "sha256": "af6bf287f88f1e9baebe5226b7eca63cb3dfde27f35d8c480b80ddf5ccf709ac",
+      "bytes": 29165
+    }
+  ],
+  "checks_passed": [
+    "Frozen training keys, transforms and split digests reproduced",
+    "All training labels observable at every origin",
+    "All predictions within 1e-06 of the reference: True"
+  ],
+  "unresolved": [
+    "The reference logistic solver stops before its optimum; see logistic_solver_check.csv"
+  ]
+}

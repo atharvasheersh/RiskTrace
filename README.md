@@ -17,6 +17,10 @@ docs/steps_1_7_report.md. The user approved annual 2012--2020 rolling validation
 after the original zero-event validation finding. See docs/chronological_action_note.md,
 docs/protocol_decision.md and docs/dataset_freeze.md; the event budget remains small.
 
+[Ayush's workstream](docs/ayush/README.md) adds independent data checks, baseline replication,
+calibration, tabular explanations, an exploratory alert-explanation prototype and sourced case
+studies. These are development-only results, pending Atharva's review.
+
 ## Setup (PowerShell)
 
 ```powershell
