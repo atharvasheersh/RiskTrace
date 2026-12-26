@@ -1,0 +1,19 @@
+family,fold,seeds,rows,positive_quarters,basis,max_abs_difference,mean_abs_difference,rows_above_1e_9,max_difference_same_precision,explanation,within_tolerance
+logistic,annual_2012,1,2597,3,saved reference predictions,9.985502008591496e-17,4.217016366376256e-17,0,9.985502008591496e-17,CSV rounding of the saved value,True
+xgboost,annual_2012,3,2597,3,saved reference predictions,3.172620133273796e-08,2.2043942892259075e-10,66,0.0,reference averaged seeds in float32; this runner uses float64,True
+logistic,annual_2013,1,2607,5,saved reference predictions,9.993633524885137e-17,4.090541561027269e-17,0,9.993633524885137e-17,CSV rounding of the saved value,True
+xgboost,annual_2013,3,2607,5,saved reference predictions,1.9558842934142007e-08,8.659256199499995e-11,29,0.0,reference averaged seeds in float32; this runner uses float64,True
+logistic,annual_2014,1,2660,3,saved reference predictions,9.985502008591496e-17,4.0490233220573495e-17,0,9.985502008591496e-17,CSV rounding of the saved value,True
+xgboost,annual_2014,3,2660,3,saved reference predictions,1.923566178563263e-08,4.9617392272081e-11,10,0.0,reference averaged seeds in float32; this runner uses float64,True
+logistic,annual_2015,1,2757,0,saved reference predictions,9.996344030316351e-17,4.044353908426904e-17,0,9.996344030316351e-17,CSV rounding of the saved value,True
+xgboost,annual_2015,3,2757,0,saved reference predictions,6.366017657466472e-09,2.4080605372617817e-11,5,0.0,reference averaged seeds in float32; this runner uses float64,True
+logistic,annual_2016,1,2876,6,saved reference predictions,9.994988777600744e-17,4.001875240535301e-17,0,9.994988777600744e-17,CSV rounding of the saved value,True
+xgboost,annual_2016,3,2876,6,saved reference predictions,1.993604020755768e-08,2.4824214976510337e-11,3,0.0,reference averaged seeds in float32; this runner uses float64,True
+logistic,annual_2017,1,2958,0,saved reference predictions,9.985502008591496e-17,3.6857183078856935e-17,0,9.985502008591496e-17,CSV rounding of the saved value,True
+xgboost,annual_2017,3,2958,0,saved reference predictions,6.8628772109669e-10,1.2640341223128586e-11,0,0.0,reference averaged seeds in float32; this runner uses float64,True
+logistic,annual_2018,1,3028,0,saved reference predictions,9.996344030316351e-17,3.8202085447946226e-17,0,9.996344030316351e-17,CSV rounding of the saved value,True
+xgboost,annual_2018,3,3028,0,saved reference predictions,1.2301595991859315e-09,1.2972750853648105e-11,1,0.0,reference averaged seeds in float32; this runner uses float64,True
+logistic,annual_2019,1,3125,0,saved reference predictions,9.996344030316351e-17,3.44839533808041e-17,0,9.996344030316351e-17,CSV rounding of the saved value,True
+xgboost,annual_2019,3,3125,0,saved reference predictions,1.7251110054350427e-09,9.554700354866274e-12,3,0.0,reference averaged seeds in float32; this runner uses float64,True
+logistic,annual_2020,1,3496,0,saved reference predictions,9.990923019453923e-17,3.785231316269976e-17,0,9.990923019453923e-17,CSV rounding of the saved value,True
+xgboost,annual_2020,3,3496,0,saved reference predictions,1.0575447087490808e-08,2.2475273342479354e-11,6,0.0,reference averaged seeds in float32; this runner uses float64,True

@@ -1,0 +1,316 @@
+{
+  "command": "python -m risktrace_ayush.replicate",
+  "code_commit": "92bba5c39d90fdc46346a5071ccb1be015199e87",
+  "code_clean": true,
+  "configuration": {
+    "tolerance": 1e-06,
+    "seeds": {
+      "logistic": [
+        11
+      ],
+      "xgboost": [
+        11,
+        29,
+        47
+      ]
+    },
+    "selected": {
+      "logistic": {
+        "name": "C1",
+        "C": 1.0
+      },
+      "xgboost": {
+        "name": "depth2",
+        "max_depth": 2,
+        "n_estimators": 80,
+        "learning_rate": 0.05
+      }
+    }
+  },
+  "dataset": {
+    "parent": "analysis-v1-15e5448d4a96",
+    "scope": "development reports 2010Q1-2020Q4",
+    "rows": 31533,
+    "banks": 1312,
+    "outcome_cutoff": "2026-08-25",
+    "source": "frozen FDIC response bytes, SHA-256 verified per file",
+    "panel_sha256": "1cb852e89e6bbbbb021633057b5ec3d8d7ea91725d9cf9bae0253fd0b7ffccb7"
+  },
+  "environment": {
+    "python": "3.12.10",
+    "lock_sha256": "a68ece8a085c0ffdf46168302a751cceac69e4ddff72924387ee8995d36ded98",
+    "versions": {
+      "numpy": "2.2.6",
+      "pandas": "2.2.3",
+      "scipy": "1.15.3",
+      "scikit-learn": "1.6.1",
+      "xgboost": "2.1.4",
+      "torch": "2.6.0+cpu"
+    }
+  },
+  "outputs": [
+    {
+      "path": "results/ayush_replication/comparison_by_fold.csv",
+      "sha256": "55927c2e033cd0943c96b29858fd43e82ff26d9cac2db5da98ddcc59955dd754",
+      "bytes": 3205
+    },
+    {
+      "path": "results/ayush_replication/label_observability.csv",
+      "sha256": "dc40e44a1afc50a22bb6d0c55897b7d236cf3ea8adcff02aabfc5bed16b8807c",
+      "bytes": 686
+    },
+    {
+      "path": "results/ayush_replication/logistic_predictions.csv.gz",
+      "sha256": "feef410912f3efb934f2214d8e2b5d02c36671a09ae3a0daec212752ddff876e",
+      "bytes": 456636
+    },
+    {
+      "path": "results/ayush_replication/logistic_solver_check.csv",
+      "sha256": "c7b5d830e13255f256c5d8f476d5bee865644074fd29d7b3277c17267e9c4fbe",
+      "bytes": 1130
+    },
+    {
+      "path": "results/ayush_replication/logistic_solver_sensitivity.csv",
+      "sha256": "38534652f8714a91a68e3c6b4aaef8396d80ace3be7211de9666bb109b515f70",
+      "bytes": 275
+    },
+    {
+      "path": "results/ayush_replication/models/logistic/annual_2012.json",
+      "sha256": "757d7c58587eef708cf455705dd70bb8261620252403623682e0b1054d3b05ca",
+      "bytes": 186
+    },
+    {
+      "path": "results/ayush_replication/models/logistic/annual_2013.json",
+      "sha256": "183c1d2b716ec804eff6ebded72f80104097680baed5a737c9746912b42fd8f0",
+      "bytes": 186
+    },
+    {
+      "path": "results/ayush_replication/models/logistic/annual_2014.json",
+      "sha256": "3d9373b98809a03e6cdd7f9fc62767b0c01a1c5b9f5f076ee8a245f42b4bb297",
+      "bytes": 189
+    },
+    {
+      "path": "results/ayush_replication/models/logistic/annual_2015.json",
+      "sha256": "94805ff5eeed35557621a4592b5851ba41790f94eec50f1b167f5cfe331ec06c",
+      "bytes": 188
+    },
+    {
+      "path": "results/ayush_replication/models/logistic/annual_2016.json",
+      "sha256": "4237a14bd47f93d1ef783ff9255de856af2ddfe05ecbafa2cfc7e252e9a8bda3",
+      "bytes": 188
+    },
+    {
+      "path": "results/ayush_replication/models/logistic/annual_2017.json",
+      "sha256": "ee1206285808e6c75b2faab3a15717ec253b4c55b50e2f6b308305746b7ea24c",
+      "bytes": 187
+    },
+    {
+      "path": "results/ayush_replication/models/logistic/annual_2018.json",
+      "sha256": "ae3822605eab867be0646f375858b1710090638c26fb5d6660f218cd1e380748",
+      "bytes": 187
+    },
+    {
+      "path": "results/ayush_replication/models/logistic/annual_2019.json",
+      "sha256": "2e9618f44def2d5f4b2512da84b11433e4cb1827a0e961027c8a994aecf92aa7",
+      "bytes": 186
+    },
+    {
+      "path": "results/ayush_replication/models/logistic/annual_2020.json",
+      "sha256": "11e9d5ffc9ecd0683b3a30a25124c94f7355545c717886c2797f1206548ccdea",
+      "bytes": 187
+    },
+    {
+      "path": "results/ayush_replication/models/xgboost/annual_2012_seed11.ubj",
+      "sha256": "e06522f111362736ff5c43f41da4e01f3488a91ed9fbcfd96d6c13bca5df9cce",
+      "bytes": 67886
+    },
+    {
+      "path": "results/ayush_replication/models/xgboost/annual_2012_seed29.ubj",
+      "sha256": "4fdb2c7fe172e69e570baa25bfe82e3d0e677752dee4d10469325c23a349adeb",
+      "bytes": 68022
+    },
+    {
+      "path": "results/ayush_replication/models/xgboost/annual_2012_seed47.ubj",
+      "sha256": "962dc866e9fa5acfe1d7cead8f575073076adb49f8b4a7085d707a8abfbe940a",
+      "bytes": 68158
+    },
+    {
+      "path": "results/ayush_replication/models/xgboost/annual_2013_seed11.ubj",
+      "sha256": "32ab247d53c5879b20e0a7449f8f5157e194e61694749a74561ea7ed22fd5ba9",
+      "bytes": 68973
+    },
+    {
+      "path": "results/ayush_replication/models/xgboost/annual_2013_seed29.ubj",
+      "sha256": "1ccaa5d1a0c62f2c36786d7dcb68bf0c2e4e935aa3ccf7314ac98af5cdcd74df",
+      "bytes": 68633
+    },
+    {
+      "path": "results/ayush_replication/models/xgboost/annual_2013_seed47.ubj",
+      "sha256": "36a90f2c999cf53bad7b20af51698ee5cb4b3fb710d62a7de63fa606e656c5cc",
+      "bytes": 68293
+    },
+    {
+      "path": "results/ayush_replication/models/xgboost/annual_2014_seed11.ubj",
+      "sha256": "d3b7a6ba32e184aeea4cc6ea019b8ba47dca1729c79696ed7616bc105f12b6de",
+      "bytes": 68702
+    },
+    {
+      "path": "results/ayush_replication/models/xgboost/annual_2014_seed29.ubj",
+      "sha256": "a849240fe646b78535acc993548db97b57a083ea4aa640e18a8bf41a963dbcc8",
+      "bytes": 68770
+    },
+    {
+      "path": "results/ayush_replication/models/xgboost/annual_2014_seed47.ubj",
+      "sha256": "3953f2dd9523e808492a2749f8ea363f936ccccee1db7f0e37c211e5f6d7c267",
+      "bytes": 68566
+    },
+    {
+      "path": "results/ayush_replication/models/xgboost/annual_2015_seed11.ubj",
+      "sha256": "bd627c1843ce1a651aefcf5b62f87caa7ba20d1758c56f0cc5aea686d2bbb293",
+      "bytes": 69042
+    },
+    {
+      "path": "results/ayush_replication/models/xgboost/annual_2015_seed29.ubj",
+      "sha256": "36ed5440ffa8986b5a635a1298c2902a95595a34183205ed4f07a74c3706bb1a",
+      "bytes": 68838
+    },
+    {
+      "path": "results/ayush_replication/models/xgboost/annual_2015_seed47.ubj",
+      "sha256": "b107526f07e32358bfab586e757fceab7a17d6440e4195b8ebc3ec7302fb4605",
+      "bytes": 68770
+    },
+    {
+      "path": "results/ayush_replication/models/xgboost/annual_2016_seed11.ubj",
+      "sha256": "6b1fdee19a7ec10bd2a5371711312de4ec42810923ced6a5b5750cbf68703126",
+      "bytes": 69382
+    },
+    {
+      "path": "results/ayush_replication/models/xgboost/annual_2016_seed29.ubj",
+      "sha256": "50432f9b669570719b6bbb698172a190470e535ee2e22411b4ec97384ec22f94",
+      "bytes": 68974
+    },
+    {
+      "path": "results/ayush_replication/models/xgboost/annual_2016_seed47.ubj",
+      "sha256": "bf71d2d7925109457667fbe570f5d885ec62cd67b30406a8dac2166d780bfe25",
+      "bytes": 68906
+    },
+    {
+      "path": "results/ayush_replication/models/xgboost/annual_2017_seed11.ubj",
+      "sha256": "a0dcc9206d8bfc086b5b5f904280bb218ccd81987e6b848c7e387404bead5d39",
+      "bytes": 69245
+    },
+    {
+      "path": "results/ayush_replication/models/xgboost/annual_2017_seed29.ubj",
+      "sha256": "e5f036615d00fc6b9f0670a940815f9e14605fdd56672bcffe2097468cfb7f15",
+      "bytes": 68905
+    },
+    {
+      "path": "results/ayush_replication/models/xgboost/annual_2017_seed47.ubj",
+      "sha256": "e751707ebe46bda97ad99ac9c467ba5b98d3a54ffba8edfcd245354fb4978bc0",
+      "bytes": 68973
+    },
+    {
+      "path": "results/ayush_replication/models/xgboost/annual_2018_seed11.ubj",
+      "sha256": "b51a79fd63cf1d94ff9416f381a28ed347ef6c14b17953037e78805d4dd66c0e",
+      "bytes": 68838
+    },
+    {
+      "path": "results/ayush_replication/models/xgboost/annual_2018_seed29.ubj",
+      "sha256": "740405639d700dc04c1e29f2169f4d8e2b3ab49810b8b399756c6d51073b1141",
+      "bytes": 69178
+    },
+    {
+      "path": "results/ayush_replication/models/xgboost/annual_2018_seed47.ubj",
+      "sha256": "b9ec125c63581137efcb16a744df821e75fbb7884dc059f9b817b081c18ee0f8",
+      "bytes": 68906
+    },
+    {
+      "path": "results/ayush_replication/models/xgboost/annual_2019_seed11.ubj",
+      "sha256": "f9c7333ec70f2db68e97edd42e6240c6ed31e4ca8cee09253f497565a15cf732",
+      "bytes": 68838
+    },
+    {
+      "path": "results/ayush_replication/models/xgboost/annual_2019_seed29.ubj",
+      "sha256": "5ca2108311dd5f425b0d41675b1a86e56c4a8b0a047d02da9aabd5cdc0348240",
+      "bytes": 68906
+    },
+    {
+      "path": "results/ayush_replication/models/xgboost/annual_2019_seed47.ubj",
+      "sha256": "d53d5ad0e52e9272f4e88af6d4c3fb6cbc7810930a1dadd7f8a1fd4ee3f12c3d",
+      "bytes": 68906
+    },
+    {
+      "path": "results/ayush_replication/models/xgboost/annual_2020_seed11.ubj",
+      "sha256": "2dd369cfb9cae7bda9873f086c8cd65d511818d0f8c5a5b76547b3ac1ca92907",
+      "bytes": 68634
+    },
+    {
+      "path": "results/ayush_replication/models/xgboost/annual_2020_seed29.ubj",
+      "sha256": "6bbf526b700dcc77967f612b669404f8962117290da58f759cc71b9d46ab38e1",
+      "bytes": 68838
+    },
+    {
+      "path": "results/ayush_replication/models/xgboost/annual_2020_seed47.ubj",
+      "sha256": "abf609236c1676d911afb0bcf58608a72ead6410df4a835cb0ea8d8271a4769d",
+      "bytes": 68702
+    },
+    {
+      "path": "results/ayush_replication/run_configurations.json",
+      "sha256": "26e54ef3f80788ff1b2321b5a71adc1c428fc4c8cb6de7368ba6d7cfb8bf494e",
+      "bytes": 19278
+    },
+    {
+      "path": "results/ayush_replication/smoke_annual_2012/comparison_by_fold.csv",
+      "sha256": "25957bfddffc73e30771895d3938dc6484f63cb56f44216686d96c562fd830d4",
+      "bytes": 311
+    },
+    {
+      "path": "results/ayush_replication/smoke_annual_2012/label_observability.csv",
+      "sha256": "bbb34af6c7bc13a032003be3a0606008a05646c427b24b4478b40775964febbb",
+      "bytes": 248
+    },
+    {
+      "path": "results/ayush_replication/smoke_annual_2012/logistic_predictions.csv.gz",
+      "sha256": "1315c579e6377b06c71ce3f3189954f3de3d9889da7b5d0443f59380c8e17417",
+      "bytes": 45803
+    },
+    {
+      "path": "results/ayush_replication/smoke_annual_2012/logistic_solver_check.csv",
+      "sha256": "a6a6b6862b291d23a699f1e6cf1b790576b4839fa4758da547842806a4996992",
+      "bytes": 111
+    },
+    {
+      "path": "results/ayush_replication/smoke_annual_2012/models/logistic/annual_2012.json",
+      "sha256": "757d7c58587eef708cf455705dd70bb8261620252403623682e0b1054d3b05ca",
+      "bytes": 186
+    },
+    {
+      "path": "results/ayush_replication/smoke_annual_2012/models/xgboost/annual_2012_seed11.ubj",
+      "sha256": "e06522f111362736ff5c43f41da4e01f3488a91ed9fbcfd96d6c13bca5df9cce",
+      "bytes": 67886
+    },
+    {
+      "path": "results/ayush_replication/smoke_annual_2012/run_configurations.json",
+      "sha256": "4e1e3edd18f8e50035dcc30354eb05be00eb0aac2adb0d03715521c9a6fa1b70",
+      "bytes": 1074
+    },
+    {
+      "path": "results/ayush_replication/smoke_annual_2012/xgboost_predictions.csv.gz",
+      "sha256": "af6bf287f88f1e9baebe5226b7eca63cb3dfde27f35d8c480b80ddf5ccf709ac",
+      "bytes": 29165
+    },
+    {
+      "path": "results/ayush_replication/xgboost_predictions.csv.gz",
+      "sha256": "6cf7e5e3ed67e77ef8309a5438b8852350e5f2412f52ccb2b11a06e47f1008ba",
+      "bytes": 826472
+    }
+  ],
+  "checks_passed": [
+    "Frozen training keys, transforms and split digests reproduced",
+    "All training labels observable at every origin",
+    "All predictions within 1e-06 of the reference: True"
+  ],
+  "unresolved": [
+    "The reference logistic solver stops before its optimum; see logistic_solver_check.csv"
+  ]
+}

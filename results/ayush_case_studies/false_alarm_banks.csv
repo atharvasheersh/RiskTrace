@@ -1,0 +1,141 @@
+family,CERT,name,false_alarm_quarters,first,last,kinds,highest_probability
+logistic,34775,TIAA FSB,18,2012-03-31,2020-09-30,"no recorded failure, neither flag | no recorded failure, noncurrent loans above 10%",0.0540212205356317
+logistic,30003,GUARANTY BANK,16,2012-03-31,2015-12-31,"bank failed later, outside the 12-month window",0.7455128154697801
+logistic,9314,PBI BANK INC,13,2012-03-31,2015-03-31,"no recorded failure, neither flag | no recorded failure, noncurrent loans above 10%",0.0577849157803477
+logistic,25330,UNITED CENTRAL BANK,9,2012-03-31,2014-03-31,"no recorded failure, noncurrent loans above 10%",0.2484221256021413
+logistic,21122,BRIDGEVIEW BANK GROUP,8,2012-03-31,2013-12-31,"no recorded failure, neither flag | no recorded failure, noncurrent loans above 10%",0.0678659105703314
+logistic,31286,FIRST MARINER BANK,8,2012-03-31,2013-12-31,"no recorded failure, equity below 5% of assets",0.3334854799668362
+logistic,34444,CUSTOMERS BANK,8,2012-03-31,2020-12-31,"no recorded failure, neither flag",0.0236544346992229
+logistic,57719,GREAT FLORIDA BANK,8,2012-03-31,2013-12-31,"no recorded failure, equity below 5% of assets",0.2314750294514286
+logistic,32102,DORAL BANK,7,2012-03-31,2013-09-30,"bank failed later, outside the 12-month window",0.0211437378313114
+logistic,4063,MIDFIRST BANK,7,2016-03-31,2020-12-31,"no recorded failure, noncurrent loans above 10%",0.4535782246887184
+logistic,23901,BELMONT SAVINGS BANK,6,2017-12-31,2019-03-31,"no recorded failure, neither flag",0.016946828620356
+logistic,29979,ANCHORBANK FSB,6,2012-03-31,2013-06-30,"no recorded failure, equity below 5% of assets | no recorded failure, neither flag",0.1765245045065401
+logistic,33860,NATIONAL BANK OF INPOLIS,6,2012-03-31,2013-12-31,"no recorded failure, neither flag",0.0238896725717089
+logistic,4879,COMMUNITYONE BANK NA,6,2012-03-31,2013-06-30,"no recorded failure, neither flag | no recorded failure, noncurrent loans above 10%",0.0420751038773919
+logistic,35444,BCORP BANK,5,2012-03-31,2014-03-31,"no recorded failure, neither flag",0.0693296488978101
+logistic,35525,FSGBANK NATIONAL ASSN,5,2012-03-31,2013-03-31,"no recorded failure, equity below 5% of assets | no recorded failure, neither flag",0.2452924535606645
+logistic,12181,MONROE BANK&TRUST,4,2012-03-31,2012-12-31,"no recorded failure, neither flag",0.0295504229534353
+logistic,14808,FIRST AMERICAN BANK,4,2012-03-31,2012-12-31,"no recorded failure, neither flag",0.0266005169646781
+logistic,15359,SOUTHERN BANK&TRUST CO,4,2012-09-30,2013-06-30,"no recorded failure, noncurrent loans above 10%",0.0213753662799298
+logistic,20280,METROPOLITAN NATIONAL BANK,4,2012-03-31,2013-03-31,"no recorded failure, neither flag | no recorded failure, noncurrent loans above 10%",0.054010346328621
+logistic,28610,FIRST FSB OF ELIZABETHTOWN,4,2012-03-31,2012-12-31,"no recorded failure, neither flag",0.0366249962977666
+logistic,32212,GIBRALTAR PRIVATE B&T CO,4,2012-06-30,2013-09-30,"no recorded failure, neither flag",0.0228701236803842
+logistic,34657,FIRST PLACE BANK,4,2012-03-31,2012-12-31,"no recorded failure, equity below 5% of assets | no recorded failure, neither flag",0.1198879431908782
+logistic,35055,METLIFE BANK NATIONAL ASSN,4,2012-03-31,2012-12-31,"no recorded failure, neither flag | no recorded failure, noncurrent loans above 10%",0.4537713357418892
+logistic,57369,U S CENTURY BANK,4,2012-03-31,2012-12-31,"no recorded failure, equity below 5% of assets",0.4957566254659774
+logistic,59028,CERTUSBANK NATIONAL ASSN,4,2014-09-30,2015-06-30,"no recorded failure, equity below 5% of assets | no recorded failure, neither flag",0.1285413528954318
+logistic,59051,URBAN PARTNERSHIP BANK,4,2012-03-31,2012-12-31,"no recorded failure, noncurrent loans above 10%",0.0222280870443373
+logistic,22482,WESTERN NATIONAL BANK,3,2013-09-30,2014-03-31,"no recorded failure, neither flag",0.0192101235880487
+logistic,24156,OCEAN BANK,3,2012-03-31,2012-09-30,"no recorded failure, neither flag",0.0510167776305522
+logistic,25178,BANK OF AMERICA CA NA,3,2013-06-30,2013-12-31,"no recorded failure, neither flag",0.0376599433450015
+logistic,27811,INDEPENDENT BANK,3,2012-03-31,2012-09-30,"no recorded failure, neither flag",0.0306119600714536
+logistic,33935,NORTH SHORE COMMUNITY B&T CO,3,2012-06-30,2012-12-31,"no recorded failure, neither flag",0.0134494782887369
+logistic,34997,FIRST HOME BANK,3,2020-06-30,2020-12-31,"no recorded failure, equity below 5% of assets | no recorded failure, neither flag",0.0684453487417898
+logistic,57056,CELTIC BANK,3,2020-06-30,2020-12-31,"no recorded failure, neither flag",0.0254344379479276
+logistic,57807,QUONTIC BANK,3,2020-06-30,2020-12-31,"no recorded failure, equity below 5% of assets",0.1010908323364034
+logistic,58410,CROSS RIVER BANK,3,2020-06-30,2020-12-31,"no recorded failure, equity below 5% of assets",0.14484706772495
+logistic,916,NATIONAL REPUBLIC BK CHICAGO,3,2012-12-31,2013-06-30,"bank failed later, outside the 12-month window",0.1128635439813743
+logistic,14318,FIRST NATIONAL BANK,2,2012-03-31,2012-06-30,"bank failed later, outside the 12-month window",0.037838430742347
+logistic,18190,UNION SAVINGS BANK,2,2012-03-31,2012-06-30,"no recorded failure, neither flag",0.0139052479306686
+logistic,20884,BANK OF GUAM,2,2013-09-30,2014-09-30,"no recorded failure, neither flag",0.0149824225424373
+logistic,22444,INLAND BANK&TRUST,2,2012-09-30,2012-12-31,"no recorded failure, noncurrent loans above 10%",0.0420788765894732
+logistic,27234,CENTRAL BANK,2,2012-09-30,2012-12-31,"no recorded failure, neither flag",0.0128742915987045
+logistic,30559,BANKATLANTIC,2,2012-03-31,2012-06-30,"no recorded failure, noncurrent loans above 10%",0.0583665947562127
+logistic,32541,FLAGSTAR BANK FSB,2,2012-03-31,2012-06-30,"no recorded failure, noncurrent loans above 10%",0.0152886019457513
+logistic,32551,RADIUS BANK,2,2020-06-30,2020-09-30,"no recorded failure, neither flag",0.0159981858868542
+logistic,34404,WEBBANK,2,2020-06-30,2020-09-30,"no recorded failure, neither flag",0.0209436020408728
+logistic,35541,BCB COMMUNITY BANK,2,2015-06-30,2015-09-30,"no recorded failure, neither flag",0.0136883040907189
+logistic,58170,EMIGRANT SB BRONX WESTCHESTE,2,2012-06-30,2012-09-30,"no recorded failure, noncurrent loans above 10%",0.0134487735880899
+logistic,713,ORRSTOWN BANK,2,2012-09-30,2012-12-31,"no recorded failure, neither flag",0.024419976721899
+logistic,90211,HINGHAM INST FOR SVG,2,2012-03-31,2012-06-30,"no recorded failure, neither flag",0.0142572374141379
+logistic,11035,PEAPACK-GLADSTONE BANK,1,2012-03-31,2012-03-31,"no recorded failure, neither flag",0.0121386494969505
+logistic,16390,F&M BANK&TRUST CO,1,2014-03-31,2014-03-31,"no recorded failure, neither flag",0.0237940052007456
+logistic,17484,COMMERCE BANK&TRUST CO,1,2012-12-31,2012-12-31,"no recorded failure, neither flag",0.0124406127533842
+logistic,18799,LOS ALAMOS NATIONAL BANK,1,2012-12-31,2012-12-31,"no recorded failure, neither flag",0.0163020058020384
+logistic,20624,NORTH COMMUNITY BANK,1,2013-12-31,2013-12-31,"no recorded failure, noncurrent loans above 10%",0.0130864572629133
+logistic,21868,BESSEMER TRUST CO NA,1,2012-12-31,2012-12-31,"no recorded failure, neither flag",0.0339535221439622
+logistic,23647,TIB THE IND BANKERSBANK,1,2012-03-31,2012-03-31,"no recorded failure, neither flag",0.0303162482640758
+logistic,24897,COMMUNITY NATIONAL BANK,1,2012-12-31,2012-12-31,"no recorded failure, neither flag",0.0181682932238527
+logistic,26342,RBC BANK GEORGIA NA,1,2012-03-31,2012-03-31,"no recorded failure, neither flag",0.0337977126115073
+logistic,26607,BANKTRUST,1,2012-09-30,2012-09-30,"no recorded failure, noncurrent loans above 10%",0.0121662482488018
+logistic,26876,SAFRA NB OF NEW YORK,1,2012-06-30,2012-06-30,"no recorded failure, neither flag",0.0120201708797952
+logistic,27089,MIZUHO TRUST&BANKING CO USA,1,2013-06-30,2013-06-30,"no recorded failure, equity below 5% of assets",0.1025664355683614
+logistic,27125,BANK OF HAMPTON ROADS,1,2012-03-31,2012-03-31,"no recorded failure, neither flag",0.0320362689326587
+logistic,27389,WELLS FARGO NB WEST,1,2020-03-31,2020-03-31,"no recorded failure, neither flag",0.0122182181016764
+logistic,29209,NEXBANK SSB,1,2020-03-31,2020-03-31,"no recorded failure, equity below 5% of assets",0.0257772633287413
+logistic,32296,UNION SAVINGS BANK,1,2012-09-30,2012-09-30,"no recorded failure, neither flag",0.0128281239516227
+logistic,5146,WELLS FARGO BANK S CNTL NA,1,2012-12-31,2012-12-31,"no recorded failure, neither flag",0.0132037211219144
+logistic,57348,SOUTHEAST BANK,1,2016-12-31,2016-12-31,"no recorded failure, neither flag",0.0127840844552506
+logistic,57358,STIFEL BANK,1,2018-12-31,2018-12-31,"no recorded failure, equity below 5% of assets",0.0160898640509183
+logistic,58032,BANK OF AMERICA RI NA,1,2012-12-31,2012-12-31,"no recorded failure, noncurrent loans above 10%",0.0177921158491714
+logistic,622,AMALGAMATED BANK,1,2012-03-31,2012-03-31,"no recorded failure, neither flag",0.0163256121702078
+logistic,90290,UNIBANK FOR SAVINGS,1,2012-06-30,2012-06-30,"no recorded failure, neither flag",0.0121612529884454
+logistic,913,NORTHERN TRUST CO,1,2012-12-31,2012-12-31,"no recorded failure, neither flag",0.0120183951305509
+logistic,953,BANKERS TRUST CO,1,2012-09-30,2012-09-30,"no recorded failure, neither flag",0.0163238060962826
+xgboost,34775,TIAA FSB,20,2012-03-31,2020-12-31,"no recorded failure, neither flag | no recorded failure, noncurrent loans above 10%",0.04824730381369587
+xgboost,30003,GUARANTY BANK,16,2012-03-31,2015-12-31,"bank failed later, outside the 12-month window",0.5203218460083008
+xgboost,9314,PBI BANK INC,13,2012-03-31,2015-03-31,"no recorded failure, neither flag | no recorded failure, noncurrent loans above 10%",0.12445582201083501
+xgboost,19943,CENTURY BANK&TRUST CO,9,2012-03-31,2014-12-31,"no recorded failure, neither flag",0.028370051334301566
+xgboost,4879,COMMUNITYONE BANK NA,9,2012-03-31,2014-03-31,"no recorded failure, neither flag | no recorded failure, noncurrent loans above 10%",0.08285905917485546
+xgboost,21122,BRIDGEVIEW BANK GROUP,8,2012-03-31,2013-12-31,"no recorded failure, neither flag | no recorded failure, noncurrent loans above 10%",0.12893792490164435
+xgboost,31286,FIRST MARINER BANK,8,2012-03-31,2013-12-31,"no recorded failure, equity below 5% of assets",0.21362290779749546
+xgboost,35444,BCORP BANK,8,2012-03-31,2016-12-31,"no recorded failure, neither flag",0.03796307183802123
+xgboost,4063,MIDFIRST BANK,8,2019-03-31,2020-12-31,"no recorded failure, noncurrent loans above 10%",0.1577830811341603
+xgboost,57719,GREAT FLORIDA BANK,8,2012-03-31,2013-12-31,"no recorded failure, equity below 5% of assets",0.3927241464455922
+xgboost,12181,MONROE BANK&TRUST,6,2012-03-31,2013-06-30,"no recorded failure, neither flag",0.09056344131628667
+xgboost,29979,ANCHORBANK FSB,6,2012-03-31,2013-06-30,"no recorded failure, equity below 5% of assets | no recorded failure, neither flag",0.2975742022196452
+xgboost,32102,DORAL BANK,6,2012-03-31,2013-09-30,"bank failed later, outside the 12-month window",0.018911987543106
+xgboost,14808,FIRST AMERICAN BANK,5,2012-03-31,2013-03-31,"no recorded failure, neither flag",0.07676342626412706
+xgboost,25330,UNITED CENTRAL BANK,5,2012-03-31,2013-03-31,"no recorded failure, noncurrent loans above 10%",0.05708777283628777
+xgboost,33860,NATIONAL BANK OF INPOLIS,5,2012-03-31,2013-03-31,"no recorded failure, neither flag",0.022386693085233333
+xgboost,35525,FSGBANK NATIONAL ASSN,5,2012-03-31,2013-03-31,"no recorded failure, equity below 5% of assets | no recorded failure, neither flag",0.27078226208686823
+xgboost,57348,SOUTHEAST BANK,5,2017-12-31,2020-12-31,"no recorded failure, neither flag",0.019576768080393433
+xgboost,59028,CERTUSBANK NATIONAL ASSN,5,2014-06-30,2015-06-30,"no recorded failure, equity below 5% of assets | no recorded failure, neither flag",0.11922034869591391
+xgboost,11035,PEAPACK-GLADSTONE BANK,4,2012-12-31,2014-09-30,"no recorded failure, neither flag",0.008606114890426333
+xgboost,20280,METROPOLITAN NATIONAL BANK,4,2012-03-31,2013-03-31,"no recorded failure, neither flag | no recorded failure, noncurrent loans above 10%",0.12959541380405423
+xgboost,25178,BANK OF AMERICA CA NA,4,2013-06-30,2014-03-31,"no recorded failure, neither flag",0.01609529647976157
+xgboost,28610,FIRST FSB OF ELIZABETHTOWN,4,2012-03-31,2012-12-31,"no recorded failure, neither flag",0.09371486802895856
+xgboost,30746,E*TRADE BANK,4,2017-12-31,2020-12-31,"no recorded failure, neither flag | no recorded failure, noncurrent loans above 10%",0.019519938156008665
+xgboost,34657,FIRST PLACE BANK,4,2012-03-31,2012-12-31,"no recorded failure, equity below 5% of assets | no recorded failure, neither flag",0.22566971679528555
+xgboost,57369,U S CENTURY BANK,4,2012-03-31,2012-12-31,"no recorded failure, equity below 5% of assets",0.36564921339352924
+xgboost,713,ORRSTOWN BANK,4,2012-03-31,2012-12-31,"no recorded failure, neither flag",0.07329883426427837
+xgboost,90211,HINGHAM INST FOR SVG,4,2012-03-31,2012-12-31,"no recorded failure, neither flag",0.0128417921562989
+xgboost,15359,SOUTHERN BANK&TRUST CO,3,2012-12-31,2013-06-30,"no recorded failure, noncurrent loans above 10%",0.0210691466927528
+xgboost,24156,OCEAN BANK,3,2012-03-31,2012-09-30,"no recorded failure, neither flag",0.038748878985643366
+xgboost,27811,INDEPENDENT BANK,3,2012-03-31,2012-09-30,"no recorded failure, neither flag",0.024859048426151234
+xgboost,32212,GIBRALTAR PRIVATE B&T CO,3,2012-06-30,2013-09-30,"no recorded failure, neither flag",0.01857638234893477
+xgboost,34444,CUSTOMERS BANK,3,2012-03-31,2012-12-31,"no recorded failure, neither flag",0.015233210908869832
+xgboost,34997,FIRST HOME BANK,3,2020-06-30,2020-12-31,"no recorded failure, equity below 5% of assets | no recorded failure, neither flag",0.0159445429841677
+xgboost,57807,QUONTIC BANK,3,2020-06-30,2020-12-31,"no recorded failure, equity below 5% of assets",0.0177515630299846
+xgboost,58170,EMIGRANT SB BRONX WESTCHESTE,3,2012-03-31,2012-09-30,"no recorded failure, noncurrent loans above 10%",0.012684531820317034
+xgboost,58410,CROSS RIVER BANK,3,2020-06-30,2020-12-31,"no recorded failure, equity below 5% of assets",0.017074792956312434
+xgboost,8273,UMB BANK NATIONAL ASSN,3,2012-03-31,2012-12-31,"no recorded failure, neither flag",0.0227260248114665
+xgboost,90290,UNIBANK FOR SAVINGS,3,2012-03-31,2013-06-30,"no recorded failure, neither flag",0.0122936085487405
+xgboost,916,NATIONAL REPUBLIC BK CHICAGO,3,2012-12-31,2013-06-30,"bank failed later, outside the 12-month window",0.06151916955908137
+xgboost,18053,BANK OF HAWAII,2,2012-03-31,2012-06-30,"no recorded failure, neither flag",0.011432576614121566
+xgboost,20884,BANK OF GUAM,2,2013-09-30,2014-09-30,"no recorded failure, neither flag",0.0083311817919214
+xgboost,22444,INLAND BANK&TRUST,2,2012-09-30,2012-12-31,"no recorded failure, noncurrent loans above 10%",0.12642872085173923
+xgboost,22482,WESTERN NATIONAL BANK,2,2013-09-30,2014-03-31,"no recorded failure, neither flag",0.012236272295316
+xgboost,26607,BANKTRUST,2,2012-09-30,2012-12-31,"no recorded failure, noncurrent loans above 10%",0.014022902275125133
+xgboost,30559,BANKATLANTIC,2,2012-03-31,2012-06-30,"no recorded failure, noncurrent loans above 10%",0.022682802130778567
+xgboost,57311,STIFEL BANK&TRUST,2,2013-09-30,2013-12-31,"no recorded failure, neither flag",0.0094608574484785
+xgboost,14318,FIRST NATIONAL BANK,1,2012-06-30,2012-06-30,"bank failed later, outside the 12-month window",0.026597230384747133
+xgboost,16390,F&M BANK&TRUST CO,1,2014-03-31,2014-03-31,"no recorded failure, neither flag",0.009131613808373566
+xgboost,18799,LOS ALAMOS NATIONAL BANK,1,2012-12-31,2012-12-31,"no recorded failure, neither flag",0.012959257699549134
+xgboost,21868,BESSEMER TRUST CO NA,1,2012-12-31,2012-12-31,"no recorded failure, neither flag",0.012158489165206699
+xgboost,26342,RBC BANK GEORGIA NA,1,2012-03-31,2012-03-31,"no recorded failure, neither flag",0.024394191180666266
+xgboost,27089,MIZUHO TRUST&BANKING CO USA,1,2013-06-30,2013-06-30,"no recorded failure, equity below 5% of assets",0.018509461854894934
+xgboost,27125,BANK OF HAMPTON ROADS,1,2012-03-31,2012-03-31,"no recorded failure, neither flag",0.04209757472078
+xgboost,29209,NEXBANK SSB,1,2020-03-31,2020-03-31,"no recorded failure, equity below 5% of assets",0.0107704829424619
+xgboost,30776,METABANK,1,2012-03-31,2012-03-31,"no recorded failure, neither flag",0.0279830588648716
+xgboost,33111,COLORADO FSB,1,2012-12-31,2012-12-31,"no recorded failure, neither flag",0.0092936794583996
+xgboost,33440,CITIZENS FIRST BANK,1,2013-09-30,2013-09-30,"no recorded failure, neither flag",0.010345045166710967
+xgboost,33935,NORTH SHORE COMMUNITY B&T CO,1,2012-12-31,2012-12-31,"no recorded failure, neither flag",0.010702352039515932
+xgboost,34723,TIAA-CREF TRUST CO FSB,1,2012-06-30,2012-06-30,"no recorded failure, neither flag",0.009925198120375433
+xgboost,35055,METLIFE BANK NATIONAL ASSN,1,2012-03-31,2012-03-31,"no recorded failure, neither flag",0.12839887539545689
+xgboost,57358,STIFEL BANK,1,2018-12-31,2018-12-31,"no recorded failure, equity below 5% of assets",0.011143608329196733
+xgboost,57450,CHARLES SCHWAB BANK,1,2012-12-31,2012-12-31,"no recorded failure, neither flag",0.011239845305681201
+xgboost,609,TOMPKINS TRUST CO,1,2012-03-31,2012-03-31,"no recorded failure, neither flag",0.011432576614121566
+xgboost,622,AMALGAMATED BANK,1,2012-03-31,2012-03-31,"no recorded failure, neither flag",0.06611407920718189
+xgboost,953,BANKERS TRUST CO,1,2012-09-30,2012-09-30,"no recorded failure, neither flag",0.008826713698605633

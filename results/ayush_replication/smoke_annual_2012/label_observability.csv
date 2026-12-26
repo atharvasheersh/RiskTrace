@@ -1,0 +1,2 @@
+fold,origin,train_rows,train_positive_quarters,train_failed_banks,reports_unavailable_at_origin,outcome_windows_open_at_origin,failures_after_origin,latest_outcome_window_end,minimum_slack_days
+annual_2012,2012-05-30,2608,36,16,0,0,0,2012-03-01,90

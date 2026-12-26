@@ -1,0 +1,10 @@
+fold,origin,train_rows,train_positive_quarters,train_failed_banks,reports_unavailable_at_origin,outcome_windows_open_at_origin,failures_after_origin,latest_outcome_window_end,minimum_slack_days
+annual_2012,2012-05-30,2608,36,16,0,0,0,2012-03-01,90
+annual_2013,2013-05-30,5215,47,17,0,0,0,2013-02-28,91
+annual_2014,2014-05-30,7812,50,18,0,0,0,2014-03-01,90
+annual_2015,2015-05-30,10419,55,20,0,0,0,2015-03-01,90
+annual_2016,2016-05-30,13079,58,20,0,0,0,2016-03-01,90
+annual_2017,2017-05-30,15836,58,20,0,0,0,2017-02-28,91
+annual_2018,2018-05-30,18712,64,22,0,0,0,2018-03-01,90
+annual_2019,2019-05-30,21670,64,22,0,0,0,2019-03-01,90
+annual_2020,2020-05-30,24698,64,22,0,0,0,2020-03-01,90

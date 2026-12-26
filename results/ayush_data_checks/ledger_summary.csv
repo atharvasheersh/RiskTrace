@@ -1,0 +1,8 @@
+severity,rule,issues,bank_quarters,banks
+exclude,ratio_undefined,162,162,7
+note,equity_definition,2830,2830,111
+review,deposit_scope,2,2,1
+review,negative_equity,23,23,6
+review,rssd_change,2,2,2
+review,scale_jump,97,97,79
+review,shared_rssd,194,194,7

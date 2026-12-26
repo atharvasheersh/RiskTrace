@@ -1,0 +1,95 @@
+{
+  "command": "python -m risktrace_ayush.explain",
+  "code_commit": "92bba5c39d90fdc46346a5071ccb1be015199e87",
+  "code_clean": true,
+  "configuration": {
+    "sample": "lowest SHA-256(row_id), 32 per quarter",
+    "shap": "tree path dependent, log-odds, mean of seeds 11/29/47",
+    "logistic": "coefficient * standardized ratio"
+  },
+  "dataset": {
+    "parent": "analysis-v1-15e5448d4a96",
+    "scope": "development reports 2010Q1-2020Q4",
+    "rows": 31533,
+    "banks": 1312,
+    "outcome_cutoff": "2026-08-25",
+    "source": "frozen FDIC response bytes, SHA-256 verified per file",
+    "panel_sha256": "1cb852e89e6bbbbb021633057b5ec3d8d7ea91725d9cf9bae0253fd0b7ffccb7"
+  },
+  "environment": {
+    "python": "3.12.10",
+    "lock_sha256": "a68ece8a085c0ffdf46168302a751cceac69e4ddff72924387ee8995d36ded98",
+    "versions": {
+      "numpy": "2.2.6",
+      "pandas": "2.2.3",
+      "scipy": "1.15.3",
+      "scikit-learn": "1.6.1",
+      "xgboost": "2.1.4",
+      "torch": "2.6.0+cpu"
+    }
+  },
+  "outputs": [
+    {
+      "path": "results/ayush_explanations/example_banks.csv",
+      "sha256": "6b1123cb10502752d74f211d181533a58993cd7640c9fe594f0cfc7986543168",
+      "bytes": 6597
+    },
+    {
+      "path": "results/ayush_explanations/exhaustive_shap_check.csv",
+      "sha256": "fe0954a268795460c594699ed51bc621f86c2c650715841f8d40e313250309ce",
+      "bytes": 912
+    },
+    {
+      "path": "results/ayush_explanations/feature_contributions.csv",
+      "sha256": "6c493f9337a77f4c2ab14c33c2bcf5c496a4c9c96d42038f938d4ab5f20d9f34",
+      "bytes": 4292
+    },
+    {
+      "path": "results/ayush_explanations/figures/contribution_shapes.png",
+      "sha256": "330fbeecb2d24ff9ff644f77990b9b09f98dbaa465f61ee7a1feef6c9b7e05b0",
+      "bytes": 135350
+    },
+    {
+      "path": "results/ayush_explanations/figures/example_banks.png",
+      "sha256": "6797af5fea5ed0bb4188f7393f9607a4f001e96cb39c8f7bdcf61b864d3d8ca4",
+      "bytes": 115123
+    },
+    {
+      "path": "results/ayush_explanations/figures/mean_absolute_contributions.png",
+      "sha256": "061055513be6c6a2f719ff9d8ca74e355996966c40ee25eb29a0e89603758f57",
+      "bytes": 48523
+    },
+    {
+      "path": "results/ayush_explanations/logistic_coefficients.csv",
+      "sha256": "cf1e61b8030b734641b96c49f8171f6e8323e2b8f392a5087e78d8aa46bb073c",
+      "bytes": 1264
+    },
+    {
+      "path": "results/ayush_explanations/method_agreement.csv",
+      "sha256": "68ec4f2ac923749d26acee37982fd725570400a146d5d54e44b8553961978ade",
+      "bytes": 1195
+    },
+    {
+      "path": "results/ayush_explanations/sampled_contributions.csv.gz",
+      "sha256": "103ae9f28fc17981f1a0049597cd71355b6c53ed10bdda78ebd1c7d3a5bef744",
+      "bytes": 166083
+    },
+    {
+      "path": "results/ayush_explanations/scale_checks.csv",
+      "sha256": "2fc85ac69a71b16a169ff925adc5c5339dc0a0b0efb54d1e5bee81db552604e4",
+      "bytes": 3719
+    },
+    {
+      "path": "results/ayush_explanations/seed_agreement.csv",
+      "sha256": "5591f464a7851f81daf9ff129d8cab7af1a54f4e9c619b67e74dadfda22fe17e",
+      "bytes": 2064
+    }
+  ],
+  "checks_passed": [
+    "Contribution totals equal the model margin (worst error 4.17e-06 log-odds)",
+    "TreeSHAP equals exhaustive 32-subset Shapley values on hash-selected records"
+  ],
+  "unresolved": [
+    "Loan, cash and securities shares nearly sum to one, so credit is split between them arbitrarily"
+  ]
+}
